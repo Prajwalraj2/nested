@@ -1,0 +1,432 @@
+[
+  {
+    "id": "efbd1897-c94f-411a-be8e-af3d3e323a90",
+    "title": "MCP Servers for Email Marketing",
+    "slug": "mcpservers",
+    "icon": "mcp",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 2
+  },
+  {
+    "id": "e483d76b-5824-48f1-a8fd-7fd42b0071ab",
+    "title": "Email Finder Tools",
+    "slug": "emailfindertool",
+    "icon": "email-finder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 2
+  },
+  {
+    "id": "e05f953b-6d8c-4619-b1a7-7f929b571067",
+    "title": "👩‍💻 Create & Sell Courses",
+    "slug": "sellcourses",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "25c58e4f-9694-46c7-ab30-5bcf593f9323",
+    "order": 1
+  },
+  {
+    "id": "ddf45569-a659-40c2-9e24-2020ce39cd0a",
+    "title": "Lead Capture & Email Signup Forms",
+    "slug": "leadcapture",
+    "icon": "form",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 5
+  },
+  {
+    "id": "d52cdf26-4f7e-4625-be20-f93aa8d63254",
+    "title": "Chrome Extensions",
+    "slug": "chromeextensions",
+    "icon": "chrome-extensions",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 7
+  },
+  {
+    "id": "d4a37d85-018e-4c82-ad48-f10c0b73708b",
+    "title": "Email Service Providers (ESPs)",
+    "slug": "software",
+    "icon": "mailchimp",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 1
+  },
+  {
+    "id": "cc59ba99-c2cb-4e3b-99ef-47cf653393ba",
+    "title": "Email Verification Tools",
+    "slug": "emailverification",
+    "icon": "verfication",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 4
+  },
+  {
+    "id": "ca630ef2-3c64-4c4e-8b1d-5308d1d3baf1",
+    "title": "🍁 Using LinkedIn",
+    "slug": "usinglinkedin",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "10ee001c-c067-47f6-b368-f382a372acbb",
+    "order": 2
+  },
+  {
+    "id": "c8151930-cf00-4382-ae1c-1aa88a3d55a6",
+    "title": "Niches",
+    "slug": "niches",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 5
+  },
+  {
+    "id": "c7c72016-6f63-41de-8787-37d8aed65cf1",
+    "title": "☎️ Consultation( Free / Paid 1:1 Sessions )",
+    "slug": "consultation",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "25c58e4f-9694-46c7-ab30-5bcf593f9323",
+    "order": 2
+  },
+  {
+    "id": "bd657371-acae-406d-a014-7e62d3e87c0d",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 2
+  },
+  {
+    "id": "bd075762-f402-4bed-8210-3ea392d587d2",
+    "title": "Marketing Events | Meetups | Conferences",
+    "slug": "designevents",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 4
+  },
+  {
+    "id": "ba88902b-ad50-4097-8c08-cd8b21399061",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 8
+  },
+  {
+    "id": "b9679f0c-7543-4bf4-bb23-c31328f4ebc2",
+    "title": "👩‍💻 Learn & Build in Public",
+    "slug": "buildinpublic",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "10ee001c-c067-47f6-b368-f382a372acbb",
+    "order": 3
+  },
+  {
+    "id": "b718944e-ccf3-4c19-afc7-c580248bd42a",
+    "title": "🤖 AI Tools & Websites",
+    "slug": "aitools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 6
+  },
+  {
+    "id": "b6f78eb2-6097-47e9-9219-85ed238300f6",
+    "title": "Email CRM & Customer Data",
+    "slug": "emailcrm",
+    "icon": "crm",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 6
+  },
+  {
+    "id": "b297e8c1-2627-4f71-96fe-16449fc982aa",
+    "title": "Email Design Collections | References | Inspiration",
+    "slug": "emaildesigncollection",
+    "icon": "email-design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 8
+  },
+  {
+    "id": "af7254c3-d5b2-4859-8cc8-063336fc89ac",
+    "title": "🪙 Recently Funded Startups",
+    "slug": "fundedstartups",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "10ee001c-c067-47f6-b368-f382a372acbb",
+    "order": 1
+  },
+  {
+    "id": "a7276131-5a7c-4914-82fd-c3b194c80c4f",
+    "title": "Specific YouTube Playlists / Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 3
+  },
+  {
+    "id": "a345e848-5f05-4c57-bd4c-7c7074f2ba2a",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 6
+  },
+  {
+    "id": "9dd2b1e8-9eb3-448b-b8de-23e01801b4d1",
+    "title": "Freelance Platforms",
+    "slug": "freelanceplatforms",
+    "icon": "freelance",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 6
+  },
+  {
+    "id": "94a95357-2ca2-4724-b63c-cdf5a11e82cd",
+    "title": "Internships | Entry Jobs Platforms",
+    "slug": "internships",
+    "icon": "internship",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 2
+  },
+  {
+    "id": "937d0664-675a-4bcb-8cf2-bea45ff36ed0",
+    "title": "Podcasts",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 4
+  },
+  {
+    "id": "8c366f43-945f-461a-84bf-c2521a87f5be",
+    "title": "ChatGPT plugins for Marketers",
+    "slug": "chatgptplugins",
+    "icon": "chatgpt",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 1
+  },
+  {
+    "id": "8722aa4b-10de-44e0-9cd3-b40ddf553a4d",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 6
+  },
+  {
+    "id": "83dfe9da-fcbd-413a-a6c0-9dc8e79b5b5a",
+    "title": "Portfolio Building Platform",
+    "slug": "portfoliobuilding",
+    "icon": "portfolio",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 4
+  },
+  {
+    "id": "7d4f725d-0b0b-4731-b547-be282bcaad28",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 1
+  },
+  {
+    "id": "73bd8291-8ec9-43a2-bfe9-1c3027d51592",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 3
+  },
+  {
+    "id": "6742e901-5638-4812-87a5-4e4cbe565621",
+    "title": "Email Copywriting Tools",
+    "slug": "emailcopytools",
+    "icon": "writing-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 7
+  },
+  {
+    "id": "62cf3d78-2f08-4417-8101-a57a3d15c915",
+    "title": "Email Design & Builder Tools ( No Code | Drag & Drop )",
+    "slug": "emailbuilders",
+    "icon": "email-builder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 9
+  },
+  {
+    "id": "5a6cfaa3-2985-4b3a-83b8-399891d66bca",
+    "title": "Slack Communities | Groups",
+    "slug": "slackgroups",
+    "icon": "slack",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 7
+  },
+  {
+    "id": "531c2481-94de-4c17-9ba5-8e1a51b00878",
+    "title": "AI writing assistants",
+    "slug": "aiwriting",
+    "icon": "llm",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 7
+  },
+  {
+    "id": "48521962-a073-4012-a982-8679a5abf836",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 2
+  },
+  {
+    "id": "43116d27-43bc-4923-a6d0-e64df939a14a",
+    "title": "No-Code AI Workflow Automation Tool | Marketing Automation",
+    "slug": "aiworkflow",
+    "icon": "nocode-builder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 5
+  },
+  {
+    "id": "263accea-e7ed-4b30-8418-1f4ba6540093",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 1
+  },
+  {
+    "id": "25c58e4f-9694-46c7-ab30-5bcf593f9323",
+    "title": "Other Ways of Monetization ( Comming Soon )",
+    "slug": "waysofmonetization",
+    "icon": "money",
+    "contentType": "subcategory_list",
+    "status": "UPCOMING",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 7
+  },
+  {
+    "id": "1dd18a78-c373-4f96-9811-7d7e4bd78586",
+    "title": "X Accounts & Communities",
+    "slug": "xaccounts",
+    "icon": "x",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 5
+  },
+  {
+    "id": "18275e9e-cf32-4e03-821c-8dc562c6799a",
+    "title": "Find Recent Startups | Product Launch Directories",
+    "slug": "recentlyfundedstartups",
+    "icon": "entrepreneurship-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 3
+  },
+  {
+    "id": "10ee001c-c067-47f6-b368-f382a372acbb",
+    "title": "Finding & Acquiring Client ( Comming Soon )",
+    "slug": "findingclients",
+    "icon": "client",
+    "contentType": "subcategory_list",
+    "status": "UPCOMING",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 5
+  },
+  {
+    "id": "0a8eab16-5e44-4a96-ba10-ff4b03b8b160",
+    "title": "AI Video Gen Tools",
+    "slug": "aivideo",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 4
+  },
+  {
+    "id": "07b3c5b2-f401-468f-b0fd-4cda7395f787",
+    "title": "Image Gen AI Tools",
+    "slug": "imagegen",
+    "icon": "midjourney",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 3
+  },
+  {
+    "id": "06dc294a-d04f-4543-ab05-833e5d17b526",
+    "title": "Transactional Email / Email APIs",
+    "slug": "transactional",
+    "icon": "common-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 3
+  },
+  {
+    "id": "066407c4-3034-4a63-bb1a-7b033b30fda8",
+    "title": "Job Boards ( Remote | Hybrid | On-site )",
+    "slug": "jobboards",
+    "icon": "job",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "b777e048-c654-4dbf-91a5-038e49085e0f",
+    "order": 1
+  }
+]

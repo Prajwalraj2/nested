@@ -1,0 +1,15 @@
+import { PrismaClient } from '../src/generated/prisma/index.js'
+import { readdirSync } from 'node:fs'
+const p = new PrismaClient()
+const have = new Set(readdirSync('public/icons').filter(f=>f.endsWith('.svg')).map(f=>f.replace(/\.svg$/,'')))
+const ds = await p.domain.findMany({where:{icon:{not:null}},select:{name:true,slug:true,icon:true}})
+const ps = await p.page.findMany({where:{icon:{not:null}},select:{title:true,slug:true,icon:true}})
+const dOrph = ds.filter(d=>!have.has(d.icon))
+const pOrph = ps.filter(x=>!have.has(x.icon))
+console.log(`ORPHANED icon ids (stored in DB, file missing from public/icons/):`)
+console.log(`  domains: ${dOrph.length}`, dOrph.map(d=>`${d.icon} -> ${d.slug}`).join(', '))
+console.log(`  pages:   ${pOrph.length}`, pOrph.slice(0,12).map(x=>`${x.icon} -> ${x.slug}`).join(', '))
+console.log(`\n3 domains WITHOUT an icon:`)
+const noIcon = await p.domain.findMany({where:{icon:null},select:{name:true,slug:true}})
+noIcon.forEach(d=>console.log(`  ${d.slug}  "${d.name}"`))
+await p.$disconnect()

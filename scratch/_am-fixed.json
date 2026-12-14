@@ -1,0 +1,795 @@
+[
+  {
+    "id": "fd9300d9-de80-45ad-950d-a3410fe586d4",
+    "title": "Social Media Scheduling & Publishing Tools",
+    "slug": "socialscheduling",
+    "icon": "calendar-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "f9c84cf2-9e27-40f9-a354-902efd439663",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "f59d75af-a5b1-4329-920e-e1b311e3409e",
+    "title": "Events | Meetups | Conferences",
+    "slug": "designevents",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "f2179b66-f61a-4864-8fdb-f2e6c3b21cec",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "efae61f8-2846-43ba-83f5-689f59dde6d6",
+    "title": "Blog | Articles | Newsletter Publishing platforms",
+    "slug": "publishing",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "eeff9da5-1ae7-4980-a555-9fe2ccddb445",
+    "title": "Online Forums | Discussions | Communities",
+    "slug": "onlineforums",
+    "icon": "online-forums",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "ebb1415d-b6b0-4712-a9b5-28dc1f389cf7",
+    "title": "Graphic Design & Creative Suites",
+    "slug": "designsuites",
+    "icon": "design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "ebaa2f6e-8cd8-4a1d-833a-eb92835f3752",
+    "title": "Digital Asset & Content Library Management",
+    "slug": "assetmanagement",
+    "icon": "folder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "eac3c7c9-69be-4296-ab21-c4d4a92825e1",
+    "title": "CMS | Content Management System",
+    "slug": "cms",
+    "icon": "wordpress",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "e747e7ca-95a4-474c-9fb3-ec47250a00fd",
+    "title": "Social Media Analytics Platforms",
+    "slug": "socialanalytics",
+    "icon": "data-analysis-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "e67050b2-15f5-44ff-98ad-b4d7a3e8b17b",
+    "title": "Website Hosting & Managed WordPress Hosting",
+    "slug": "hosting",
+    "icon": "server",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "e4b63c8e-46f3-40ab-bde8-02dd4f331f7d",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "e44c69db-6330-4620-927d-f929f0707ea9",
+    "title": "Affiliate Websites (VVI)",
+    "slug": "affiliatewebsites",
+    "icon": "website",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "db696048-3877-4b49-b62f-f6c525a244f6",
+    "title": "All-in-One SEO Platforms",
+    "slug": "seoplatforms",
+    "icon": "seo",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "d9458ecf-d793-4f79-ad9f-204628b998f4",
+    "title": "Content Planning & Editorial Calendar Tools",
+    "slug": "editorialcalendar",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "d899996e-0e91-4f7d-96b0-59ae45ce120e",
+    "title": "Local SEO Tools",
+    "slug": "localseotools",
+    "icon": "map",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "d3878d38-7827-48ce-99c4-7e108b5061e2",
+    "title": "Email Marketing / Campaigns Platforms",
+    "slug": "emailplatforms",
+    "icon": "mailchimp",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "cdabcf26-290f-4250-b71c-399114f7f8bc",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "cc6b325a-05a3-48bd-88e3-0f9bc905021a",
+    "title": "Backlink Analysis & Link Building Tools",
+    "slug": "backlinktools",
+    "icon": "link",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "c5ed7548-8595-4dc0-8610-f8eff2ffb6dd",
+    "title": "Content Planning, Collaboration, Management Tools",
+    "slug": "contentcollab",
+    "icon": "management",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "c58a026f-53e5-4020-93f0-027a4ab3e91b",
+    "title": "🛣️ Roadmap",
+    "slug": "roadmap",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "c08b3de9-4c16-4d0d-bb66-32f5a9441a62",
+    "title": "Social Media Competitor Analysis Tools",
+    "slug": "socialcompetitor",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "bbc55bce-6f68-41b3-81fb-93b31ff7f959",
+    "title": "✨ Freelance Platforms",
+    "slug": "freelanceplatforms",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "ba3b564f-8f25-49cf-938f-5f7c46217181",
+    "title": "Email CRM & Customer Data Tools",
+    "slug": "emailcrm",
+    "icon": "crm",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "b95decdd-bbfe-4893-9163-37780b17e5ec",
+    "title": "Other Ways of Monetization",
+    "slug": "waysofmonetization",
+    "icon": "money",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "b89f247f-d3e3-4e65-a5a8-23f784e99a43",
+    "title": "Affiliate Offer & Commission Comparison",
+    "slug": "commissioncompare",
+    "icon": "compare",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "b4b3eddd-0de4-44d7-beea-890a6c37824d",
+    "title": "Email Design & Builder Tools ( No Code | Drag & Drop )",
+    "slug": "emailbuilders",
+    "icon": "email-builder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "a8e3088e-1d04-4d39-91c1-c6397457fa93",
+    "title": "Website Deployment & Infrastructure",
+    "slug": "deployment",
+    "icon": "netlify",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "a8272c03-ebb5-420b-bdf3-b13e7e4c0430",
+    "title": "Books & E-books",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "a7f7c8b4-7d85-4929-bbfc-80b5cf261e20",
+    "title": "WordPress Themes & Page Builders",
+    "slug": "wordpressthemes",
+    "icon": "wordpress",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "a7ecbcde-eedf-4051-979a-b45112c03910",
+    "title": "👩‍💻 Create & Sell Courses",
+    "slug": "sellcourses",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "b95decdd-bbfe-4893-9163-37780b17e5ec"
+  },
+  {
+    "id": "a6e63db7-22e6-4df9-8f3e-324dc9965dce",
+    "title": "AI Search Visibility, AEO & GEO Tools",
+    "slug": "aeotools",
+    "icon": "ai-search",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "a5ec70cd-ef8d-4e8a-a1dc-1c2dbb8a721e",
+    "title": "Search & Trend Discovery Tools",
+    "slug": "trenddiscovery",
+    "icon": "trend",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "a1bfbf6f-fcf4-4d98-92e0-c740c2c9e960",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "9f4289b7-49fd-4cbb-89e5-19e5547c97f4",
+    "title": "Affiliate Link Health Checks & Broken-Link Monitoring",
+    "slug": "linkmonitoring",
+    "icon": "health",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "9b39e697-a88e-4ab7-802b-3809baaf5ad8",
+    "title": "Affiliate Disclosure & Compliance Management",
+    "slug": "compliance",
+    "icon": "mail-stamp",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "99ae5d5f-45f0-4597-9f8c-d1554147ece0",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "8f343e01-f86e-4294-8f6c-473d374898ac",
+    "title": "💼 Job Boards",
+    "slug": "jobboards",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "8ec17b9c-e2d2-44b0-92ba-d133660c90da",
+    "title": "Direct-to-Advertiser Affiliate Programs",
+    "slug": "directprograms",
+    "icon": "target",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "88f15b83-bf4f-402d-9384-7747e7bb5232",
+    "title": "Social Media Design Tools",
+    "slug": "socialdesigntools",
+    "icon": "design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "856aeceb-2fb4-4c4e-a037-f48bf1cc4fed",
+    "title": "On-Page SEO Tools",
+    "slug": "onpageseo",
+    "icon": "website",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "83a9f98f-5946-4f6d-b29b-ce9691ea9eb8",
+    "title": "Video Editing Tools ( Lite )",
+    "slug": "videoediting",
+    "icon": "videoediting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "80ddb735-7d80-40d8-808d-11351e500e8d",
+    "title": "User-Generated Content",
+    "slug": "ugctools",
+    "icon": "user-group",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "802ed547-c307-4d08-9930-c3a6911ff278",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "7b782fd2-ee09-476c-a3d2-ab0b119f2d36",
+    "title": "Full SEO Audit Tools | SEO Checker | SEO Analyzer",
+    "slug": "seoaudit",
+    "icon": "website",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "7b1c71fc-b148-47e1-8665-421df3927552",
+    "title": "SaaS & B2B Affiliate Programs",
+    "slug": "saasprograms",
+    "icon": "partner",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "6d1e0e94-7a79-4f72-b251-68f7d479f04d",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "6b22d3d2-ab12-4c4c-9fde-53b0031260ab",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "69d02e6b-67ef-4eaf-8176-45b02b76e7d1",
+    "title": "Product Boxes, Comparison Tables & Affiliate Widgets",
+    "slug": "comparisonwidgets",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "63ac9fae-c43b-4137-b832-f1671ef01d07",
+    "title": "Affiliate Networks & Marketplaces",
+    "slug": "affiliatenetworks",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954",
+    "icon_deferred": "marketplace"
+  },
+  {
+    "id": "6018a717-873f-4cff-b5e2-4431b7933550",
+    "title": "Website Builders & CMS Platforms",
+    "slug": "websitebuilders",
+    "icon": "landing-page-builder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "6013e339-2f50-4179-8b8c-350b519a2171",
+    "title": "Form & Market Survey Tools",
+    "slug": "surveytools",
+    "icon": "form",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "5f401d7b-a31c-4d13-bd0c-095508be8202",
+    "title": "Podcasts",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "5de6b3cf-79e9-4082-816f-627e42ebf136",
+    "title": "All social media platforms to create content",
+    "slug": "socialplatforms",
+    "icon": "alll-social-media",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "5d6e47d8-c43a-4a73-a6ad-464dd6f3b43d",
+    "title": "No-Code Website Development",
+    "slug": "nocodeweb",
+    "icon": "nocode-builder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "53f700b7-ecc2-4ee4-a7a2-76048d9c1224",
+    "title": "Product Research & Product Discovery",
+    "slug": "productresearch",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "531fca5c-ca8d-4580-93ee-e3bd860aca34",
+    "title": "Photo Editing & Background Removal Tools",
+    "slug": "photoediting",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "511e828d-15a8-404e-af28-79ee02220379",
+    "title": "Short-Form Video & Reels Creation Tools",
+    "slug": "reelstools",
+    "icon": "reels",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "4cd81a94-d94d-4600-a5ac-6f0c94de6c2c",
+    "title": "Partnership Management Platforms",
+    "slug": "partnershipplatforms",
+    "icon": "partner",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "4c475c2b-3e09-414b-9aad-12c3ca989663",
+    "title": "Specific YouTube Playlists / Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "4bc50ec5-3774-4b30-90c0-d73d7bb4cf4b",
+    "title": "🔍 Online Research Tools",
+    "slug": "researchtools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "4ad69763-0c2e-45c6-902e-7ead0b6b1f8a",
+    "title": "Influencer & Creator Affiliate Platforms",
+    "slug": "creatorplatforms",
+    "icon": "recruitment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "474e886e-6600-42b8-a411-28b7f6646995",
+    "title": "Email Design Inspiration & Collection",
+    "slug": "emailinspiration",
+    "icon": "email-design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "4596f457-abcc-45ca-bc78-a0ea49e49c40",
+    "title": "Affiliate Program Directories & Discovery",
+    "slug": "programdirectories",
+    "icon": "directory",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "44149615-d3da-46f6-95bd-c2c38c4ad51e",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "42d0126f-1f64-474b-86de-76e3411da75f",
+    "title": "Affiliate Link Management & Cloaking",
+    "slug": "linkcloaking",
+    "icon": "ads",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "3e7bef62-432c-4dc0-85b7-efc303ffff29",
+    "title": "Community Engagement & Inbox Management",
+    "slug": "inboxmanagement",
+    "icon": "community",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "38419e7b-4f6f-41a1-bb10-36a02b5bd728",
+    "title": "Social Listening & Monitoring Tools",
+    "slug": "sociallistening",
+    "icon": "monitoring",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "374f5dfd-4688-44e1-bc18-c38299e09ce0",
+    "title": "🏅 Chrome Extensions",
+    "slug": "chromeextensions",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "36e82ed1-e92d-42f5-b96e-9068058bb061",
+    "title": "Email Finder Tools",
+    "slug": "emailfinder",
+    "icon": "email-finder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "33e15fe4-6b22-4582-939b-10f8a88c7220",
+    "title": "Link Shortening & Branded Redirects",
+    "slug": "urlshorteners",
+    "icon": "link",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "30d14cb5-7b69-42d3-9e0c-632e36eccc5a",
+    "title": "Competitor & Affiliate Website Analysis",
+    "slug": "competitorresearch",
+    "icon": "competitor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "30787192-febd-45ce-8018-b923942a6331",
+    "title": "Keyword Research Tool",
+    "slug": "keywordresearchtools",
+    "icon": "keyword-research",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "305e50eb-5798-47c2-879c-f325ad3f3726",
+    "title": "Technical SEO Tools",
+    "slug": "technicalseo",
+    "icon": "desktop-tools",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "2c5cec4a-1ca5-474c-9d42-abb55c1a4ab8",
+    "title": "Landing Page & Microsite Builders",
+    "slug": "landingpagebuilders",
+    "icon": "landing-page-builder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "2b26367e-6c4a-4c5f-bdae-1d67a7ef3552",
+    "title": "📒 Notion Working Templates",
+    "slug": "notiontemplates",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "2a6643e2-f3c7-4dbe-8556-7ef33c5e3651",
+    "title": "Thumbnail & Ad Creative Design Tools",
+    "slug": "thumbnails",
+    "icon": "design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "22e94088-ec79-49eb-b7a3-38fc3206e1a2",
+    "title": "Animation & Motion Graphics Tools",
+    "slug": "animation",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "1effcb9a-15ab-41a4-ad59-4895a527a720",
+    "title": "Domains & DNS Management",
+    "slug": "domains",
+    "icon": "domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "1edef0c1-96ad-4303-8946-60b1dc72f6f6",
+    "title": "Affiliate Link Localization & Geo-Routing",
+    "slug": "georouting",
+    "icon": "map",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "1a0a7b15-3b00-4444-8a81-7fa5d4149711",
+    "title": "Social Media Visual Post Design Tools ( Lite )",
+    "slug": "socialdesign",
+    "icon": "design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "177f9e18-f4d8-4aa4-a94c-36d1d96c00f7",
+    "title": "Bio & Link-in-Bio Tools",
+    "slug": "linkinbio",
+    "icon": "link",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "0f038560-ce79-4c7a-afcc-ccd20bec73c1",
+    "title": "Content Repurposing Tools",
+    "slug": "repurposing",
+    "icon": "repurpose",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "0e818617-d967-401d-bb61-56e1ce01f437",
+    "title": "Infographic & Data Visualization Design Tools",
+    "slug": "infographics",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "0ae444a2-09dd-404e-8e15-0d2f6b2a721c",
+    "title": "🧙 Personal Branding",
+    "slug": "personalbranding",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "04f9f904-561b-4825-88cf-fc0ce4007613",
+    "title": "☎️ Consultation( Free / Paid 1:1 Sessions )",
+    "slug": "consultation",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "b95decdd-bbfe-4893-9163-37780b17e5ec"
+  },
+  {
+    "id": "03a83395-8017-4a7f-b5c8-4b0cdaebd2eb",
+    "title": "Affiliate Program Management Software",
+    "slug": "programsoftware",
+    "icon": "execution",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  },
+  {
+    "id": "005560c3-9091-4ed7-83e1-8cf76068fd08",
+    "title": "SERP Tracking Tools (Search Engine Rank Tracking)",
+    "slug": "serptracking",
+    "icon": "browser",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "35de77e3-db6b-478b-b9fc-304287eec954"
+  }
+]
