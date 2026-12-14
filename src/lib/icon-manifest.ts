@@ -36,6 +36,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2291
   },
   {
+    "id": "a-frame",
+    "url": "/icons/a-frame.svg",
+    "label": "A Frame",
+    "bytes": 220
+  },
+  {
     "id": "ads",
     "url": "/icons/ads.svg",
     "label": "Ads",
@@ -1494,6 +1500,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1141
   },
   {
+    "id": "mic",
+    "url": "/icons/mic.svg",
+    "label": "Mic",
+    "bytes": 1882
+  },
+  {
     "id": "midjourney",
     "url": "/icons/midjourney.svg",
     "label": "Midjourney",
@@ -1654,6 +1666,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/opencv.svg",
     "label": "Opencv",
     "bytes": 3347
+  },
+  {
+    "id": "opensource",
+    "url": "/icons/opensource.svg",
+    "label": "Opensource",
+    "bytes": 1871
   },
   {
     "id": "package",
@@ -2178,6 +2196,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1796
   },
   {
+    "id": "template",
+    "url": "/icons/template.svg",
+    "label": "Template",
+    "bytes": 499
+  },
+  {
     "id": "terminal",
     "url": "/icons/terminal.svg",
     "label": "Terminal",
@@ -2236,6 +2260,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/trivy.svg",
     "label": "Trivy",
     "bytes": 1697
+  },
+  {
+    "id": "trophy",
+    "url": "/icons/trophy.svg",
+    "label": "Trophy",
+    "bytes": 2857
   },
   {
     "id": "try-hack-me",
