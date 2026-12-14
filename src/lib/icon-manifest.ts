@@ -30,6 +30,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4540
   },
   {
+    "id": "3d-shape",
+    "url": "/icons/3d-shape.svg",
+    "label": "3d Shape",
+    "bytes": 2750
+  },
+  {
     "id": "3d",
     "url": "/icons/3d.svg",
     "label": "3d",
@@ -40,6 +46,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/a-frame.svg",
     "label": "A Frame",
     "bytes": 220
+  },
+  {
+    "id": "adobe-aftereffect",
+    "url": "/icons/adobe-aftereffect.svg",
+    "label": "Adobe Aftereffect",
+    "bytes": 2189
+  },
+  {
+    "id": "adobe-animate",
+    "url": "/icons/adobe-animate.svg",
+    "label": "Adobe Animate",
+    "bytes": 2299
   },
   {
     "id": "ads",
@@ -150,6 +168,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1131
   },
   {
+    "id": "animation",
+    "url": "/icons/animation.svg",
+    "label": "Animation",
+    "bytes": 683
+  },
+  {
     "id": "ansible",
     "url": "/icons/ansible.svg",
     "label": "Ansible",
@@ -204,6 +228,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3766
   },
   {
+    "id": "approval",
+    "url": "/icons/approval.svg",
+    "label": "Approval",
+    "bytes": 2566
+  },
+  {
     "id": "ar-glass",
     "url": "/icons/ar-glass.svg",
     "label": "Ar Glass",
@@ -252,6 +282,24 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1421
   },
   {
+    "id": "audio-1",
+    "url": "/icons/audio-1.svg",
+    "label": "Audio 1",
+    "bytes": 3401
+  },
+  {
+    "id": "audio-clean",
+    "url": "/icons/audio-clean.svg",
+    "label": "Audio Clean",
+    "bytes": 4086
+  },
+  {
+    "id": "audio-edit",
+    "url": "/icons/audio-edit.svg",
+    "label": "Audio Edit",
+    "bytes": 2949
+  },
+  {
     "id": "audio",
     "url": "/icons/audio.svg",
     "label": "Audio",
@@ -262,6 +310,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/autogulon.svg",
     "label": "Autogulon",
     "bytes": 2482
+  },
+  {
+    "id": "background",
+    "url": "/icons/background.svg",
+    "label": "Background",
+    "bytes": 4305
   },
   {
     "id": "balance-1",
@@ -312,6 +366,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3439
   },
   {
+    "id": "board",
+    "url": "/icons/board.svg",
+    "label": "Board",
+    "bytes": 2009
+  },
+  {
     "id": "bookmark",
     "url": "/icons/bookmark.svg",
     "label": "Bookmark",
@@ -334,6 +394,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/bootstrap.svg",
     "label": "Bootstrap",
     "bytes": 869
+  },
+  {
+    "id": "box",
+    "url": "/icons/box.svg",
+    "label": "Box",
+    "bytes": 1755
   },
   {
     "id": "brain-1",
@@ -418,6 +484,48 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/calendar.svg",
     "label": "Calendar",
     "bytes": 1884
+  },
+  {
+    "id": "camera-lese",
+    "url": "/icons/camera-lese.svg",
+    "label": "Camera Lese",
+    "bytes": 4756
+  },
+  {
+    "id": "camera-shutter",
+    "url": "/icons/camera-shutter.svg",
+    "label": "Camera Shutter",
+    "bytes": 2426
+  },
+  {
+    "id": "camera-stand-1",
+    "url": "/icons/camera-stand-1.svg",
+    "label": "Camera Stand 1",
+    "bytes": 1724
+  },
+  {
+    "id": "camera-stand-2",
+    "url": "/icons/camera-stand-2.svg",
+    "label": "Camera Stand 2",
+    "bytes": 2107
+  },
+  {
+    "id": "camera-stand",
+    "url": "/icons/camera-stand.svg",
+    "label": "Camera Stand",
+    "bytes": 2090
+  },
+  {
+    "id": "camera",
+    "url": "/icons/camera.svg",
+    "label": "Camera",
+    "bytes": 2036
+  },
+  {
+    "id": "capcut",
+    "url": "/icons/capcut.svg",
+    "label": "Capcut",
+    "bytes": 655
   },
   {
     "id": "catboost",
@@ -546,6 +654,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3805
   },
   {
+    "id": "cloud-storage",
+    "url": "/icons/cloud-storage.svg",
+    "label": "Cloud Storage",
+    "bytes": 3127
+  },
+  {
     "id": "cloud",
     "url": "/icons/cloud.svg",
     "label": "Cloud",
@@ -580,6 +694,24 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/collaborate.svg",
     "label": "Collaborate",
     "bytes": 740
+  },
+  {
+    "id": "color-2",
+    "url": "/icons/color-2.svg",
+    "label": "Color 2",
+    "bytes": 2636
+  },
+  {
+    "id": "color-picker",
+    "url": "/icons/color-picker.svg",
+    "label": "Color Picker",
+    "bytes": 5052
+  },
+  {
+    "id": "colors-1",
+    "url": "/icons/colors-1.svg",
+    "label": "Colors 1",
+    "bytes": 1023
   },
   {
     "id": "colors",
@@ -676,6 +808,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/copy.svg",
     "label": "Copy",
     "bytes": 1530
+  },
+  {
+    "id": "copyright",
+    "url": "/icons/copyright.svg",
+    "label": "Copyright",
+    "bytes": 1990
   },
   {
     "id": "copywriting-domain",
@@ -810,10 +948,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1587
   },
   {
+    "id": "deal",
+    "url": "/icons/deal.svg",
+    "label": "Deal",
+    "bytes": 3533
+  },
+  {
     "id": "design",
     "url": "/icons/design.svg",
     "label": "Design",
     "bytes": 1804
+  },
+  {
+    "id": "desktop-computer",
+    "url": "/icons/desktop-computer.svg",
+    "label": "Desktop Computer",
+    "bytes": 1592
   },
   {
     "id": "desktop-tools",
@@ -882,6 +1032,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1231
   },
   {
+    "id": "document-1",
+    "url": "/icons/document-1.svg",
+    "label": "Document 1",
+    "bytes": 1503
+  },
+  {
     "id": "document-search",
     "url": "/icons/document-search.svg",
     "label": "Document Search",
@@ -928,6 +1084,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/ecommerce-domain.svg",
     "label": "Ecommerce Domain",
     "bytes": 672
+  },
+  {
+    "id": "effect-suites",
+    "url": "/icons/effect-suites.svg",
+    "label": "Effect Suites",
+    "bytes": 3693
   },
   {
     "id": "email-builder",
@@ -1044,6 +1206,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2438
   },
   {
+    "id": "filter-1",
+    "url": "/icons/filter-1.svg",
+    "label": "Filter 1",
+    "bytes": 782
+  },
+  {
     "id": "flutter-appdev-domain",
     "url": "/icons/flutter-appdev-domain.svg",
     "label": "Flutter Appdev Domain",
@@ -1074,6 +1242,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3001
   },
   {
+    "id": "folder-management",
+    "url": "/icons/folder-management.svg",
+    "label": "Folder Management",
+    "bytes": 3595
+  },
+  {
     "id": "folder-transfer-1",
     "url": "/icons/folder-transfer-1.svg",
     "label": "Folder Transfer 1",
@@ -1084,6 +1258,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/folder-transfer-3.svg",
     "label": "Folder Transfer 3",
     "bytes": 3640
+  },
+  {
+    "id": "folder-transfer",
+    "url": "/icons/folder-transfer.svg",
+    "label": "Folder Transfer",
+    "bytes": 3155
   },
   {
     "id": "folder",
@@ -1102,6 +1282,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/form.svg",
     "label": "Form",
     "bytes": 3292
+  },
+  {
+    "id": "frame",
+    "url": "/icons/frame.svg",
+    "label": "Frame",
+    "bytes": 3753
   },
   {
     "id": "freelance",
@@ -1206,10 +1392,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 681
   },
   {
+    "id": "green",
+    "url": "/icons/green.svg",
+    "label": "Green",
+    "bytes": 462
+  },
+  {
     "id": "hackthebox",
     "url": "/icons/hackthebox.svg",
     "label": "Hackthebox",
     "bytes": 1564
+  },
+  {
+    "id": "hair",
+    "url": "/icons/hair.svg",
+    "label": "Hair",
+    "bytes": 1254
   },
   {
     "id": "hand",
@@ -1234,6 +1432,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/headline-analyze.svg",
     "label": "Headline Analyze",
     "bytes": 1010
+  },
+  {
+    "id": "headphone",
+    "url": "/icons/headphone.svg",
+    "label": "Headphone",
+    "bytes": 4779
   },
   {
     "id": "health",
@@ -1270,6 +1474,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/illustration.svg",
     "label": "Illustration",
     "bytes": 1125
+  },
+  {
+    "id": "image",
+    "url": "/icons/image.svg",
+    "label": "Image",
+    "bytes": 425
   },
   {
     "id": "importexport-domain",
@@ -1386,6 +1596,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1619
   },
   {
+    "id": "keyboard",
+    "url": "/icons/keyboard.svg",
+    "label": "Keyboard",
+    "bytes": 4861
+  },
+  {
     "id": "keyword-research",
     "url": "/icons/keyword-research.svg",
     "label": "Keyword Research",
@@ -1452,6 +1668,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 217
   },
   {
+    "id": "language",
+    "url": "/icons/language.svg",
+    "label": "Language",
+    "bytes": 2924
+  },
+  {
+    "id": "laptop-1",
+    "url": "/icons/laptop-1.svg",
+    "label": "Laptop 1",
+    "bytes": 3556
+  },
+  {
     "id": "laptop-3",
     "url": "/icons/laptop-3.svg",
     "label": "Laptop 3",
@@ -1480,6 +1708,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/letter.svg",
     "label": "Letter",
     "bytes": 839
+  },
+  {
+    "id": "license",
+    "url": "/icons/license.svg",
+    "label": "License",
+    "bytes": 2024
+  },
+  {
+    "id": "light",
+    "url": "/icons/light.svg",
+    "label": "Light",
+    "bytes": 4344
   },
   {
     "id": "link",
@@ -1632,6 +1872,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 5818
   },
   {
+    "id": "maya",
+    "url": "/icons/maya.svg",
+    "label": "Maya",
+    "bytes": 3232
+  },
+  {
     "id": "mcp",
     "url": "/icons/mcp.svg",
     "label": "Mcp",
@@ -1642,6 +1888,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/medium.svg",
     "label": "Medium",
     "bytes": 501
+  },
+  {
+    "id": "merge",
+    "url": "/icons/merge.svg",
+    "label": "Merge",
+    "bytes": 879
   },
   {
     "id": "mesh-1",
@@ -1666,6 +1918,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/metasploit.svg",
     "label": "Metasploit",
     "bytes": 1141
+  },
+  {
+    "id": "mic-1",
+    "url": "/icons/mic-1.svg",
+    "label": "Mic 1",
+    "bytes": 4504
   },
   {
     "id": "mic-3",
@@ -1704,6 +1962,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4475
   },
   {
+    "id": "mobiles-apps",
+    "url": "/icons/mobiles-apps.svg",
+    "label": "Mobiles Apps",
+    "bytes": 3726
+  },
+  {
     "id": "mockup",
     "url": "/icons/mockup.svg",
     "label": "Mockup",
@@ -1734,10 +1998,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1810
   },
   {
+    "id": "motion-1",
+    "url": "/icons/motion-1.svg",
+    "label": "Motion 1",
+    "bytes": 912
+  },
+  {
     "id": "motion",
     "url": "/icons/motion.svg",
     "label": "Motion",
     "bytes": 1175
+  },
+  {
+    "id": "music",
+    "url": "/icons/music.svg",
+    "label": "Music",
+    "bytes": 2281
   },
   {
     "id": "n8n",
@@ -1800,6 +2076,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2573
   },
   {
+    "id": "nuke",
+    "url": "/icons/nuke.svg",
+    "label": "Nuke",
+    "bytes": 1497
+  },
+  {
     "id": "numpy",
     "url": "/icons/numpy.svg",
     "label": "Numpy",
@@ -1828,6 +2110,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/online-logo.svg",
     "label": "Online Logo",
     "bytes": 3286
+  },
+  {
+    "id": "open-fx",
+    "url": "/icons/open-fx.svg",
+    "label": "Open Fx",
+    "bytes": 1366
   },
   {
     "id": "open-policy",
@@ -1920,6 +2208,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2140
   },
   {
+    "id": "people",
+    "url": "/icons/people.svg",
+    "label": "People",
+    "bytes": 3188
+  },
+  {
     "id": "person",
     "url": "/icons/person.svg",
     "label": "Person",
@@ -1942,6 +2236,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/photography-domain.svg",
     "label": "Photography Domain",
     "bytes": 740
+  },
+  {
+    "id": "photos",
+    "url": "/icons/photos.svg",
+    "label": "Photos",
+    "bytes": 1499
   },
   {
     "id": "pinecone",
@@ -2014,6 +2314,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/practice.svg",
     "label": "Practice",
     "bytes": 1976
+  },
+  {
+    "id": "premiere",
+    "url": "/icons/premiere.svg",
+    "label": "Premiere",
+    "bytes": 1993
   },
   {
     "id": "prettier",
@@ -2112,6 +2418,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2941
   },
   {
+    "id": "recoder",
+    "url": "/icons/recoder.svg",
+    "label": "Recoder",
+    "bytes": 2364
+  },
+  {
     "id": "recruitment",
     "url": "/icons/recruitment.svg",
     "label": "Recruitment",
@@ -2130,10 +2442,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 753
   },
   {
+    "id": "reel-1",
+    "url": "/icons/reel-1.svg",
+    "label": "Reel 1",
+    "bytes": 1680
+  },
+  {
     "id": "reels",
     "url": "/icons/reels.svg",
     "label": "Reels",
     "bytes": 4409
+  },
+  {
+    "id": "rent",
+    "url": "/icons/rent.svg",
+    "label": "Rent",
+    "bytes": 1462
   },
   {
     "id": "repurpose",
@@ -2218,6 +2542,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/screeshot.svg",
     "label": "Screeshot",
     "bytes": 2755
+  },
+  {
+    "id": "script",
+    "url": "/icons/script.svg",
+    "label": "Script",
+    "bytes": 3385
   },
   {
     "id": "sdk",
@@ -2340,10 +2670,34 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2860
   },
   {
+    "id": "sound-1",
+    "url": "/icons/sound-1.svg",
+    "label": "Sound 1",
+    "bytes": 1281
+  },
+  {
+    "id": "sound-2",
+    "url": "/icons/sound-2.svg",
+    "label": "Sound 2",
+    "bytes": 3121
+  },
+  {
+    "id": "sound-3",
+    "url": "/icons/sound-3.svg",
+    "label": "Sound 3",
+    "bytes": 1668
+  },
+  {
     "id": "sound-4",
     "url": "/icons/sound-4.svg",
     "label": "Sound 4",
     "bytes": 2234
+  },
+  {
+    "id": "sound",
+    "url": "/icons/sound.svg",
+    "label": "Sound",
+    "bytes": 2530
   },
   {
     "id": "spatial-anchor",
@@ -2352,10 +2706,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 6166
   },
   {
+    "id": "speak",
+    "url": "/icons/speak.svg",
+    "label": "Speak",
+    "bytes": 1231
+  },
+  {
     "id": "specific-youtube-playlist",
     "url": "/icons/specific-youtube-playlist.svg",
     "label": "Specific Youtube Playlist",
     "bytes": 2705
+  },
+  {
+    "id": "speech",
+    "url": "/icons/speech.svg",
+    "label": "Speech",
+    "bytes": 2226
   },
   {
     "id": "sql",
@@ -2382,6 +2748,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 6262
   },
   {
+    "id": "storyboard",
+    "url": "/icons/storyboard.svg",
+    "label": "Storyboard",
+    "bytes": 1533
+  },
+  {
     "id": "storybook",
     "url": "/icons/storybook.svg",
     "label": "Storybook",
@@ -2400,6 +2772,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 238
   },
   {
+    "id": "subtitle",
+    "url": "/icons/subtitle.svg",
+    "label": "Subtitle",
+    "bytes": 1292
+  },
+  {
     "id": "supabase",
     "url": "/icons/supabase.svg",
     "label": "Supabase",
@@ -2410,6 +2788,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/sympy.svg",
     "label": "Sympy",
     "bytes": 4741
+  },
+  {
+    "id": "table",
+    "url": "/icons/table.svg",
+    "label": "Table",
+    "bytes": 972
   },
   {
     "id": "tableau",
@@ -2472,6 +2856,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4655
   },
   {
+    "id": "things",
+    "url": "/icons/things.svg",
+    "label": "Things",
+    "bytes": 1541
+  },
+  {
+    "id": "third-party-plugin",
+    "url": "/icons/third-party-plugin.svg",
+    "label": "Third Party Plugin",
+    "bytes": 2999
+  },
+  {
     "id": "tictok",
     "url": "/icons/tictok.svg",
     "label": "Tictok",
@@ -2482,6 +2878,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/time.svg",
     "label": "Time",
     "bytes": 2340
+  },
+  {
+    "id": "timestamp",
+    "url": "/icons/timestamp.svg",
+    "label": "Timestamp",
+    "bytes": 2703
   },
   {
     "id": "tools",
@@ -2520,6 +2922,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4412
   },
   {
+    "id": "tv",
+    "url": "/icons/tv.svg",
+    "label": "Tv",
+    "bytes": 2480
+  },
+  {
+    "id": "ui-component",
+    "url": "/icons/ui-component.svg",
+    "label": "Ui Component",
+    "bytes": 926
+  },
+  {
     "id": "uiuxdesign-domain",
     "url": "/icons/uiuxdesign-domain.svg",
     "label": "Uiuxdesign Domain",
@@ -2532,10 +2946,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1211
   },
   {
+    "id": "usb",
+    "url": "/icons/usb.svg",
+    "label": "Usb",
+    "bytes": 2229
+  },
+  {
     "id": "user-group",
     "url": "/icons/user-group.svg",
     "label": "User Group",
     "bytes": 3190
+  },
+  {
+    "id": "vdieo-4",
+    "url": "/icons/vdieo-4.svg",
+    "label": "Vdieo 4",
+    "bytes": 3891
   },
   {
     "id": "vector",
@@ -2562,10 +2988,82 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1174
   },
   {
+    "id": "video-1",
+    "url": "/icons/video-1.svg",
+    "label": "Video 1",
+    "bytes": 2272
+  },
+  {
+    "id": "video-2",
+    "url": "/icons/video-2.svg",
+    "label": "Video 2",
+    "bytes": 2077
+  },
+  {
+    "id": "video-3",
+    "url": "/icons/video-3.svg",
+    "label": "Video 3",
+    "bytes": 2180
+  },
+  {
+    "id": "video-5",
+    "url": "/icons/video-5.svg",
+    "label": "Video 5",
+    "bytes": 2117
+  },
+  {
+    "id": "video-6",
+    "url": "/icons/video-6.svg",
+    "label": "Video 6",
+    "bytes": 2483
+  },
+  {
     "id": "video-call",
     "url": "/icons/video-call.svg",
     "label": "Video Call",
     "bytes": 2025
+  },
+  {
+    "id": "video-cam-1",
+    "url": "/icons/video-cam-1.svg",
+    "label": "Video Cam 1",
+    "bytes": 678
+  },
+  {
+    "id": "video-cam",
+    "url": "/icons/video-cam.svg",
+    "label": "Video Cam",
+    "bytes": 4207
+  },
+  {
+    "id": "video-editing",
+    "url": "/icons/video-editing.svg",
+    "label": "Video Editing",
+    "bytes": 2068
+  },
+  {
+    "id": "video-editor-1",
+    "url": "/icons/video-editor-1.svg",
+    "label": "Video Editor 1",
+    "bytes": 1882
+  },
+  {
+    "id": "video-editor-2",
+    "url": "/icons/video-editor-2.svg",
+    "label": "Video Editor 2",
+    "bytes": 4864
+  },
+  {
+    "id": "video-editor",
+    "url": "/icons/video-editor.svg",
+    "label": "Video Editor",
+    "bytes": 698
+  },
+  {
+    "id": "video-monitor",
+    "url": "/icons/video-monitor.svg",
+    "label": "Video Monitor",
+    "bytes": 1163
   },
   {
     "id": "videoediting-domain",
@@ -2574,10 +3072,28 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1162
   },
   {
+    "id": "videograph-1",
+    "url": "/icons/videograph-1.svg",
+    "label": "Videograph 1",
+    "bytes": 4008
+  },
+  {
     "id": "videography-domain",
     "url": "/icons/videography-domain.svg",
     "label": "Videography Domain",
     "bytes": 888
+  },
+  {
+    "id": "videography",
+    "url": "/icons/videography.svg",
+    "label": "Videography",
+    "bytes": 4615
+  },
+  {
+    "id": "videos",
+    "url": "/icons/videos.svg",
+    "label": "Videos",
+    "bytes": 1470
   },
   {
     "id": "virtualassistant-domain",
@@ -2626,6 +3142,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/wazuh.svg",
     "label": "Wazuh",
     "bytes": 4791
+  },
+  {
+    "id": "webcam",
+    "url": "/icons/webcam.svg",
+    "label": "Webcam",
+    "bytes": 1995
   },
   {
     "id": "webdev-withcoding-domain",
@@ -2706,6 +3228,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 638
   },
   {
+    "id": "writing-2",
+    "url": "/icons/writing-2.svg",
+    "label": "Writing 2",
+    "bytes": 3079
+  },
+  {
     "id": "writing-edit-1",
     "url": "/icons/writing-edit-1.svg",
     "label": "Writing Edit 1",
@@ -2716,6 +3244,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/writing-edit.svg",
     "label": "Writing Edit",
     "bytes": 2149
+  },
+  {
+    "id": "writing",
+    "url": "/icons/writing.svg",
+    "label": "Writing",
+    "bytes": 1826
   },
   {
     "id": "x",
