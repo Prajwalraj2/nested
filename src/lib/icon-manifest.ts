@@ -2358,6 +2358,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 925
   },
   {
+    "id": "prototype",
+    "url": "/icons/prototype.svg",
+    "label": "Prototype",
+    "bytes": 8038
+  },
+  {
     "id": "python-1",
     "url": "/icons/python-1.svg",
     "label": "Python 1",
