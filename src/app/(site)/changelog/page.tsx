@@ -81,7 +81,33 @@ export default async function ChangelogPage() {
           boundary as a prop — Next throws on a non-serialisable value — and doing it at the edge
           keeps the client component's type honest about what it actually receives.
         */
-        cards={entries.map((entry) => ({ ...entry, updatedAt: entry.updatedAt.toISOString() }))}
+        cards={entries.map((entry) => ({
+          ...entry,
+          /*
+            ⚠️ `new Date(...)` AROUND IT, AND IT IS NOT REDUNDANT. This read
+            `entry.updatedAt.toISOString()` and crashed the production build on 16 Dec 2026
+            with `TypeError: a.updatedAt.toISOString is not a function`.
+
+            WHY. `getChangelogEntries` is wrapped in `unstable_cache`, which SERIALISES its
+            payload to JSON. A `Date` does not survive that round trip as a `Date` — it comes
+            back as an ISO STRING. So `entry.updatedAt` is a `Date` on a cache MISS and a
+            `string` on a cache HIT, and only the former has `.toISOString()`.
+
+            ⚠️ TYPESCRIPT CANNOT SEE THIS. `unstable_cache` preserves the declared return
+            type of the function it wraps, so the type says `Date` while the runtime value is
+            sometimes a string. A green type-check proves nothing here.
+
+            WHY IT STAYED HIDDEN UNTIL NOW. This page was only ever rendered dynamically, where
+            the first call of a request populated the cache and returned real `Date` objects.
+            It became eligible for static prerendering when the `cookies()` call was removed
+            from `SiteHeader` (see that file) — and a build prerender reads the cache COLD,
+            getting the string. The bug was always here; nothing was exercising it.
+
+            `new Date()` on a Date is a cheap copy, and on an ISO string it parses correctly,
+            so this handles both shapes without a type guard.
+          */
+          updatedAt: new Date(entry.updatedAt).toISOString(),
+        }))}
       />
     </SitePage>
   );
