@@ -1,0 +1,848 @@
+[
+  {
+    "id": "fda30bf0-90b4-4619-b001-37388a3c8466",
+    "title": "LUTs / Presets / Templates",
+    "slug": "lutspresets",
+    "icon": "video-monitor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "fd330643-8b7e-4ac2-ac4f-4714c5dcdbe6",
+    "title": "Camera Comparison & Specification Databases",
+    "slug": "cameracompare",
+    "icon": "video-editing",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "fd13bb5d-a9f8-4039-b9dd-346d9ef8f388",
+    "title": "Stock Music & Audio",
+    "slug": "stockmusic",
+    "icon": "music",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "fa8c9d72-1269-45a9-87a7-638493a0b7c2",
+    "title": "Exposure, Shutter Speed, ISO & Frame Rate Calculators",
+    "slug": "exposurecalc",
+    "icon": "camera-shutter",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "f7f6bb71-0b77-4948-8516-fffc1a0995b3",
+    "title": "✨ Freelance Platforms ( All Roles )",
+    "slug": "freelanceplatforms",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "f609b9dc-5142-4528-bb8e-3122349c8285",
+    "title": "Background Clip Libraries",
+    "slug": "backgroundclips",
+    "icon": "video-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "f5b41c42-1d26-4f63-8ccd-1be1ab9f7652",
+    "title": "Film Lighting Equipment & Modifiers",
+    "slug": "lightingequipment",
+    "icon": "light",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "f51dd7ea-ccd4-4a37-8c33-605ce4d83ea8",
+    "title": "Tripods, Monopods & Fluid Heads",
+    "slug": "tripods",
+    "icon": "camera-stand-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "f4acebbb-72d1-4080-988f-f703a8122504",
+    "title": "Color Charts & Camera Matching Resources",
+    "slug": "colorcharts",
+    "icon": "color-picker",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "f269e35b-c6ad-4009-802d-a54a9bb4a652",
+    "title": "Video Storage & Media Management",
+    "slug": "videostorage",
+    "icon": "document-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "f172bb89-2056-417b-9b66-349b4f3e64b1",
+    "title": "Script Formatting & Industry-Standard Tools",
+    "slug": "scriptformatting",
+    "icon": "script",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "ef405153-f70e-414e-ae2b-056ce0e52e53",
+    "title": "🤖 AI Tools & Websites",
+    "slug": "aitools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "eea0fa76-5d9e-4c84-86d4-90a670e0d807",
+    "title": "Shot List Creation & Management",
+    "slug": "shotlists",
+    "icon": "things",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "ee3bda25-8bb9-42d3-9c90-a9974e2caf7c",
+    "title": "Script Breakdown & Scheduling",
+    "slug": "scriptbreakdown",
+    "icon": "plan",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "ed3f8e90-ba9f-4d6f-8e14-3730dbcd2932",
+    "title": "Stock Video | Footage",
+    "slug": "stockvideo",
+    "icon": "video-5",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "e215d598-fb59-400f-9c8c-e58e5365aada",
+    "title": "Professional Color Grading Software",
+    "slug": "colorgrading",
+    "icon": "colors",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "e000ac4a-ac28-4490-bdfc-1de41f02a7a4",
+    "title": "Location Sound Recording Software",
+    "slug": "locationsound",
+    "icon": "recoder",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "de4a71b8-91d2-4055-a49d-c3d73e900f45",
+    "title": "Stock Photos for Videos",
+    "slug": "stockphotos",
+    "icon": "photos",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "dbfd9807-7ee4-41ef-a0b5-436599e43eb9",
+    "title": "Footage Cataloging, Tagging & Search",
+    "slug": "footagecatalog",
+    "icon": "document-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "db09d3f5-b9e0-40f6-a0e8-2222fc108000",
+    "title": "AI Stock Photos & Videos",
+    "slug": "aistock",
+    "icon": "ai-stock-img",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "d59eba32-93a5-4683-818e-bad0ada7d3c1",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "d231259c-44f7-47e2-b555-f97c187af509",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "d107067d-ff94-477d-a67e-73df125733ff",
+    "title": "🏀 Other Ways of Monetization",
+    "slug": "monetization",
+    "icon": "",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "d08fdce1-7d58-4d70-a21f-d54a5ffbaa60",
+    "title": "⏯️ YouTube Content Creation",
+    "slug": "ytubecc",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "cfda7a28-cb72-4818-bd4a-ff2bebd70834",
+    "title": "Field Recorders & Production Audio Equipment",
+    "slug": "fieldrecorders",
+    "icon": "audio-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "cf514a66-08c2-4b0a-82de-70f2ef033ba1",
+    "title": "Story Structure & Beat Sheet Tools",
+    "slug": "storystructure",
+    "icon": "tv",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "cd3aca26-7631-497c-84da-daca947a1d7b",
+    "title": "Production Budgeting & Cost Estimation",
+    "slug": "budgeting",
+    "icon": "data-analysis",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "c9680a6b-ae38-494a-b1d7-485f89bf868d",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "c920296f-1494-4e8a-9698-b51e60177a93",
+    "title": "Dialogue Editing & Cleanup",
+    "slug": "dialoguecleanup",
+    "icon": "speak",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "c37d7b52-7424-404a-a820-84cd0cc0ac76",
+    "title": "Audio Sync & Timecode Tools",
+    "slug": "timecode",
+    "icon": "timestamp",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "bf1aadce-26e2-4b45-b3a4-60694c1f99ad",
+    "title": "Color Temperature & White Balance Tools",
+    "slug": "whitebalance",
+    "icon": "color-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "ba3166a3-5c8f-4e87-861b-a3d619ee98bf",
+    "title": "Camera & Cinema Camera Resources",
+    "slug": "equipments",
+    "icon": "video-editing",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "b9d2e784-31ce-4020-801a-f4fb177d18b4",
+    "title": "🛣️ Roadmap",
+    "slug": "roadmap",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "b701f206-a28f-4f12-81e9-7fe40cd9a7ec",
+    "title": "Professional Video Editing Software",
+    "slug": "videoeditingtools",
+    "icon": "premiere",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "b627c16b-30af-45a8-a088-81c54bcdc9dd",
+    "title": "☀️ Rent Your Gears",
+    "slug": "rentgears",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "b18c3b30-a7e9-4122-89c3-8df0df53aa53",
+    "title": "Lighting Rental & Equipment Hire",
+    "slug": "lightingrental",
+    "icon": "rent",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "b16e9ccc-7068-4d48-9b0e-88dc7761eba7",
+    "title": "Camera Mounting & Rigging Accessories",
+    "slug": "mounting",
+    "icon": "camera-stand",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "ae0fa18e-94f3-489f-9d8b-01f763ee9f5f",
+    "title": "Podcasts / Interviews",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "acf66001-fa98-4724-8541-934596877a03",
+    "title": "Events | Meetups | Conferences",
+    "slug": "designevents",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "a920d7b5-ed52-41b3-8613-1b2dff285b7b",
+    "title": "Sound Effects",
+    "slug": "soundeffects",
+    "icon": "sound-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "a4536ad2-31d9-4bbb-9b28-d27a9cf7d8bc",
+    "title": "Shooting Board & Camera Setup Planning",
+    "slug": "shootingboard",
+    "icon": "camera",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "9e0cbb50-cbb2-41ed-a595-c83247a32c1b",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "9c4f1d34-a248-4d74-95ed-d089b3e49b13",
+    "title": "B-Roll & Establishing Shot Libraries",
+    "slug": "broll",
+    "icon": "reel-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "944f66f5-e506-480d-b69a-6f5da21485f3",
+    "title": "Nonlinear Editing (NLE) Comparison Tools",
+    "slug": "nlecompare",
+    "icon": "video-editor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "92656f09-0519-4261-97f9-b593b749d961",
+    "title": "Beginner & Lightweight Video Editors",
+    "slug": "beginnereditors",
+    "icon": "video-editing",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "90ab315f-a81f-4fc5-9e94-a20d1f45fd95",
+    "title": "🎯 Portfolio Building",
+    "slug": "portfoliobuilding",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "8ffa126a-34c6-4d68-b20c-1c7d11ceea7a",
+    "title": "Gimbals & Camera Stabilization",
+    "slug": "gimbals",
+    "icon": "camera-stand-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "8fbe8156-bc16-4bc2-a249-099d0ef7fd86",
+    "title": "Backup & Disaster Recovery Tools",
+    "slug": "backup",
+    "icon": "directory",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "8de9a129-9847-4f64-ba20-045b1aa2f0d3",
+    "title": "Editing Keyboard Shortcuts & Workflow Resources",
+    "slug": "editingshortcuts",
+    "icon": "keyboard",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "82541e1a-17ab-4a6f-95b5-b572984460fc",
+    "title": "Story Development & Outlining Tools",
+    "slug": "storyoutlining",
+    "icon": "writing",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "81497afe-7358-4e7f-99db-a246f811e639",
+    "title": "Shoulder Rigs, Cages & Camera Rigs",
+    "slug": "camerarigs",
+    "icon": "camera",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "7e04858f-bef5-4ea0-8ae0-dbb8476da6d1",
+    "title": "Shooting Schedule & Call Sheet Generators",
+    "slug": "callsheets",
+    "icon": "calendar-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "7ab8e498-a001-4645-9b8d-84e9232753c7",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "776f450b-6295-4a14-8881-71ab63fc91be",
+    "title": "Video Templates",
+    "slug": "videotemplates",
+    "icon": "videos",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "73200e98-508f-4425-a3be-aa17843c3c02",
+    "title": "Shotgun, Lavalier & Wireless Microphones",
+    "slug": "microphones",
+    "icon": "mic-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "70ef5ca3-8772-48ee-8164-7192e44410d3",
+    "title": "X Accounts & Communities",
+    "slug": "xaccounts",
+    "icon": "x",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "6eb34a58-b42c-4018-96d4-88a0d38a8b8f",
+    "title": "📒 Notion Working Templates",
+    "slug": "notiontemplates",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "6d83ef56-78b4-46f1-a570-81242d0bd9fa",
+    "title": "Shot Coverage & Continuity Planning",
+    "slug": "shotcoverage",
+    "icon": "plan",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "6d45e870-8d39-4937-b01b-7cf82803eded",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "magazines",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "64561c7a-f85d-474a-b063-ab38bb03348d",
+    "title": "Color Correction & Color Matching Tools",
+    "slug": "colorcorrection",
+    "icon": "colors-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "63f8f733-d7e2-4a4d-9e0a-48fc30154ca9",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "636df27f-9058-4ad9-b6fa-826b55d9a6d8",
+    "title": "Screenwriting Software",
+    "slug": "screenwriting",
+    "icon": "writing-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "6279f35e-7627-4b5c-aaa8-28e67700f69b",
+    "title": "Books & E-books",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "5d2bb847-fe9c-42d4-b5da-8ff25d2d7470",
+    "title": "Stock Asset Licensing & Usage Verification",
+    "slug": "assetlicensing",
+    "icon": "license",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "5af50d15-dcda-44ee-bb51-03b5b4a51997",
+    "title": "Production Documents, Forms & Templates",
+    "slug": "miscellaneousresources",
+    "icon": "template",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "54a48337-8152-4e12-ab52-274990747bec",
+    "title": "👩‍💻 Create & Sell Courses",
+    "slug": "sellcourses",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "d107067d-ff94-477d-a67e-73df125733ff"
+  },
+  {
+    "id": "502b36dd-6c15-4951-9823-0f380005b651",
+    "title": "Pre-Production Planning Software",
+    "slug": "preproduction",
+    "icon": "videography",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "4fe525be-41b0-415f-891b-ee9bb93a7fd8",
+    "title": "Niches",
+    "slug": "niches",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "4f0e4b11-f1b9-4bf5-a978-f354e3dac4c0",
+    "title": "Sound Effects & Ambient Audio Libraries",
+    "slug": "ambientaudio",
+    "icon": "sound-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "4bf5ead6-87f5-4039-9599-4f594945783e",
+    "title": "Noise Reduction & Audio Restoration",
+    "slug": "noisereduction",
+    "icon": "sound-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "48e7e30f-0077-4418-844b-f1de6f09a31c",
+    "title": "🧙 Personal Branding",
+    "slug": "personalbranding",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "419b824f-19ac-4bf5-aa82-9fc6e69f1070",
+    "title": "Audio Monitoring & Headphone Tools",
+    "slug": "audiomonitoring",
+    "icon": "headphone",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "410e7f20-fe81-4f7b-848f-61cb8d36a15f",
+    "title": "Script Breakdown & Continuity Tools",
+    "slug": "scriptcontinuity",
+    "icon": "writing-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "3a5674f3-44d0-463f-ba93-1294d485cb33",
+    "title": "Production Management & Task Tracking",
+    "slug": "productionmanagement",
+    "icon": "management",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "38e237de-f0ba-4c23-8b2b-2666e2a317ac",
+    "title": "LUTs (Look-Up Tables) & LUT Management",
+    "slug": "lutmanagement",
+    "icon": "folder-management",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "38aa7c15-3d3c-44c6-bd0f-b1a459a7b517",
+    "title": "💼 Job Boards",
+    "slug": "jobboards",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "38838b0e-9989-439b-aaf1-ae3e20a51f57",
+    "title": "Audio Editing & Digital Audio Workstations (DAWs)",
+    "slug": "audioeditingtools",
+    "icon": "audio-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "36cadf2b-1c1e-4525-a3b5-0aaaf2f18166",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "34b62771-21a7-49f9-902c-87414486a1b8",
+    "title": "Royalty-Free Music Libraries",
+    "slug": "royaltyfreemusic",
+    "icon": "music",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "319d2e55-3cb6-4df6-b588-443ab8b834cf",
+    "title": "Storyboarding Software",
+    "slug": "storyboarding",
+    "icon": "storyboard",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "2ac12ee6-ae2f-4360-b048-d1aac81bc8dc",
+    "title": "🧸 Instagram Pages",
+    "slug": "instagrampages",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "2357eb4b-e005-4ea6-8651-10078b04dae5",
+    "title": "Licensing & Usage Rights Resources",
+    "slug": "usagerights",
+    "icon": "license",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "21ff7111-79ef-47db-8dd8-fcfe9f12080b",
+    "title": "Production Contracts & Agreements",
+    "slug": "contracts",
+    "icon": "contract",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "21540ef7-e8a2-48f4-82d7-7ff5f51963b1",
+    "title": "Camera Setup & Technical Reference Tools",
+    "slug": "camerasetup",
+    "icon": "video-cam-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "1c36039b-3b7e-4540-b93c-f530ec6d1f40",
+    "title": "Stock Video & Footage Libraries",
+    "slug": "stockfootagelibraries",
+    "icon": "video-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "1a28d10b-ce2d-4f8b-8fac-06c0060a9941",
+    "title": "Lens Comparison & Lens Database Tools",
+    "slug": "lenses",
+    "icon": "camera-lese",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "19f346f3-5feb-4bb2-afab-f60633c81d88",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "1850ce52-3ab0-463f-8a47-9208e94a89ac",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "166d99ef-4d3f-4861-8af5-287444fed756",
+    "title": "Film Copyright & Intellectual Property Resources",
+    "slug": "copyright",
+    "icon": "copyright",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "0fdf737b-5382-431c-90c6-12fca0b58380",
+    "title": "Specific YouTube Playlists / Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "0ee3882a-ecf0-4e8f-b257-92c264158394",
+    "title": "☎️ Consultation( Free / Paid 1:1 Sessions )",
+    "slug": "consultation",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "d107067d-ff94-477d-a67e-73df125733ff"
+  },
+  {
+    "id": "08e98193-e48f-47ca-a979-dcae4cc800a0",
+    "title": "Music Licensing Platforms",
+    "slug": "musiclicensing",
+    "icon": "music",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "04983279-7378-4185-8271-73dccbc781a0",
+    "title": "Cloud Storage for Video Production",
+    "slug": "cloudstorage",
+    "icon": "cloud-storage",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  },
+  {
+    "id": "028dd22d-523d-4077-a2f3-1a29ad517af0",
+    "title": "Lighting Setup & Diagram Tools",
+    "slug": "lightingdiagrams",
+    "icon": "light",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "20851a8f-2f5d-48e0-8aa2-32118d81b0e7"
+  }
+]

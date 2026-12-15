@@ -1,0 +1,911 @@
+[
+  {
+    "id": "ee3d126d-ec9c-4c95-86ff-682d63d80f68",
+    "title": "👩‍💻 Create & Sell Courses",
+    "slug": "sellcourses",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "016a122f-140d-4f73-89e0-9f1d39d034b7"
+  },
+  {
+    "id": "e6c202b0-ab90-46c6-b4dc-0d8e9022b94d",
+    "title": "⁉️ Client Questionnaire",
+    "slug": "clientquestionnaire",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "35a7b8e1-6d92-47e2-86ea-f360404e5eeb"
+  },
+  {
+    "id": "b800faa7-c501-4571-868b-edb9dfdd5483",
+    "title": "🧑‍💻 Make & Sell Game Source Code",
+    "slug": "sourcecode",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "016a122f-140d-4f73-89e0-9f1d39d034b7"
+  },
+  {
+    "id": "85a734d4-3135-4961-8de9-e4c6d31b3510",
+    "title": "🪷 Make & Sell 2D/3D Game Assets",
+    "slug": "sellgameassets",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "016a122f-140d-4f73-89e0-9f1d39d034b7"
+  },
+  {
+    "id": "805e07d8-8bc4-4d27-9638-84313f8b3635",
+    "title": "🎮 Build & Monetize Your Own Game",
+    "slug": "monetizegame",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "016a122f-140d-4f73-89e0-9f1d39d034b7"
+  },
+  {
+    "id": "6b888e48-b58d-4f72-85ed-5480130dc208",
+    "title": "🧙 Personal Branding",
+    "slug": "personalbranding",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "6acf7040-3087-4013-8077-7b3a385ea6e5",
+    "title": "Niches | Sub-fields",
+    "slug": "niches",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "481af400-be4b-4b09-b74e-8aaf785a1047",
+    "title": "☎️ Consultation( Free / Paid 1:1 Sessions )",
+    "slug": "consultation",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "016a122f-140d-4f73-89e0-9f1d39d034b7"
+  },
+  {
+    "id": "441dc652-ad28-4f43-b7fe-77b01c982fca",
+    "title": "📃 Contract",
+    "slug": "contract",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "35a7b8e1-6d92-47e2-86ea-f360404e5eeb"
+  },
+  {
+    "id": "202857fc-da88-4c5c-9faf-c4a33b4ca53b",
+    "title": "🪙 Invoice",
+    "slug": "invoice",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "35a7b8e1-6d92-47e2-86ea-f360404e5eeb"
+  },
+  {
+    "id": "1efef39a-a682-400f-9e51-d136a7d38de8",
+    "title": "🛣️ Roadmap",
+    "slug": "roadmap",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "UPCOMING",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "16bdbcf3-d974-4372-b7c3-f1fc4476b378",
+    "title": "🥇 Participate in Game Jam",
+    "slug": "participategamejam",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "016a122f-140d-4f73-89e0-9f1d39d034b7"
+  },
+  {
+    "id": "35a7b8e1-6d92-47e2-86ea-f360404e5eeb",
+    "title": "🎛️ Questionaries | Contract | Invoice",
+    "slug": "questionaries",
+    "icon": "",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "016a122f-140d-4f73-89e0-9f1d39d034b7",
+    "title": "Other Ways of Monetization ( Coming Soon )",
+    "slug": "monetization",
+    "icon": "money",
+    "contentType": "subcategory_list",
+    "status": "UPCOMING",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "fed4a4cb-d035-4e7e-bbf2-63830fc81e06",
+    "title": "Visual Scripting & Node-Based Logic",
+    "slug": "nodelogic",
+    "icon": "network-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "f6c42b9f-9eeb-4142-9d54-5e8a47163217",
+    "title": "Podcast",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "f6740af4-2d25-4dae-b1e9-cb6154b63727",
+    "title": "Online Forums | Discussions | Communities",
+    "slug": "forums",
+    "icon": "online-forums",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "f2ab50c8-3092-4ea6-a21a-659fbf8c9a04",
+    "title": "3D Character Animation",
+    "slug": "animation3d",
+    "icon": "people",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "f1f796c6-1605-4a5e-a899-2334e43eca53",
+    "title": "Narrative Design & Story Planning",
+    "slug": "narrativedesign",
+    "icon": "plan-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "f14b3fda-72a8-4510-be85-5c29d784bc4d",
+    "title": "API Documentation & Code Reference",
+    "slug": "apidocs",
+    "icon": "openapi",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "ed94249f-83bf-4482-bea8-78b7ad40f882",
+    "title": "Texturing & Material Authoring",
+    "slug": "texturing",
+    "icon": "pattern-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "eca1288d-1d6b-4995-8e20-0822bbd9f258",
+    "title": "Procedural Content Generation (PCG)",
+    "slug": "pcg",
+    "icon": "3d",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "ebde2a36-7ccf-46b8-bc31-744ad155f20c",
+    "title": "Audio Middleware (Wwise, FMOD)",
+    "slug": "audiomiddleware",
+    "icon": "sound-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "e75a1518-6bd1-498b-82dd-9ea3ab6f071b",
+    "title": "Internships | Entry Jobs Platforms",
+    "slug": "internships",
+    "icon": "internship",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "e71db8a3-4a2b-407e-9007-bae236a02ad3",
+    "title": "🍀 Game Publishing Platforms",
+    "slug": "gamepublishing",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "e601ee2e-9f38-4af8-8e61-e1c2b6719129",
+    "title": "Procedural & Adaptive Music",
+    "slug": "adaptivemusic",
+    "icon": "music",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "e3f4f88c-0d56-4eff-9620-06dbe6f470aa",
+    "title": "IDEs & Code Editors",
+    "slug": "ides",
+    "icon": "vscode",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "dfc7a33d-03d8-4300-893e-cabd4dad8739",
+    "title": "Facial Animation & Lip Sync",
+    "slug": "lipsync",
+    "icon": "character",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "dfb41e1d-2705-4fbb-b3b6-9ec798fb1a54",
+    "title": "Interview Prep",
+    "slug": "interviewprep",
+    "icon": "interview",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "dc00972a-f0aa-4619-b8f9-7ea1ba16292c",
+    "title": "Hackathons | Competitions | Challenges",
+    "slug": "gamejam",
+    "icon": "trophy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "d89d61d6-84ee-4aff-9165-edfc3796ce6a",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "d25bb88d-e050-4990-a9a5-3fa93907bfab",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "cb8c75dc-b136-4abe-9151-9250265caa8e",
+    "title": "Game Development Utility Tools",
+    "slug": "utilitytools",
+    "icon": "things-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "caf142e1-3ae3-42c4-825c-886a4cf656da",
+    "title": "🧸 Instagram Pages [For Inspiration]",
+    "slug": "instagrampages",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "c9c54c2c-b171-4f94-ae91-78169d250e8a",
+    "title": "Debugging & Code Inspection",
+    "slug": "debugging",
+    "icon": "bug",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "c518324d-530e-44d0-b0c8-fa2d93a20e62",
+    "title": "Game Development SDKs & Frameworks",
+    "slug": "gamesdks",
+    "icon": "sdk",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "c19d9559-48b7-4b36-8d9d-73ce15cb6c7f",
+    "title": "Game Design Document (GDD) Tools",
+    "slug": "gddtools",
+    "icon": "folder-document",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "c0cad759-c0cc-43eb-a117-26dfa5fa3729",
+    "title": "Portfolio Building Platforms",
+    "slug": "portfoliobuilding",
+    "icon": "portfolio",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "bfa0b5e0-3978-40e4-9f53-f0ffea7eed32",
+    "title": "2D Drawing & Digital Painting",
+    "slug": "digitalpainting",
+    "icon": "pencil2d",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "bedc3d1a-4c48-4b4a-8742-f674b1fcc6fb",
+    "title": "Motion Capture & Retargeting",
+    "slug": "mocap",
+    "icon": "motion",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "bd6f3e02-7856-4ce8-beb9-924481410229",
+    "title": "2D Game Engines",
+    "slug": "gameengines",
+    "icon": "godot",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "bcc553b7-3fb9-4d3c-9c20-a637435a0ad8",
+    "title": "Specific YouTube Playlists | Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "b1e72e93-86fc-4baf-83c0-c22b09b7dbbf",
+    "title": "Character Creation & Customization",
+    "slug": "charactercreation",
+    "icon": "character",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "adcf1792-73dd-46f1-9cfd-f7c284cef928",
+    "title": "Browser-Based Game Engines",
+    "slug": "browserengines",
+    "icon": "playcanvas",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "a8f2e364-11b9-4e6c-a553-d0bb5d43c171",
+    "title": "Rapid Game Prototyping",
+    "slug": "rapidprototyping",
+    "icon": "gdevelop",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "8105323b-f863-4b71-b0bf-293c78b43ad0",
+    "title": "Terrain Generation",
+    "slug": "terrain",
+    "icon": "environment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "7ea9fd30-461e-4b8e-901a-27f6a8faa837",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "7e6e0ea1-ffff-440f-990e-4aae806e9841",
+    "title": "Books & E-books",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "7d510e90-b478-4574-a56e-fbbb535e5ba4",
+    "title": "Free & Open-Source Game Assets",
+    "slug": "freeassets",
+    "icon": "things-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "7c3471fc-c518-4d63-a3a5-3377ac71802f",
+    "title": "Resume/CV Builders | Scanner | ATS Checker",
+    "slug": "resumebuilders",
+    "icon": "resume",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "7c2c327f-88c0-474e-b4b4-9922f3f0ade8",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "7c1a6783-acbf-4d07-8b2f-4763da907905",
+    "title": "💁‍♂️ References | RoadMap | Documentation",
+    "slug": "references",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "7759edc2-5688-402c-ad02-b488aa23065c",
+    "title": "3D Level & Environment Editors",
+    "slug": "leveleditors3d",
+    "icon": "3d-shape",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "6d494365-d8c0-4e45-8776-07b60fe8645d",
+    "title": "Git Clients & GUI Tools",
+    "slug": "gitclients",
+    "icon": "git",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "6891d3a6-3e6f-4709-b1e8-423ef56b0618",
+    "title": "World Building & Scene Layout",
+    "slug": "worldbuilding",
+    "icon": "environment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "67c77100-e52c-449d-a6e3-48ba6192c462",
+    "title": "Visual Scripting Environments",
+    "slug": "visualscripting",
+    "icon": "code-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "67018f60-a9b9-4c72-b92f-d271829d495b",
+    "title": "Vector Graphics & UI Illustration",
+    "slug": "vectorgraphics",
+    "icon": "illustration",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "6646f080-4fcd-40d6-add7-28d45ff0dd90",
+    "title": "Slack Communities | Groups",
+    "slug": "slackcommunities",
+    "icon": "slack",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "65e8c965-9a14-4a3c-adb1-f75373d06c1f",
+    "title": "Pixel Art & Sprite Creation",
+    "slug": "pixelart",
+    "icon": "environment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "600a7e50-c32e-4ea3-9adb-64e24d392d2d",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "5dc6f2dd-b805-4e6f-9f87-636686345319",
+    "title": "2D Level Editors",
+    "slug": "leveleditors2d",
+    "icon": "environment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "5cbb7c90-41c2-4054-abe0-77f5c2ea0e6b",
+    "title": "Music Composition & Production",
+    "slug": "musiccomposition",
+    "icon": "audio-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "58bc1db5-392a-4a57-bcb3-b8e49c96f7fb",
+    "title": "Rigging & Skinning",
+    "slug": "rigging",
+    "icon": "sharpe-rigging",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "56c4459a-1101-4ad3-894a-77c3855931cc",
+    "title": "Open-Source Game Engines",
+    "slug": "opensourceengines",
+    "icon": "opensource",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "546efdc8-e084-4178-8c82-5a5153e611d1",
+    "title": "Physics & Gameplay Experimentation",
+    "slug": "physicsexperiments",
+    "icon": "balance",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "5340afc6-055d-4e38-81d9-08230a4e0708",
+    "title": "🤖 AI Tools & Websites",
+    "slug": "aitools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "50965de0-6e33-4a0c-8770-046b8d8dd094",
+    "title": "Mechanics & Balance Design",
+    "slug": "mechanicsdesign",
+    "icon": "balance-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "4d7e7813-9131-4ce1-b7a5-1370a41d7400",
+    "title": "Game Engine Asset Stores & Marketplaces",
+    "slug": "gameassets",
+    "icon": "things-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "4cd02efa-bf1a-430f-9c14-0d3787aa2a78",
+    "title": "Job Boards ( Remote | Hybrid | On-site )",
+    "slug": "jobboards",
+    "icon": "job",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "4cc08f45-e117-4980-9cdc-118a863dacf4",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "4a751b35-c61b-4136-ad9e-57ce0c35b594",
+    "title": "3D Modeling & Sculpting",
+    "slug": "modeling3d",
+    "icon": "blender",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "45bbc601-f182-41d3-bd7e-a43b6bc6d3da",
+    "title": "Events | Meetups | Conferences |Summits | Expo",
+    "slug": "events",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "43f296e3-542a-4f4f-9484-b0643afed8d7",
+    "title": "3D Game Prototyping",
+    "slug": "prototyping3d",
+    "icon": "3d",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "43b7a676-7ce1-4e36-9108-0219559b79a0",
+    "title": "Procedural Animation",
+    "slug": "proceduralanimation",
+    "icon": "animation",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "3da8088d-0c26-4363-b0a4-3d1150572bb1",
+    "title": "Freelance Platforms",
+    "slug": "freelanceplatforms",
+    "icon": "freelance",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "3cd705a5-2f26-414a-b1e9-4fb7e840351f",
+    "title": "X Accounts & Communities",
+    "slug": "xaccounts",
+    "icon": "x",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "3be5878c-096c-4cca-ae25-ff07d6511f61",
+    "title": "Digital Audio Workstations (DAWs)",
+    "slug": "audioediting",
+    "icon": "audio",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "3b801dd4-2790-4fc3-8f51-9fc60a09f367",
+    "title": "Quest & Mission Design",
+    "slug": "questdesign",
+    "icon": "trophy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "39146a9d-6fea-4fe5-be86-fe9b165446c9",
+    "title": "Reusable Code Libraries & Components",
+    "slug": "codelibraries",
+    "icon": "ui-component",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "37c5514b-bd8f-4360-975e-9007f0d859aa",
+    "title": "🪴 Game Design Resources",
+    "slug": "gamedesign",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "32affad6-8597-4b20-8848-bc321cacd0c6",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "305e9ab2-9950-41bc-9186-c606b5312935",
+    "title": "2D Game Prototyping",
+    "slug": "prototyping2d",
+    "icon": "animation",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "2beb249c-255c-46bb-8461-1aca8ef5e269",
+    "title": "🎶 Stock Music & Audio",
+    "slug": "stockmusic",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "280203cc-dc57-4dde-a9b9-7d95d6643406",
+    "title": "Git Hosting & Code Repositories",
+    "slug": "githosting",
+    "icon": "github",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "27e89a12-8a27-4fe3-b339-9ff2782efdb8",
+    "title": "2D Animation",
+    "slug": "animation2d",
+    "icon": "pencil2d",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "25dc677d-07b9-48da-b5ef-1b2185906add",
+    "title": "📜 Languages | Libraries | Frameworks",
+    "slug": "languages",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "22f73d0e-9010-4aa7-88c3-b42961643d2e",
+    "title": "Game Design & Systems Modeling",
+    "slug": "systemsmodeling",
+    "icon": "website-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "1db42e4c-e08b-4155-9662-997e8bdc9aee",
+    "title": "Engine Plugins & Extensions",
+    "slug": "engineplugins",
+    "icon": "character",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "1d956dba-fe94-4772-85ab-8444129ebb6f",
+    "title": "Programming Language Toolchains",
+    "slug": "toolchains",
+    "icon": "progming-lang",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "1d798763-5477-4f78-a49d-7f376d9be32c",
+    "title": "📺 Stock Video & Footage",
+    "slug": "stockvideo",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "17988508-8408-49c9-a824-88881b185a40",
+    "title": "Dialogue & Branching Narrative Editors",
+    "slug": "dialogueeditors",
+    "icon": "chat",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "17737136-ffc9-4983-80c5-5233afc0d0f8",
+    "title": "In-Engine Audio Implementation",
+    "slug": "engineaudio",
+    "icon": "audio-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "151c9012-8834-4cb0-835b-1542fe7ab45c",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "150653ba-4ac8-442b-9ca6-e3fc19d9b1d6",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "12db292e-9444-4236-a944-1d71d8cff98b",
+    "title": "Voice Recording & Dialogue Editing",
+    "slug": "voicerecording",
+    "icon": "listen",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "10aade82-a896-485a-ba1b-dd1051f9139f",
+    "title": "3D Game Engines",
+    "slug": "engines3d",
+    "icon": "unity",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "0fc9fa45-f7cb-4917-bf58-eb4ff1dc386a",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "0eda52e3-81de-4ae4-998f-820443043d8f",
+    "title": "UI Kits, Templates & Starter Assets",
+    "slug": "uikits",
+    "icon": "template-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "082b5d75-cdef-4d5a-8cc3-0086199707ba",
+    "title": "Dungeon, Map & Room Generators",
+    "slug": "mapgenerators",
+    "icon": "map",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "06e2ddf1-ecb7-47c2-837b-ab557dded4a0",
+    "title": "Sound Effects Creation & Editing",
+    "slug": "soundeffects",
+    "icon": "sound-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  },
+  {
+    "id": "00e02b68-f8f5-4112-98ee-61c9d4640baf",
+    "title": "Interactive Prototypes",
+    "slug": "interactiveprototypes",
+    "icon": "prototype",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "f2ec51cd-6273-44d1-8a12-f4ee4b66b6cb"
+  }
+]

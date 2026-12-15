@@ -1,0 +1,974 @@
+[
+  {
+    "id": "ff5300d9-8dbb-48a1-a05c-828120f093c0",
+    "title": "Compositing Extensions",
+    "slug": "compositing",
+    "icon": "videograph-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "fac403c6-d376-4f38-91c8-ce595ce47f46",
+    "title": "🈁 Connect with YouTubers",
+    "slug": "youtubers",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f4344515-eafb-429e-9352-fb4ea8c9d2c6"
+  },
+  {
+    "id": "fa7c44e6-5924-4f3e-a8d9-ac3ea5cf198c",
+    "title": "LUTs / Presets / Templates",
+    "slug": "lutspresets",
+    "icon": "video-monitor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "f4344515-eafb-429e-9352-fb4ea8c9d2c6",
+    "title": "🏆Finding & Acquiring Clients",
+    "slug": "findingclients",
+    "icon": "",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "f0d68e74-599c-4e38-8505-538dc372d769",
+    "title": "📩 Cold Emailing ( Template Included )",
+    "slug": "coldemailing",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f4344515-eafb-429e-9352-fb4ea8c9d2c6"
+  },
+  {
+    "id": "f08d93ae-2d56-47ae-bac4-30e16c75e3af",
+    "title": "Noise Reduction Tools",
+    "slug": "noisereduction",
+    "icon": "sound",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "efa1af95-c621-48c7-916d-fc567468d853",
+    "title": "Editing Presets",
+    "slug": "editingpresets",
+    "icon": "videoediting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "ef9dfbe2-0be5-47ad-9db2-2d62923f4658",
+    "title": "Text-based AI Video Editors",
+    "slug": "textbasedediting",
+    "icon": "video-editor-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "ec332e44-2277-4c70-844c-af767a028a64",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "eb7fd159-5d1b-458a-8334-39c0ebd6d800",
+    "title": "Niches | Specializations",
+    "slug": "niches",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "ea8e18aa-b207-44dd-88f9-7172695edfb7",
+    "title": "🎥 Long-Form YouTube Video Editing",
+    "slug": "longformvideoediting",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "6e15b88d-9a23-446e-bffe-15b197075792"
+  },
+  {
+    "id": "e5c71f17-de5e-403f-b9ad-ed2b54db6017",
+    "title": "AI Video Gen Tools",
+    "slug": "aivideo",
+    "icon": "ai-video-gen",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "e4a701ee-9255-4a8c-be29-a978c30780b4",
+    "title": "▶️ Connect & collaborate with YouTubers",
+    "slug": "ytubecollaborate",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "491d8801-b8a6-4996-a0e1-58d0789db350"
+  },
+  {
+    "id": "e3a47db4-ccc5-4657-9a14-96be32abd47b",
+    "title": "Freelance Platforms",
+    "slug": "freelanceplatforms",
+    "icon": "freelance",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "e32674ce-eca9-4ff6-b5cb-abd0b56fbba3",
+    "title": "Video Communication & Screen Sharing Platforms",
+    "slug": "videocalls",
+    "icon": "video-call",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "e1cf0c91-f599-450e-9828-e2d19c5c2c13",
+    "title": "Podcasts/Interviews",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "df9aff43-313f-431a-a72e-ab684525863c",
+    "title": "Mobile Video Editing Apps",
+    "slug": "mobileapps",
+    "icon": "mobile-apps",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "d4100065-d37a-421a-bd0f-828aac690cef",
+    "title": "Video Effects",
+    "slug": "videoeffects",
+    "icon": "execution",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "cfd1ef88-6af7-40a9-8d58-0d7ad2b4ce16",
+    "title": "Automatic Transcription Tools",
+    "slug": "transcription",
+    "icon": "listen",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "cf3e3cf9-b34e-4393-8f24-4fadad3349d8",
+    "title": "👩‍💻 Create & Sell Courses",
+    "slug": "sellcourses",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "491d8801-b8a6-4996-a0e1-58d0789db350"
+  },
+  {
+    "id": "ccfbecd3-9d03-470a-8c78-acb5fb70a1cf",
+    "title": "🎛️ Questionaries | Contract | Invoice",
+    "slug": "questionaries",
+    "icon": "",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "c6608a15-5add-4907-8623-9a8804507ab8",
+    "title": "LUT Management Tools",
+    "slug": "lutmanagement",
+    "icon": "folder-management",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "c611e1f6-f93d-4dea-94b7-32dce3761571",
+    "title": "USB Hubs, Docking Stations & Connectivity",
+    "slug": "docking",
+    "icon": "cable",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "c522f548-4642-425f-ae4c-fafc67ab211c",
+    "title": "AI Video Clipping tools",
+    "slug": "aiclipping",
+    "icon": "video-editing",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "c4417164-eadb-43e3-b66d-281494a81201",
+    "title": "📃 Contract",
+    "slug": "contract",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "ccfbecd3-9d03-470a-8c78-acb5fb70a1cf"
+  },
+  {
+    "id": "c2f2c597-4390-480e-a3b4-d243d8887a85",
+    "title": "Find Recent Startups | Product Launch Directories",
+    "slug": "recentlyfundedstartups",
+    "icon": "entrepreneurship-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "bfe1bbb9-49f7-4f6f-abf2-da52b36a5a20",
+    "title": "Multilingual Caption Tools",
+    "slug": "captiontranslation",
+    "icon": "language",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "bfc4419d-28bc-481d-9ef8-ab8c11584ab8",
+    "title": "Stylized Filters",
+    "slug": "filters",
+    "icon": "vdieo-4",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "bd513878-4e5e-4628-b607-4ea66e2154f8",
+    "title": "ChatGPT plugins for Editors",
+    "slug": "plugins",
+    "icon": "chatgpt",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "b8f05aa4-d66c-4276-9b61-d2da5f8901fa",
+    "title": "Portfolio Building Platforms",
+    "slug": "portfolio",
+    "icon": "portfolio",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "b7748663-0f53-4669-a308-2f2281ceee4e",
+    "title": "☎️ Consultation( Free / Paid 1:1 Sessions )",
+    "slug": "consultation",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "491d8801-b8a6-4996-a0e1-58d0789db350"
+  },
+  {
+    "id": "b0ed23e9-ca9f-4f9e-8145-0d75d5db67a3",
+    "title": "Client Approval Platforms",
+    "slug": "clientapproval",
+    "icon": "approval",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "af9a9885-5f04-4eca-864a-59ae61dc16cd",
+    "title": "🤖 AI Tools & Websites",
+    "slug": "aitools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "af4692ec-1f52-4c1a-8d03-c9971320c484",
+    "title": "🧙 Personal Branding",
+    "slug": "personalbranding",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "ac23c70c-7147-4b2c-82d9-9dc7a4541019",
+    "title": "Speed-Ramp Presets",
+    "slug": "speedramp",
+    "icon": "video-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "a9399ec0-e2e6-4bab-862b-d12721981bd6",
+    "title": "Large File Transfer Tools",
+    "slug": "filetransfer",
+    "icon": "folder-transfer",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "a51faa5a-b227-4291-81ec-8142a2442286",
+    "title": "🪙 Invoice",
+    "slug": "invoice",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "ccfbecd3-9d03-470a-8c78-acb5fb70a1cf"
+  },
+  {
+    "id": "a4e6abbb-b1e3-4dd4-9896-86cfdcb2322e",
+    "title": "X Accounts & Communities",
+    "slug": "xaccounts",
+    "icon": "x",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "a3e5ebf8-69df-4c68-8b1f-1241d42d6b37",
+    "title": "Collaboration & Whiteboard Tools",
+    "slug": "whiteboards",
+    "icon": "whiteboard",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "a3d14606-44f5-421f-8d96-65eaabe8ab26",
+    "title": "Audio Editors",
+    "slug": "audioeditingtools",
+    "icon": "audio-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "a16ed14c-a973-4bf7-a0fb-2601a3a06c44",
+    "title": "Color Grading Software",
+    "slug": "colorgrading",
+    "icon": "colors-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "9cd44d99-9efe-4f72-86c7-9c5475826992",
+    "title": "Image Gen AI Tools",
+    "slug": "imagegen",
+    "icon": "midjourney",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "9c62bb87-a19f-41e0-8e3c-4dd8c936bd45",
+    "title": "Keyboards, Mice & Editing Controllers",
+    "slug": "controllers",
+    "icon": "keyboard",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "9a9cf10d-1a0c-4916-9087-74e28a11cb36",
+    "title": "📸 Sell Editable Video Templates",
+    "slug": "videotemplates",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "491d8801-b8a6-4996-a0e1-58d0789db350"
+  },
+  {
+    "id": "981a47d8-0c38-4332-9225-beabab1371a0",
+    "title": "Cloud Storage Tools",
+    "slug": "cloudstorage",
+    "icon": "cloud-storage",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "96d75682-1600-4add-be92-0cd4894958ab",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "9247cd2b-13ad-4d3a-882c-b6f5fe24a309",
+    "title": "Video Templates",
+    "slug": "videotemplates",
+    "icon": "videos",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "874df647-2d57-493b-bd68-049f69657027",
+    "title": "Professional Non-Linear Editors (NLEs)",
+    "slug": "nles",
+    "icon": "premiere",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "864c8c1a-ad22-47d2-beaa-47c1d17e4964",
+    "title": "Internships | Entry Jobs Platforms",
+    "slug": "internships",
+    "icon": "internship",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "864290b4-8123-45e2-afaf-06339a11ab65",
+    "title": "SRT/VTT Tools",
+    "slug": "srtvtt",
+    "icon": "video-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "857fbe01-fdbb-44cd-996a-3f5a55a1d72a",
+    "title": "Stock Photos for Videos",
+    "slug": "stockphotos",
+    "icon": "photo",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "852abc2f-81ca-4e89-813b-11ca014242a0",
+    "title": "Background Clip Libraries",
+    "slug": "backgroundclips",
+    "icon": "video-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "8460e82c-23f2-429b-a0c0-b58ca56ca4e7",
+    "title": "Effect Suites",
+    "slug": "effectsuites",
+    "icon": "effect-suites",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "7eb6e900-3d83-496b-b457-734c651e5be9",
+    "title": "Shot-Matching Tools",
+    "slug": "shotmatching",
+    "icon": "things",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "7c8e5f14-b670-4fa8-a31e-b9d1ed177904",
+    "title": "Sound Effects",
+    "slug": "soundeffects",
+    "icon": "sound-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "7b10db71-96d5-4d19-ab94-ef52904a4610",
+    "title": "⁉️ Client Questionnaire",
+    "slug": "clientquestionnaire",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "ccfbecd3-9d03-470a-8c78-acb5fb70a1cf"
+  },
+  {
+    "id": "7899c74a-1d0e-4d0d-ac24-46bdf9eacdc5",
+    "title": "Specific YouTube Playlists / Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "7871989b-7c81-495a-a74f-6371cc323d04",
+    "title": "💁 Collaborate with Influencers | Content Creators",
+    "slug": "collaborate",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "491d8801-b8a6-4996-a0e1-58d0789db350"
+  },
+  {
+    "id": "778e3d8b-ee0d-45db-86db-b391921de516",
+    "title": "Stock Video | Footage",
+    "slug": "stockvideo",
+    "icon": "video-5",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "72e424ce-1d87-4c59-847a-51a1b900c17c",
+    "title": "Video Scopes",
+    "slug": "videoscopes",
+    "icon": "video-6",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "726063f4-2968-453d-8e52-567cf1c4f279",
+    "title": "Speech Enhancement Tools",
+    "slug": "speechenhancement",
+    "icon": "speech",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "6f38d261-fef7-4584-9c08-55a95906a2ec",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "6e15b88d-9a23-446e-bffe-15b197075792",
+    "title": "📜 Defining Services | Pricing | Offer",
+    "slug": "definingservices",
+    "icon": "",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "6df81199-7e0c-406c-a720-ef9b91f052d1",
+    "title": "Freelance Services You Can Provide",
+    "slug": "freelanceservice",
+    "icon": "service",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "6d4bda06-9085-487e-92f8-405665a88cc2",
+    "title": "🗜️ Equipment & Gadgets",
+    "slug": "equipment",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "6ccfe2bc-08df-48d0-86b2-5164f433907f",
+    "title": "Beginner-Friendly Video Editors",
+    "slug": "beginnereditors",
+    "icon": "video-editing",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "6aac6a83-1ba0-4ad1-9b74-3f4cc0e77faa",
+    "title": "🎀 Fundamental Concepts",
+    "slug": "concepts",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "66e77f53-d3fe-4e4e-9027-db6bd4e4d1ef",
+    "title": "Color-Matching Tools",
+    "slug": "colormatching",
+    "icon": "colors",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "63f865bc-880f-4253-ad73-3046b9023dd7",
+    "title": "Dialogue Cleanup Tools",
+    "slug": "dialoguecleanup",
+    "icon": "speak",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "6351342f-bb78-4f3d-aa54-21b271adcf3c",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "619a1ec4-2ef8-4d30-893e-853d7fd9ce56",
+    "title": "🍁 Using LinkedIn",
+    "slug": "linkedin",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f4344515-eafb-429e-9352-fb4ea8c9d2c6"
+  },
+  {
+    "id": "61322053-5f7d-40b1-b738-8a7b34a73645",
+    "title": "Grading Presets",
+    "slug": "gradingpresets",
+    "icon": "color-picker",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "60b703bc-8744-42a7-98d2-8f0658e54e1a",
+    "title": "Stock Music & Audio",
+    "slug": "stockmusic",
+    "icon": "music",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "608d87e7-57a1-44b4-b02f-bc527b57b8ac",
+    "title": "Video Overlays",
+    "slug": "overlays",
+    "icon": "ui-component",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "57db8145-be67-4fa2-a9a9-6fc4a9673d8d",
+    "title": "MCP Servers for Video Editors",
+    "slug": "mcpservers",
+    "icon": "mcp",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "55297631-5825-4008-a96b-13445dead277",
+    "title": "Third-Party Plugins",
+    "slug": "thirdpartyplugins",
+    "icon": "third-party-plugin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "54134233-6f28-4a3f-b968-9a765d76771f",
+    "title": "Computers & Editing Workstations",
+    "slug": "workstations",
+    "icon": "laptop-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "5137364a-b6d5-4ab7-85e4-5de83f609a09",
+    "title": "Desktop Video Editors",
+    "slug": "software",
+    "icon": "video-editor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "4fd7b881-8c92-4bb4-824e-e9daae2f2d4c",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "4f53077c-e833-416c-a888-f415b05d3186",
+    "title": "🍀 Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f4344515-eafb-429e-9352-fb4ea8c9d2c6"
+  },
+  {
+    "id": "4e9b540d-bc68-4e74-bb8c-94721e7abf9b",
+    "title": "🎞️ Sell Stock Videos Footages",
+    "slug": "videosfootages",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "491d8801-b8a6-4996-a0e1-58d0789db350"
+  },
+  {
+    "id": "4e88f744-f38e-4d4f-a4a3-f89e1decf44a",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "4dd4f326-05bd-4162-8e07-778241444c15",
+    "title": "Timestamped Commenting Tools",
+    "slug": "timestampcomments",
+    "icon": "timestamp",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "4db68940-bafc-4c8b-9b5c-6f8d3ca6acac",
+    "title": "📱 Shorts | Reels Editing",
+    "slug": "shortsediting",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "6e15b88d-9a23-446e-bffe-15b197075792"
+  },
+  {
+    "id": "4cc501c9-b4a5-4ca0-b7fa-d18633227cdd",
+    "title": "👩‍💻 Learn & Build in Public",
+    "slug": "buildinpublic",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f4344515-eafb-429e-9352-fb4ea8c9d2c6"
+  },
+  {
+    "id": "4caed390-0ad4-48f9-b839-8d09b32c4657",
+    "title": "👥 Referral from Existing Clients",
+    "slug": "referral",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f4344515-eafb-429e-9352-fb4ea8c9d2c6"
+  },
+  {
+    "id": "49cdf1b2-df6d-433b-9ab6-2f5776082fad",
+    "title": "🛣️ Roadmap",
+    "slug": "roadmap",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "UPCOMING",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "491d8801-b8a6-4996-a0e1-58d0789db350",
+    "title": "Other Ways to Monetization (Comming Soon )",
+    "slug": "monetization",
+    "icon": "money",
+    "contentType": "subcategory_list",
+    "status": "UPCOMING",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "448672c7-08e0-4c7b-ae34-a43c49ea9496",
+    "title": "Browser-Based Video Editors ( Online Editors )",
+    "slug": "videoeditors",
+    "icon": "browser",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "4257743e-a803-4d78-b2a0-0dce79da57e1",
+    "title": "Editing Monitors & Displays",
+    "slug": "monitors",
+    "icon": "video-monitor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "3ca4c5c9-61d2-4689-b19e-f65d8604acb4",
+    "title": "CPUs, GPUs & Hardware Upgrades",
+    "slug": "cpugpu",
+    "icon": "desktop-computer",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "3989e5f7-e453-4034-bfcd-b6fc8b2d1931",
+    "title": "Open-Source Video Editors ( Free Editors )",
+    "slug": "opensourceeditors",
+    "icon": "video-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "333e927f-a253-4d9a-b207-7bfb952db15a",
+    "title": "Events | Meetups | Conferences",
+    "slug": "designevents",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "23a912e9-f45c-431b-bda9-5fef48127eb2",
+    "title": "Frame-Accurate Review Tools",
+    "slug": "framereview",
+    "icon": "frame",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "23642aca-82db-4f68-937d-f1ee37014af0",
+    "title": "Online Forums | Discussions | Communities",
+    "slug": "onlineforums",
+    "icon": "online-forums",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "22c4088e-b0a8-4899-8402-f938a837ff48",
+    "title": "OpenFX (OFX) Plugins",
+    "slug": "openfx",
+    "icon": "open-fx",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "20f2a24f-ece4-4cc1-87f2-560d82fb6149",
+    "title": "Reusable Effect Libraries",
+    "slug": "effectlibraries",
+    "icon": "video-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "1bd4b476-de53-48c1-bbe4-de0478f75d28",
+    "title": "🪙 Recently Funded Startups",
+    "slug": "fundedstartups",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "f4344515-eafb-429e-9352-fb4ea8c9d2c6"
+  },
+  {
+    "id": "1863133b-0b51-4c68-8d01-7596d5d5d202",
+    "title": "🚛 Project Delivery",
+    "slug": "projectdelivery",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "158c2d46-7f7c-4c6a-9347-f37bae7a7324",
+    "title": "Storage Drives & External SSDs",
+    "slug": "storage",
+    "icon": "document-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "14049e35-5dc5-400d-9059-46de7e0355ac",
+    "title": "AI Stock Photos & Videos",
+    "slug": "aistock",
+    "icon": "ai-stock-img",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "111c05f1-1bf8-4e32-94c2-9ed56447c7b1",
+    "title": "Subtitle Generation Tools",
+    "slug": "subtitles",
+    "icon": "subtitle",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "0fe3c6dc-c3fc-4962-a783-95ee25760595",
+    "title": "Transition Packs",
+    "slug": "transitions",
+    "icon": "merge",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "0e619d1b-3666-4682-989e-992448acf840",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "0d9082b1-2a6b-43e3-a4cc-53451a26fd31",
+    "title": "Job Boards ( Remote | Hybrid | On-site )",
+    "slug": "jobboards",
+    "icon": "job",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "0ce1b1d2-ef8a-440a-82b3-e250e12ad238",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "0969129d-26f3-48c4-9aee-a1bc86f19f58",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  },
+  {
+    "id": "080e234c-f25e-4260-a5ee-cabc75752139",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "a2e43d35-50e1-427c-814a-d52fb97b41b6"
+  }
+]
