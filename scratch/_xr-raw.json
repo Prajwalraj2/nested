@@ -1,0 +1,641 @@
+[
+  {
+    "id": "fd2889fb-5034-484c-ae11-ef702f6750d4",
+    "title": "LiDAR & 3D Scanning Applications",
+    "slug": "lidar",
+    "icon": "polycam",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "f98e6d62-7dad-4975-a385-457eb005cec8",
+    "title": "Books & E-books",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "f6cf5cbd-67f1-408e-aa1a-c3e4cafbe357",
+    "title": "3D Modeling & Sculpting Software",
+    "slug": "modelingsoftwares",
+    "icon": "3d",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "f4c96e11-5b4a-4243-ae7f-23743df0eb67",
+    "title": "Events | Meetups | Conferences |Summits | Expo",
+    "slug": "events",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "f034caf5-f3bf-4e6b-91fd-1ae625232e38",
+    "title": "🐚 Important GitHub Repos",
+    "slug": "gitrepos",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "ef4f77df-82ad-4634-8bf0-cafc2123676c",
+    "title": "Gaussian Splatting & NeRF Tools",
+    "slug": "gaussiansplatting",
+    "icon": "environment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "ee10ed62-9081-480e-81ee-8c281a2f4313",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "edb4cf48-18e8-48f1-9562-c5095f50ea74",
+    "title": "X Accounts & Communities",
+    "slug": "xaccounts",
+    "icon": "x",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "ea73b3dd-0516-4eb9-ad56-be20603bf27f",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "ea4898ed-c64d-44d1-9baf-f4cb12c11def",
+    "title": "Reality Capture & Reconstruction",
+    "slug": "realitycapture",
+    "icon": "vr-glass",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "e7021cae-7ef5-4226-9cf3-201316dcd0f2",
+    "title": "Image & Marker-Based Tracking",
+    "slug": "markertracking",
+    "icon": "photo",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "e3426d00-387d-4469-8a23-890d747a0142",
+    "title": "📜 Languages | Libraries | Frameworks",
+    "slug": "languages",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "e21433a1-82c1-45ed-ac2f-3fad1067ce3a",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "e131837c-b9b5-4611-b247-5b34a4694ccf",
+    "title": "Segmentation & Occlusion Tools",
+    "slug": "occlusion",
+    "icon": "segment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "dfc07b52-6e91-4b31-a09e-00481bfcd47c",
+    "title": "Apple visionOS & RealityKit Development",
+    "slug": "visionos",
+    "icon": "apple-vision",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "dab06fa6-eb2a-4f4b-b36e-ab3030c567c4",
+    "title": "OpenXR SDKs & Development Tools",
+    "slug": "openxr",
+    "icon": "xr-sdk",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "d450eb64-59e9-479f-afde-5e4da5e441bc",
+    "title": "Procedural 3D Modeling",
+    "slug": "proceduralmodeling",
+    "icon": "houdini",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "d2c7ca50-4989-4056-bf3d-24e556212d94",
+    "title": "Hand Tracking & Gesture Recognition",
+    "slug": "handtracking",
+    "icon": "hand",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "c8e12bdb-f13c-409d-a61a-0fe469b4cd65",
+    "title": "Visual Positioning & Geospatial AR",
+    "slug": "geospatialar",
+    "icon": "location",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "bfcc5989-f5c6-4484-8a9a-060dd4a7b1ba",
+    "title": "Environment & Level Creation",
+    "slug": "environments",
+    "icon": "environment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "b8620bc9-85b4-47dc-a7e6-37f3a42372e8",
+    "title": "Point Cloud Processing",
+    "slug": "pointcloud",
+    "icon": "cloud",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "b52f1a16-33d4-4616-bddf-31b6f7e20707",
+    "title": "Full-Body & Pose Tracking",
+    "slug": "bodytracking",
+    "icon": "ar-glass",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "af41af15-956b-4b64-bbe4-f2d5adf83ef2",
+    "title": "Internships | Entry Jobs Platforms",
+    "slug": "internships",
+    "icon": "internship",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "a05b9731-b818-415a-a784-ca1a81da62f1",
+    "title": "Slack Communities | Groups",
+    "slug": "slackcommunities",
+    "icon": "slack",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "9eb1d546-d6de-4b64-8ad2-7aa1ef1dc1ee",
+    "title": "Open Source Contribution ( Programs | Helper Websites )",
+    "slug": "opensource",
+    "icon": "opensource",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "9ea4366e-2586-418c-a74c-ff28ea9e27c2",
+    "title": "Object Recognition & Tracking",
+    "slug": "objecttracking",
+    "icon": "object-recognition",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "9a38c15e-b596-44dd-8da4-bf584c8d67be",
+    "title": "Job Roles & Positions",
+    "slug": "jobroles",
+    "icon": "job-role",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "98d8b93d-d1e0-4e41-b7cb-4183d09f1ea1",
+    "title": "Meta Quest / Horizon OS SDKs",
+    "slug": "questsdk",
+    "icon": "meta",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "95c45ec7-d9d7-4f3e-b713-dd81bf330735",
+    "title": "Online Forums | Discussions | Communities",
+    "slug": "forums",
+    "icon": "online-forums",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "927166f8-2830-4343-a422-c45ed807290d",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "927089af-14ba-4083-9ced-4f0c442e6eff",
+    "title": "Real-Time 3D Engines",
+    "slug": "realtime3d",
+    "icon": "circle",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "84b7e00a-4fbe-4aea-aa0a-cb563560bdab",
+    "title": "🔴 TED Talks",
+    "slug": "ted",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "7ed192ff-7e55-4b5f-8eb1-7eefe5f21596",
+    "title": "Haptic Feedback & Interaction",
+    "slug": "haptics",
+    "icon": "architecture",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "79c1a200-7261-44e9-b06d-7e9a5fec172b",
+    "title": "Visual Scripting & No-Code XR Builders",
+    "slug": "nocodexr",
+    "icon": "shapes-xr",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "71511258-043f-47a5-97d3-2f75912c2024",
+    "title": "Real-World Environment Digitization",
+    "slug": "digitization",
+    "icon": "environment",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "711be755-dd1d-4536-8cd1-b154989abc49",
+    "title": "AI-Powered 3D Model Generation",
+    "slug": "ai3dgen",
+    "icon": "3d-ai",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "6f67ff50-2a56-4e16-98d7-9911ac3785e3",
+    "title": "Spatial Anchors & Persistent Experiences",
+    "slug": "spatialanchors",
+    "icon": "spatial-anchor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "6e54e0ba-b028-43f4-addf-5bd94647fdd8",
+    "title": "Controller & Input Mapping",
+    "slug": "inputmapping",
+    "icon": "common-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "6dd9cec5-2f0f-411e-9863-361805c6cb16",
+    "title": "Cross-Platform XR Development Frameworks",
+    "slug": "xrframeworks",
+    "icon": "stereokit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "6108f4c4-bdad-492f-b020-bbc5a157f43c",
+    "title": "3D Asset Libraries & Marketplaces",
+    "slug": "assetlibraries",
+    "icon": "3d-asset",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "5c4d1d31-4382-4f52-995b-4f387779bf1b",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "5bcb477d-8a19-471c-bb68-ec0e860b5912",
+    "title": "Photogrammetry Software",
+    "slug": "photogrammetry",
+    "icon": "3d-asset",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "5bbd875e-51ff-45bb-b2db-e2484329580c",
+    "title": "Plane Detection & Surface Tracking",
+    "slug": "planedetection",
+    "icon": "square",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "59663457-adb2-42af-8560-e8fc4f692477",
+    "title": "Freelance Platforms",
+    "slug": "freelance",
+    "icon": "freelance",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "58e171bc-f189-46c7-812c-09416e955648",
+    "title": "Portfolio Building Platforms",
+    "slug": "portfoliobuilding",
+    "icon": "portfolio",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "58381651-3cb6-4697-807a-980e518212c5",
+    "title": "Eye Tracking & Gaze Interaction",
+    "slug": "eyetracking",
+    "icon": "eye",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "53945b30-e271-4f6e-99ef-491b4e25bec7",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "4fa3fec6-21be-485c-ada7-34e3311a48b9",
+    "title": "Podcasts / Interviews",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "4d98a7d4-5ad1-474c-b225-5b9c9148da24",
+    "title": "Computer Vision Libraries",
+    "slug": "cvlibraries",
+    "icon": "opencv",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "4a8c4b25-008b-42cc-8a64-24f44878d0b0",
+    "title": "Game Engines",
+    "slug": "gameengine",
+    "icon": "unity",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "46f0f00c-3d8a-4b3a-b887-520c6dad7d3d",
+    "title": "Job Boards ( Remote | Hybrid | On-site )",
+    "slug": "jobboards",
+    "icon": "job",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "4632b2cc-6d71-4348-8ca8-def22dd210c4",
+    "title": "🦋 APIs Available",
+    "slug": "apis",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "44ec2a13-67a7-475a-ac46-233c77f823e5",
+    "title": "🎀 Important Helper Tools",
+    "slug": "helptools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "43d9df7f-7f22-4554-b635-3dd60a9247aa",
+    "title": "Other Ways of Monetization ( Comming Soon )",
+    "slug": "monetization",
+    "icon": "money",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "2dfcb5f7-6e1b-42f5-913a-74ea729837f9",
+    "title": "Voice Input & Speech Commands",
+    "slug": "voiceinput",
+    "icon": "mic",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "2bc151c6-9b1c-453d-9175-1d0fd275a88a",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "26298780-7b1e-4414-8915-3a4fdec87a71",
+    "title": "Specific YouTube Playlists | Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "20387835-aa62-4f80-b0f0-fb0659a235ad",
+    "title": "Face Tracking & Facial Effects",
+    "slug": "facetracking",
+    "icon": "face",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "1de21804-9322-49e7-9287-f8ce15267ecb",
+    "title": "Android XR Development Tools",
+    "slug": "androidxr",
+    "icon": "android-appdev-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "1dcb2498-9a9b-4e70-9ca1-f324f256dcda",
+    "title": "XR Plugin & Platform Integration Packages",
+    "slug": "xrplugins",
+    "icon": "template",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "1c7f4502-3c32-4a21-bca3-bb887a6ea421",
+    "title": "Sub-fields",
+    "slug": "niches",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "1906c974-2d2d-456c-8450-2e1b83141905",
+    "title": "Digital Humans & Character Creation",
+    "slug": "digitalhumans",
+    "icon": "person",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "17bc9e43-6f12-42c3-ac7e-fddca940c3ab",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "15caac46-9644-497d-9b73-f6d9156ecbce",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "14cdbf4d-ec43-48ab-a5dd-5e5567434ee0",
+    "title": "3D Scan Cleanup & Retopology",
+    "slug": "retopology",
+    "icon": "3d",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "14a09435-6fb7-4b68-a0ca-bee747b5551c",
+    "title": "Windows / HoloLens Mixed Reality SDKs",
+    "slug": "hololens",
+    "icon": "hololens",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "12d32930-b299-49aa-b18e-f44bd7677825",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "11e981ee-ef21-4f3c-9ddb-99cdfb15d281",
+    "title": "XR Interaction Toolkits",
+    "slug": "interactiontoolkits",
+    "icon": "website-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "0c9b39c5-d9b4-41e6-bf4f-aa46f40eecd4",
+    "title": "ARKit & ARCore Development SDKs",
+    "slug": "devplatforms",
+    "icon": "arkit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "01a53e18-bd8b-4318-b1d0-4f0251af252e",
+    "title": "Resume/CV Builders | Scanner | ATS Checker",
+    "slug": "resumebuilders",
+    "icon": "resume",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  },
+  {
+    "id": "019539f3-0263-4ed9-a8eb-7aaa5f541cb6",
+    "title": "Lightweight & Open-Source XR Frameworks",
+    "slug": "openxrframeworks",
+    "icon": "a-frame",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "19e039e5-abd6-43f8-9643-1c9a28419060"
+  }
+]

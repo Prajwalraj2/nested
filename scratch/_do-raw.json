@@ -1,0 +1,641 @@
+[
+  {
+    "id": "ff0650e0-7121-4c9e-9d8a-ee78e95e8c08",
+    "title": "📃 Official Documentations",
+    "slug": "officialdoc",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "f8687e3d-e1fb-49b2-b3a8-79317b4efa87",
+    "title": "Container Image Security",
+    "slug": "imagesecurity",
+    "icon": "trivy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "f813b315-b99f-441e-a1ad-aa2425445baf",
+    "title": "Alerting",
+    "slug": "alerting",
+    "icon": "alert",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "ee919456-6252-49dd-8024-029fca0f8305",
+    "title": "Container Orchestration Tools",
+    "slug": "orchestration",
+    "icon": "kubernetes",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "e9615163-ee0d-4808-a0f8-e0fb4ea1458c",
+    "title": "X Accounts & Communities",
+    "slug": "xaccounts",
+    "icon": "x",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "e8355252-63ff-493c-9cc7-b62bfacba9a0",
+    "title": "API Gateways",
+    "slug": "apigateways",
+    "icon": "api",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "e51e8c33-fb76-47b9-ad43-de6755dc0dd6",
+    "title": "Kubernetes Management",
+    "slug": "kubernetes",
+    "icon": "kubernetes-manage",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "e475513f-8050-4d56-840f-e245c005d4da",
+    "title": "Runbook Tools / Automation",
+    "slug": "runbooks",
+    "icon": "rundeck",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "e25d3bfa-172f-4753-9af5-1701a53c1c64",
+    "title": "Container Runtimes",
+    "slug": "containerruntimes",
+    "icon": "containers-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "d806687a-082b-4ee7-9c7d-22e5b21d9604",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "d7ca5097-47cd-4c20-bd20-74c058ae92b3",
+    "title": "Infrastructure as Code",
+    "slug": "iac",
+    "icon": "terraform",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "cbbf011f-55e0-489b-921e-c00a1a686f66",
+    "title": "Network Operation Tools",
+    "slug": "networkops",
+    "icon": "earth",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "c8501fc8-82f7-4a11-8c27-d07432402fc0",
+    "title": "Containerization Tools",
+    "slug": "containerization",
+    "icon": "docker",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "c6fc9eb4-6fd7-43b7-a840-661464c829d9",
+    "title": "Load Balancing",
+    "slug": "loadbalancing",
+    "icon": "load-balance",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "c5e4b9b4-44b0-4ef4-92a5-120b2a8aa637",
+    "title": "Interview Prep",
+    "slug": "interviewprep",
+    "icon": "interview",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "c22c1d25-3a53-4530-8704-17f2d9699dad",
+    "title": "Build Tools /Automation",
+    "slug": "buildtools",
+    "icon": "maven",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "c017e927-11e0-42a1-b80e-e124bf26de8c",
+    "title": "Specific YouTube Playlists | Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "b934d6de-f4bb-4bbe-a8fe-a4fb496165aa",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "b4b81fc3-e03f-4576-b9e3-1c11bf45f239",
+    "title": "Platform to Discover Local Events | Meetups",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "ae2b2dec-68fb-4a25-8e97-a9ae2e7dae87",
+    "title": "Internships | Entry Jobs Platforms",
+    "slug": "internships",
+    "icon": "internship",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "a55b66f3-8abe-4d27-b7dc-95cc3573ae6c",
+    "title": "LinkedIn Groups",
+    "slug": "linkedin",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "9b135fe4-7057-4fa2-a949-c61dec78615d",
+    "title": "🐚 Important GitHub Repos",
+    "slug": "gitrepo",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "9255d6bd-f7c1-4240-b8d2-9625cb112cff",
+    "title": "Network Connectivity",
+    "slug": "connectivity",
+    "icon": "network",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "8baa620d-fc98-4f74-926b-8e667ea69f5b",
+    "title": "Hackathons | Competitions | Challenges",
+    "slug": "hackathons",
+    "icon": "trophy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "8acfe2b6-c586-4518-bb3d-55adf1923732",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "840c2d99-dd9c-4ba6-95b3-78c8d7cc6b75",
+    "title": "Policy as Code",
+    "slug": "policyascode",
+    "icon": "open-policy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "7f9acf6c-19f3-41ad-8709-108e67b17739",
+    "title": "Release & Deployment Automation | Release Management",
+    "slug": "releaseautomation",
+    "icon": "argo",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "78a1623d-5ef6-407c-b56d-d48c61dd3b0a",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "75548039-fe5a-433c-830c-83e99a2246b5",
+    "title": "Books & E-books",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "74116820-8022-457a-b2a7-c2b0ad00c4dc",
+    "title": "Metrics & Monitoring",
+    "slug": "metrics",
+    "icon": "graphana",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "71a9d412-7f45-4821-a43e-03ec75a7a226",
+    "title": "Cloud Platforms",
+    "slug": "cloud",
+    "icon": "cloud",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "708461c6-4517-49d6-b078-08189be2cd52",
+    "title": "Service Mesh",
+    "slug": "servicemesh",
+    "icon": "mesh",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "704d2005-8db5-404c-9196-81369bb82a77",
+    "title": "Secrets Management",
+    "slug": "secrets",
+    "icon": "hashicorp-vault",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "6fa6e011-09d8-4746-80a0-e5e318c42510",
+    "title": "Other Ways of Monetization ( Coming Soon )",
+    "slug": "monetization",
+    "icon": "money",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "6d6f0d55-0105-4c11-aea0-251460cc028c",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "6c1a771a-760d-4f0c-ae16-e70fed0a6161",
+    "title": "DNS Management",
+    "slug": "dns",
+    "icon": "dns",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "6beb4956-f482-4e19-873e-256108658fea",
+    "title": "Observability Platforms",
+    "slug": "monitoring",
+    "icon": "monitoring",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "6b9bc46f-7c58-4445-b1cb-31e7c5cc775a",
+    "title": "Version Control",
+    "slug": "versioncontrol",
+    "icon": "git",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "6b58bb84-b19d-420a-97f1-4d8c2f1c29d7",
+    "title": "Tracing Distributed Tracing",
+    "slug": "tracing",
+    "icon": "datadog",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "588c277c-3fd4-4765-a4eb-88bd281bad4e",
+    "title": "CI/CD Platforms",
+    "slug": "cicd",
+    "icon": "jenkin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "5570fbe1-85b8-4dc2-857f-e2295f3f9554",
+    "title": "Open Source Contribution ( Programs | Helper Websites )",
+    "slug": "opensource",
+    "icon": "opensource",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "55310181-25e6-4340-ba75-3022014ba6bb",
+    "title": "Git Hosting & Code Repositories",
+    "slug": "githosting",
+    "icon": "github",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "504799a3-9ce5-4ab4-9acc-a8d9cd05f7f4",
+    "title": "Events | Meetups | Conferences | Summit",
+    "slug": "events",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "4f5254e3-beff-4639-a4a6-9e90286b45c4",
+    "title": "Log Aggregation | Logging",
+    "slug": "logging",
+    "icon": "loki",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "4f4f1732-7a8b-468a-8c5c-1fb5140e27c7",
+    "title": "Container Image Registries",
+    "slug": "imageregistries",
+    "icon": "containers",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "4e6d3192-13ad-4b73-af3b-6843e79a7cad",
+    "title": "Cloud Migration Tools",
+    "slug": "cloudmigration",
+    "icon": "server-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "4e540299-199d-409a-ad42-78dd8ec0b22c",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtude-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "4d36fa71-1fd3-4f30-ac57-4823c54d54d1",
+    "title": "Facebook Groups",
+    "slug": "facebook",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "499f15d4-e82c-4301-b745-9a743120462c",
+    "title": "Job Board ( Remote | Hybrid | On-site )",
+    "slug": "jobboards",
+    "icon": "job",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "474b10cd-1032-42e1-b359-41827b8d7187",
+    "title": "Resume/CV Builders | Scanner | ATS Checker",
+    "slug": "resumebuilders",
+    "icon": "resume",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "4108a225-4991-4aa6-845e-2bc60aba798c",
+    "title": "📜 Languages | Libraries | Frameworks",
+    "slug": "languages",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "3d6ee992-ab8f-4bd9-a02a-95fba6b3366e",
+    "title": "Multi-Cloud Management",
+    "slug": "multicloud",
+    "icon": "morpheus",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "35a3911c-9864-40fa-ad75-520db6040b9b",
+    "title": "Core Sub-fields",
+    "slug": "nichesroles",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "3538c1ea-fac6-4a1d-8e93-f0a6fafc3554",
+    "title": "Slack Communities | Groups",
+    "slug": "slackcommunities",
+    "icon": "slack",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "2fdc94ef-c4a3-4c15-9956-3dccf5978819",
+    "title": "Freelance Platforms",
+    "slug": "freelance",
+    "icon": "freelacne",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "2b70853f-0492-4f2a-b986-28f311a43374",
+    "title": "Portfolio Building Platforms",
+    "slug": "portfoliobuilding",
+    "icon": "portfolio",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "29eb54c2-9a92-4eae-9cb9-952a4ccbc46b",
+    "title": "🏅 Chrome Extension",
+    "slug": "extension",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "27e1221a-f8f9-42c5-987d-fb99286596f9",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "2592984e-daea-4224-8ceb-b2badcd1d177",
+    "title": "Official Certifications",
+    "slug": "certifications",
+    "icon": "contract",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "1df13d55-5389-43ab-acd4-4dfdd41ce815",
+    "title": "Podcasts",
+    "slug": "podcasts",
+    "icon": "podcasts-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "1d88c2be-3d69-43eb-a331-d893133a2f5a",
+    "title": "Cloud Resource Management",
+    "slug": "cloudresources",
+    "icon": "terraform",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "1abf173f-4dfa-485b-92bb-d2fa96423e6d",
+    "title": "Configuration Management",
+    "slug": "configmanagement",
+    "icon": "ansible",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "19d340d5-ff91-4122-bdb4-4bc88b76faaf",
+    "title": "SRE & Reliability Tools",
+    "slug": "sre",
+    "icon": "writing-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "11157967-74df-432c-b499-ae5355ad2645",
+    "title": "Job Roles",
+    "slug": "jobroles",
+    "icon": "job-role",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "10350c2d-4977-4cff-8c25-fa3dcaf7e116",
+    "title": "SSH Client Tools",
+    "slug": "ssh",
+    "icon": "terminal",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "0e57de1d-211f-47e4-ada6-89a2e7e86cdb",
+    "title": "Git Clients",
+    "slug": "gitclientsgui",
+    "icon": "gitui",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "0c7f8f67-3ba3-4d04-89a5-fa6f233ff3d7",
+    "title": "Medium Publications & Accounts",
+    "slug": "medium",
+    "icon": "medium",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "0b9d254b-0f79-48fb-8e3b-2247e6bb04e6",
+    "title": "Learn DevOps by Playing Games",
+    "slug": "games",
+    "icon": "gamedev-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "0980fb34-7956-4968-84c6-6b6db0d2af22",
+    "title": "🔐 DevSecOps Tools",
+    "slug": "devsecops",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "031b8108-4906-4cc1-8af1-db49d7b84fee",
+    "title": "Incident Management",
+    "slug": "incidentmanagement",
+    "icon": "pagerduty",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  },
+  {
+    "id": "01f6e9e3-2e64-4475-a610-e333c695ecfe",
+    "title": "Online Forums | Discussions | Communities",
+    "slug": "forums",
+    "icon": "online-forums",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "06aed1f9-4a05-4b6c-a3b0-22f4ab8283ed"
+  }
+]

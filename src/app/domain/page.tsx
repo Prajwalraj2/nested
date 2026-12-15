@@ -223,7 +223,23 @@ export default async function DomainIndexPage() {
       <JsonLd data={buildOrganizationJsonLd()} />
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-6 py-8">
+      {/*
+        ⚠️ THE PADDING SCALE MIRRORS `SiteNav`'s, AND THE TWO MUST STAY IN STEP.
+
+        This container and the header are both `max-w-7xl mx-auto`, so they share a box —
+        but the header insets its content FURTHER with `md:ml-6 md:pl-4 lg:ml-10` on the
+        logo and an exact mirror on the action group. Its own comment records the effective
+        values: 16px below md, 64px at md, 96px at lg.
+
+        With a plain `px-6` (24px) here, the page text started ~72px LEFT of the header's
+        logo at lg — the heading hugged the window edge while the header appeared to leave a
+        gap on the right. Easy to misread as a centring bug; it is an alignment one, and it
+        only became obvious once the sidebar stopped occupying that space on `/`.
+
+        ⚠️ CHANGE THIS WITH `SiteNav`, NEVER ALONE. If the header's inset changes and this
+        does not, the logo and the <h1> stop lining up again.
+      */}
+      <div className="max-w-7xl mx-auto px-4 md:px-16 lg:px-24 py-8">
         {/* Page Heading */}
         {/*
           #38 / O-3. ⚠️ `PAGE_DESCRIPTION`, NOT `DESCRIPTION` — two constants on purpose. The

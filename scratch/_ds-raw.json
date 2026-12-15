@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "fcd602fa-57a4-46ce-980a-04c9f8bb4156",
+    "title": "Image Classification",
+    "slug": "imageclassification",
+    "icon": "photo",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "fcaf6092-e57d-4ae8-9b56-e6d2779720d8",
+    "title": "Data Format Conversion",
+    "slug": "formatconversion",
+    "icon": "convert",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f9c118c5-e0f3-42ef-94d6-f7b756590332",
+    "title": "Deep Learning Research Tools",
+    "slug": "dlresearch",
+    "icon": "website-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f9abe23a-9950-4c57-863a-a86675def97b",
+    "title": "Hackathons | Competitions | Challenges",
+    "slug": "hackathons",
+    "icon": "trophy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f7e9a469-480e-47ac-bacd-da4e8a1238ac",
+    "title": "Image Similarity & Embeddings",
+    "slug": "imageembeddings",
+    "icon": "chart",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f4b7622d-56a8-4069-a514-98a273775d7f",
+    "title": "Product Analytics",
+    "slug": "productanalytics",
+    "icon": "data-analysis-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f4a6e85e-c904-4aec-a525-7e6215460391",
+    "title": "AI Spreadsheet Tools",
+    "slug": "aispreadsheets",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f45c3686-0070-4b3f-8602-1ef11f2ef676",
+    "title": "Interview Prep",
+    "slug": "interviewprep",
+    "icon": "interview",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f3826682-20b2-4e5b-97d6-54066c725316",
+    "title": "Batch Processing",
+    "slug": "batchprocessing",
+    "icon": "apache-spark",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "f0bee2d3-f0cf-43dc-9086-9ad5ae183ce3",
+    "title": "Podcasts",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "ef89cfdd-e393-4a75-a323-3028b0449b27",
+    "title": "Data Transformation",
+    "slug": "datatransformation",
+    "icon": "data-analysis-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "ed372233-17da-4fd5-bb41-5cda74cc1440",
+    "title": "ELT Tools",
+    "slug": "elt",
+    "icon": "dbt",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "eccc030d-523b-4265-8f51-66f49845f83c",
+    "title": "⚒️ Software & Tools",
+    "slug": "softwares",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "e994cf0d-2e9a-4b06-b4a9-ae45ce3a25d8",
+    "title": "🧙 Personal Branding",
+    "slug": "personalbranding",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "e9858766-a916-424f-b7f1-5e4e8b785d61",
+    "title": "Medium Publications & Accounts",
+    "slug": "medium",
+    "icon": "medium",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "e845ab25-0d73-4f88-9863-727b62d158b1",
+    "title": "Neural Network Development",
+    "slug": "nndevelopment",
+    "icon": "brain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "e5ca6a06-1812-47b8-a794-31c160eb68b4",
+    "title": "Outlier Detection",
+    "slug": "outlierdetection",
+    "icon": "chart-8",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "dca7e399-f364-4bfe-9fc8-db0484202648",
+    "title": "Books & E-books",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "dbf9bc7d-e3b0-425a-b9fc-2b30abb089ce",
+    "title": "Testing & Debugging",
+    "slug": "testing",
+    "icon": "bug",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "db8cc0ee-a151-49e9-b034-ad1acf3de2df",
+    "title": "Transfer Learning",
+    "slug": "transferlearning",
+    "icon": "brain-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "da025ac5-08b2-4e78-a076-d0e32b8c14a4",
+    "title": "Data Pipelines",
+    "slug": "datapipelines",
+    "icon": "beam",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "d8c43b1b-1b74-4a39-8f67-db41c04314e8",
+    "title": "Other Ways of Monetization ( Coming Soon )",
+    "slug": "monetization",
+    "icon": "money",
+    "contentType": "subcategory_list",
+    "status": "UPCOMING",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "d1d9bb5a-ec8c-4106-bb69-b5e5f46e1a10",
+    "title": "Deep Learning Frameworks",
+    "slug": "dlframeworks",
+    "icon": "keras",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "d14b5b01-755d-4255-970c-ae1610b4f19b",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "cf1b73d3-90d5-46ae-92d4-d9bf1b24820c",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "cc36471c-9d68-4744-8b78-300d666a4769",
+    "title": "Relational Databases",
+    "slug": "relationaldb",
+    "icon": "postgress",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "c9a8160e-e2ed-42f2-845e-232e61cdb582",
+    "title": "Time-Series Analysis Libraries",
+    "slug": "timeseries",
+    "icon": "chart-6",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "c86b7698-8d9d-41ee-8c3e-843a335c3a1c",
+    "title": "Database Clients & GUIs",
+    "slug": "dbclients",
+    "icon": "dbeaver",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "c32cdc22-1b0c-4284-b432-a39788781812",
+    "title": "Object Detection",
+    "slug": "objectdetection",
+    "icon": "object-recognition",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "bfa5e945-7474-45b4-8445-b245e21025d9",
+    "title": "Lakehouse Platforms",
+    "slug": "lakehouse",
+    "icon": "databricks",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "bbb9776e-4bca-4087-b0b1-7b66dd7e4bc8",
+    "title": "Open-Source LLMs",
+    "slug": "opensourcellms",
+    "icon": "ollama",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "bbb169f5-073e-4d61-a4c8-8c24d3434520",
+    "title": "Ranking",
+    "slug": "ranking",
+    "icon": "ranking",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b96f7957-cb93-4884-b7ef-88292c377244",
+    "title": "Graph Databases",
+    "slug": "graphdb",
+    "icon": "neo4j",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b89599ed-f553-47d8-be64-7cb62235e8a7",
+    "title": "Unit & Measurement Conversion",
+    "slug": "unitconversion",
+    "icon": "convert",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b8234c2d-f38f-4404-9c71-04fe1b34e670",
+    "title": "Notebook Extensions",
+    "slug": "notebookextensions",
+    "icon": "browser-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b7e7c0ec-b061-477d-b6ec-3599ed0c17aa",
+    "title": "Date & Time Utilities",
+    "slug": "datetimeutils",
+    "icon": "time",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b48ad3bb-4179-4c1f-bffd-9f84e5d4cbf1",
+    "title": "Programming Languages",
+    "slug": "proglanguages",
+    "icon": "progming-lang",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b3f7d120-2340-4f7c-9937-50f8d8326e0d",
+    "title": "Spreadsheet Applications",
+    "slug": "spreadsheets",
+    "icon": "csv-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b3c14418-5997-4f0d-94fb-2eacc5b26d02",
+    "title": "LLM Application Frameworks",
+    "slug": "llmframeworks",
+    "icon": "langchain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b2d77211-53c8-49e1-b9b5-789cf35abdf0",
+    "title": "Interactive Computing",
+    "slug": "interactivecomputing",
+    "icon": "cloud-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b1f5abdc-165e-4c97-b241-b5bfa8b9d9d8",
+    "title": "Automated EDA",
+    "slug": "automatededa",
+    "icon": "data-analysis-4",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "b0a5714f-6d68-4a4d-83f8-020ab43deadd",
+    "title": "Machine Learning Forecasting",
+    "slug": "mlforecasting",
+    "icon": "catboost",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "afc3b4e2-5a28-4407-97fc-bf42525b8ee5",
+    "title": "EDA Tools",
+    "slug": "eda",
+    "icon": "pandas",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "adae93cb-87e2-4aa3-8332-7562c2c57006",
+    "title": "Statistical Graphics",
+    "slug": "statgraphics",
+    "icon": "seaborn",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "ac52dfcb-5f03-468a-9eeb-ec5341f3cb50",
+    "title": "Vector Search & Retrieval",
+    "slug": "vectorsearch",
+    "icon": "pinecone",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "abe955f1-b84a-4f1c-913d-17f7b4a00714",
+    "title": "Open Source Contribution ( Programs | Helper Websites )",
+    "slug": "opensource",
+    "icon": "opensource",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "ab244281-87dd-4a83-a57f-21578254df23",
+    "title": "Model Architectures & Components",
+    "slug": "modelarchitectures",
+    "icon": "brain-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "aa64b797-94d6-4503-af1f-a16c3a4a9194",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "a7f23179-ccb2-4914-8ab6-ccb5dccac061",
+    "title": "Python Visualization Libraries",
+    "slug": "pythonviz",
+    "icon": "matplotlib",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "a5b3891a-1593-45e9-80b6-2259f8b8a8a4",
+    "title": "Self-Service Analytics",
+    "slug": "selfserviceanalytics",
+    "icon": "data-analysis-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "a4edc73f-b941-4fa5-8053-424f6453a8ce",
+    "title": "Web & Digital Analytics",
+    "slug": "webanalytics",
+    "icon": "google-analytics",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "9fc068dd-8c76-462e-be10-7cf85c1cafde",
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "slug": "rag",
+    "icon": "lamaindex",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "9f6c5c75-21ee-44d8-98b0-ab537f956899",
+    "title": "Forecasting Frameworks",
+    "slug": "forecasting",
+    "icon": "autogulon",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "9e6b5927-16d3-49e5-839d-13913a44573b",
+    "title": "Distributed Training",
+    "slug": "distributedtraining",
+    "icon": "ai-learn",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "9e33ff15-dc5d-4ce8-ac89-f2a57fe8e6db",
+    "title": "Data Storytelling",
+    "slug": "datastorytelling",
+    "icon": "data-analysis-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "9bf59bdc-8dfa-40dc-9b0b-f7ba39a1af2b",
+    "title": "🧸 Instagram Pages",
+    "slug": "instagrampages",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "99825e1b-099f-4b29-b5d4-318ef11cbd1f",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "98bd282e-bf61-4ab0-877a-f5637df62b7e",
+    "title": "Package Managers",
+    "slug": "packagemanagers",
+    "icon": "python-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "97ab0374-9438-45c2-a08d-0e61f8f46cf2",
+    "title": "Resume/CV Builders | Scanner | ATS Checker",
+    "slug": "resumebuilders",
+    "icon": "resume",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "95282b4d-60d9-42d9-8497-26e70c0198f2",
+    "title": "Classical Forecasting Models",
+    "slug": "classicalforecasting",
+    "icon": "catboost",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "9396b1a5-3b8a-41f1-a37c-a31dd4a270aa",
+    "title": "Geospatial Visualization",
+    "slug": "geoviz",
+    "icon": "geopandas",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "933a71b8-a4ab-4feb-8e6d-ebcf9690b269",
+    "title": "IDEs & Code Editors",
+    "slug": "ides",
+    "icon": "vscode",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "91e59c6c-e71b-4d58-b85c-e52b7b36175b",
+    "title": "CSV, JSON & XML Utilities",
+    "slug": "fileutilities",
+    "icon": "csv",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "90e6df44-9e4e-440c-bf8d-7dec1508b513",
+    "title": "Unsupervised Learning",
+    "slug": "unsupervised",
+    "icon": "chart",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "9058c635-d495-45ba-ae05-9f316f502199",
+    "title": "6. OCR & Document Vision",
+    "slug": "ocr",
+    "icon": "documents",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "8d516906-78fa-441a-b6dc-b05c9161059b",
+    "title": "Change-Point Detection",
+    "slug": "changepoint",
+    "icon": "change",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "8c6abd43-b6b9-4052-a9ce-6a99860ceb30",
+    "title": "Interactive Charts",
+    "slug": "interactivecharts",
+    "icon": "chart-9",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "8bf85f1a-c540-46d0-a3fc-c0fc7cb39491",
+    "title": "Anomaly Detection",
+    "slug": "anomalydetection",
+    "icon": "search",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "8b98490c-d545-46c2-b88c-8bf5ec12dc97",
+    "title": "👔 Niches & Roles",
+    "slug": "niches",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "8a08dc5e-3f19-47c2-bc44-f2cca3130dd0",
+    "title": "Python & Spreadsheets",
+    "slug": "pythonspreadsheets",
+    "icon": "python-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "8993ec7f-79d9-49b9-b664-4f1ba9e25195",
+    "title": "Courses & Bootcamps",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "88b346d5-fc41-4781-bc0d-b3a9ec9319a3",
+    "title": "🛣️ Role based Roadmap",
+    "slug": "roadmap",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "87579fcd-c4f8-4814-a753-9c6539288d6d",
+    "title": "Reinforcement Learning",
+    "slug": "reinforcement",
+    "icon": "ai-video-gen",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "85b6ccd1-d81b-43b1-a575-8bd353ca4c44",
+    "title": "Missing Data Analysis",
+    "slug": "missingdata",
+    "icon": "arrow-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "80593cdf-b509-4ff1-9156-1a14815be03e",
+    "title": "Web Scraping",
+    "slug": "webscraping",
+    "icon": "browser-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "7f435a8b-6f6a-45ee-8bf8-3fcbe7c0992e",
+    "title": "Large-Dataset Exploration",
+    "slug": "largedatasets",
+    "icon": "search-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "7cdba696-fb0a-4992-9edc-49e13a0d29bd",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "7be84e4d-0030-4e82-ae5a-093750b3cd35",
+    "title": "BI Platforms & Dashboard Builders",
+    "slug": "biplatforms",
+    "icon": "tableau",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "77b97f16-a8c4-4a0d-a46b-1af38d9cce63",
+    "title": "LLM APIs & Providers",
+    "slug": "llmapis",
+    "icon": "api",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "7790732b-69f1-4c8f-afa1-ef5a54084948",
+    "title": "Data Collection",
+    "slug": "datacollection",
+    "icon": "form",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "766287d8-ca3d-4ea3-922b-8690ab98bad2",
+    "title": "Spreadsheet Analytics",
+    "slug": "spreadsheetanalytics",
+    "icon": "data-analysis-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "72d7b7e9-c4d7-46e5-8c4f-63c8de284efa",
+    "title": "Data Marts",
+    "slug": "datamarts",
+    "icon": "dbt",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "729cd5fa-fe91-42f9-819a-f8e85f57f62e",
+    "title": "🤖 AI Tools & Websites",
+    "slug": "aitools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "70b28726-1f72-4dfe-b0c9-51743ec8da95",
+    "title": "Version Control & Git Platforms",
+    "slug": "versioncontrol",
+    "icon": "git",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "6e85bc86-636b-46d3-8abf-6ce39be98ddc",
+    "title": "Data Sources & Providers",
+    "slug": "datasources",
+    "icon": "database-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "6cb76b27-3887-43c8-b1d9-1dcf1b40e9fd",
+    "title": "🍀 GitHub Repos",
+    "slug": "gitrepo",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "6a012028-0405-4f9a-97aa-ef1db58be36b",
+    "title": "Cloud Data Warehouses",
+    "slug": "datawarehouses",
+    "icon": "snowflake",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "6493c84c-f76c-4ac6-b475-cecd2e2585f0",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "6345eeb3-ac99-4f82-b88f-cc88e4731e38",
+    "title": "Notebook Management",
+    "slug": "notebookmanagement",
+    "icon": "setting",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "5c1cc021-6461-468a-af05-c647e8eb2453",
+    "title": "👩‍💻 Create & Sell Courses",
+    "slug": "sellcourses",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "d8c43b1b-1b74-4a39-8f67-db41c04314e8"
+  },
+  {
+    "id": "55a84e00-5d62-4a63-8eda-81fa3a7477a6",
+    "title": "Events | Meetups | Conferences | Summits",
+    "slug": "events",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "53cd2ce6-5303-4dc7-bc3d-bdaafec345a1",
+    "title": "Classical ML Libraries",
+    "slug": "mllibraries",
+    "icon": "scikit-learn",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "52f2ce67-20e1-4ee1-be21-15c4b0f696e6",
+    "title": "☎️ Consultation( Free / Paid 1:1 Sessions )",
+    "slug": "consultation",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "d8c43b1b-1b74-4a39-8f67-db41c04314e8"
+  },
+  {
+    "id": "4fe59bef-5b22-4f98-8cd2-985f081ac4a1",
+    "title": "AI Agent Frameworks",
+    "slug": "aiagents",
+    "icon": "langchain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "4fafdc20-e676-4dc7-ac7e-ebdadec6827c",
+    "title": "Job Boards ( Remote | Hybrid | On-site )",
+    "slug": "job-boards",
+    "icon": "job",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "4e2fc6fc-582b-4889-93ee-61159490f1cd",
+    "title": "Vector Databases",
+    "slug": "vectordb",
+    "icon": "qdrant",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "4bee1fbb-f165-46ff-8359-67069890cfd6",
+    "title": "📃 Contract",
+    "slug": "contract",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "3e1ca676-a09e-488c-a271-ed461ed70979"
+  },
+  {
+    "id": "4bb3ee56-db16-4dde-bfa7-48b386a11be4",
+    "title": "Cloud Databases & Database Services",
+    "slug": "clouddb",
+    "icon": "database-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "49e6c7f8-8c13-40e6-a188-a14a5ab2a08f",
+    "title": "Image Segmentation",
+    "slug": "imagesegmentation",
+    "icon": "chart-8",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "48ff16b3-b209-4a1c-a070-10b0bcf2bef0",
+    "title": "GPU-Accelerated Training",
+    "slug": "gputraining",
+    "icon": "pytorch",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "489782db-9c1a-4be6-a549-059749cab8fd",
+    "title": "Dataset Platforms",
+    "slug": "datasetplatforms",
+    "icon": "kaggle",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "47da36e9-a344-426e-9dbc-dd4be2f0f2e5",
+    "title": "Freelance Platforms",
+    "slug": "freelanceplatforms",
+    "icon": "freelance",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "45eba7a4-7477-4480-b316-021d82801b15",
+    "title": "Notebook Platforms",
+    "slug": "notebookplatforms",
+    "icon": "jupyter-notebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "45667157-258d-4d58-8316-b627efe84e7d",
+    "title": "Collaborative Notebooks",
+    "slug": "collabnotebooks",
+    "icon": "colab",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "4378e07f-de4f-43b8-96a1-85cb2ea83638",
+    "title": "Python Environments",
+    "slug": "pythonenvs",
+    "icon": "anaconda",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "42f1e086-3bdb-45a4-86ca-c17ad09e439b",
+    "title": "Semantic & Metrics Layers",
+    "slug": "semanticlayers",
+    "icon": "layer",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "404d1c6d-915a-40fb-b975-1c47ec0a9d47",
+    "title": "Regex & Text Processing",
+    "slug": "regex",
+    "icon": "text-rank",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "3f180d46-e3a8-448a-b540-90ac5352d8f6",
+    "title": "Specific YouTube Playlists / Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "3e3b1afa-8ce9-436e-b8b3-96a094bf27b5",
+    "title": "Internships | Entry Jobs Platforms",
+    "slug": "internships",
+    "icon": "internship",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "3e1ca676-a09e-488c-a271-ed461ed70979",
+    "title": "🎛️ Questionaries | Contract | Invoice",
+    "slug": "questionaries",
+    "icon": "",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "39f708b0-1400-4eb8-aef0-b95479bfe330",
+    "title": "Data APIs",
+    "slug": "dataapis",
+    "icon": "api",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "388f6e6d-2ef3-4d5f-8401-f8e5b3b302b3",
+    "title": "Learning References | Docs",
+    "slug": "references",
+    "icon": "website",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "37d20bac-9da0-4097-88f9-afb29774bfec",
+    "title": "Spreadsheet Automation",
+    "slug": "spreadsheetautomation",
+    "icon": "table",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "36734e4e-720d-4ee3-987e-d9ec9d402e62",
+    "title": "SQL Analytics & Query Interfaces",
+    "slug": "sqlanalytics",
+    "icon": "chart-6",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "35458120-d5bc-4dd9-9267-cface3c00e5a",
+    "title": "ETL Tools",
+    "slug": "etl",
+    "icon": "hop",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "2c8657e5-7f6b-477d-895f-39934639a239",
+    "title": "R Visualization Libraries",
+    "slug": "rviz",
+    "icon": "chart-7",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "2bdad373-d3ff-44d5-9750-ab712d408cfb",
+    "title": "Data Lakes & Storage Layers",
+    "slug": "datalakes",
+    "icon": "folder-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "29e70db8-7816-45d5-8f15-7740cc4a4059",
+    "title": "Open Data & Public Data",
+    "slug": "opendata",
+    "icon": "common-4",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "29356760-4247-4b86-af02-cf98c03e15d3",
+    "title": "Foundation Models & Model Hubs",
+    "slug": "foundationmodels",
+    "icon": "huggingface",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "28bf181b-3ab1-4a89-a69e-077b769ea8cf",
+    "title": "SQL & Spreadsheets",
+    "slug": "sqlspreadsheets",
+    "icon": "sql",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "24eaffc3-4726-4f76-9960-29ac32dee89f",
+    "title": "Model Selection & Hyperparameter Tuning",
+    "slug": "hyperparameter",
+    "icon": "block",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "23a534c6-dbf4-470f-a44a-975ae404de5a",
+    "title": "⁉️ Client Questionnaire",
+    "slug": "clientquestionnaire",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "3e1ca676-a09e-488c-a271-ed461ed70979"
+  },
+  {
+    "id": "239ee03f-e8db-46ea-8e18-9b062f973db5",
+    "title": "Interactive Dataset Exploration",
+    "slug": "datasetexploration",
+    "icon": "search-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "23872f7c-3d2e-4af2-ac18-d88215f70e35",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "2144819e-7359-4751-b224-a50d0d7ed995",
+    "title": "Slack Communities | Groups",
+    "slug": "slackcommunities",
+    "icon": "slack",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "2080c5a8-768e-4a55-b7f5-262c9f85d350",
+    "title": "Data Profiling",
+    "slug": "dataprofiling",
+    "icon": "layer",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1ed17579-be7a-4c8f-8c9a-a2539f42318d",
+    "title": "Feature Selection",
+    "slug": "featureselection",
+    "icon": "things-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1e01da99-f38d-41b1-b2db-2835f5385c95",
+    "title": "SQL Utilities",
+    "slug": "sqlutilities",
+    "icon": "sql",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1d9a0a14-7856-4cdf-b725-543d5de596a5",
+    "title": "📜 Languages | Libraries | Frameworks",
+    "slug": "libraries",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1d1e376d-9a68-4dfe-8bc7-12e66b7b6cde",
+    "title": "UUID, Hash & Identifier Generators",
+    "slug": "uuidhash",
+    "icon": "hashtag",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1bf35afc-db57-45dc-a0c0-945ff736e2ca",
+    "title": "Supervised Learning",
+    "slug": "supervised",
+    "icon": "common-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1b67165d-df17-4718-ade5-f41a468bdaed",
+    "title": "JavaScript Visualization Libraries",
+    "slug": "jsviz",
+    "icon": "d3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1b01fc40-e51a-4a48-9ec9-43b6445aa2ee",
+    "title": "Image Processing",
+    "slug": "imageprocessing",
+    "icon": "photo-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1a28c14d-35e5-4761-9842-d7b05086e4d2",
+    "title": "🪙 Invoice",
+    "slug": "invoice",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "3e1ca676-a09e-488c-a271-ed461ed70979"
+  },
+  {
+    "id": "1582b96a-d097-4aff-be37-7e294547ac2e",
+    "title": "Cloud Notebooks",
+    "slug": "jupyternotebook",
+    "icon": "brain-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "1531d7f1-a58b-4edc-8c59-5c474df3a72c",
+    "title": "NoSQL Databases",
+    "slug": "nosqldb",
+    "icon": "mongodb",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "145a4ad6-c82f-4960-acfb-b92c7934c5ee",
+    "title": "Warehouse Modeling",
+    "slug": "warehousemodeling",
+    "icon": "database-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "14462b93-35de-467c-b2bd-f0db4218cbed",
+    "title": "Online Forums | Discussions | Communities",
+    "slug": "forums",
+    "icon": "online-forums",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "120d6062-5246-4f35-a8aa-8381f93db923",
+    "title": "Feature Engineering",
+    "slug": "featureengineering",
+    "icon": "hop",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "11f29145-f73d-4663-81b6-bf4b92cefb57",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "0ca66351-6db9-478a-b5b3-d50d9150a54b",
+    "title": "Computer Vision Libraries",
+    "slug": "cvlibraries",
+    "icon": "opencv",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "0b50bcea-772c-4b33-9bb7-afad0611d5e2",
+    "title": "📈 Data Visualization Tools",
+    "slug": "datavisualization",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "0a66dce0-4b7c-4d9a-ae6a-95150237de67",
+    "title": "API Development Tools",
+    "slug": "apitools",
+    "icon": "api-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "0973a1e1-1f82-4fcf-adce-9b6a6e1c6534",
+    "title": "Time-Series Databases",
+    "slug": "timeseriesdb",
+    "icon": "chart-6",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "09465c91-3623-44d1-afd6-543c90e26ac9",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "07ae5c1c-bc90-4156-9c1a-d2305d7ccaea",
+    "title": "🏅 Chrome Extension",
+    "slug": "extension",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "05ef8403-5bd7-4470-acb5-56ddc40bbbc5",
+    "title": "Stream Processing",
+    "slug": "streamprocessing",
+    "icon": "apache-filnk",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "04fce5c9-fd7a-4cba-b07b-9bee1ced0531",
+    "title": "Synthetic Data Generation",
+    "slug": "syntheticdata",
+    "icon": "database-setting",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "030e033b-aa86-4b6c-8d4a-78949deb6b5b",
+    "title": "Portfolio Building Platforms",
+    "slug": "portfoliobuilding",
+    "icon": "portfolio",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  },
+  {
+    "id": "00bdcf6b-3549-4433-8707-5e0a10334e4e",
+    "title": "Workflow Orchestration",
+    "slug": "orchestration",
+    "icon": "apache-airflow",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "27624d81-ad46-4398-813b-ae2125076f42"
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ff34781f-a96a-4ab7-bf39-f95da2b48527",
+    "title": "Numerical Computing Libraries",
+    "slug": "numerical",
+    "icon": "numpy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "fdabb86e-8b33-4308-a00d-1222df4a5e91",
+    "title": "Newsletters",
+    "slug": "newsletters",
+    "icon": "newsletters",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "fd61a1b0-d679-4cbb-8f79-c6fce58ea5f9",
+    "title": "Ensemble Learning & Gradient Boosting",
+    "slug": "ensemble",
+    "icon": "chart-4",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "fb5d700f-531e-43a4-a930-f3707e04a11d",
+    "title": "Resume/CV Builders | Scanner | ATS Checker",
+    "slug": "resumebuilders",
+    "icon": "resume",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "f894b461-68a4-43f5-985e-c907d4826f91",
+    "title": "Array & Tensor Computing",
+    "slug": "tensors",
+    "icon": "array",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "f834813a-4890-43ff-9cd3-04b200471f7d",
+    "title": "Automatic Differentiation & Gradient Tools",
+    "slug": "autodiffgradient",
+    "icon": "chart-5",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "f635dd3a-cb2a-4bc6-9df7-c700711114e9",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "eb169884-6230-4161-8f41-2a5234a9b796",
+    "title": "Job Boards ( Remote | Hybrid | On-site )",
+    "slug": "jobboards",
+    "icon": "job",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "eaad5326-5327-4a6d-b67d-b22be6bb1789",
+    "title": "✨ Freelance Platforms",
+    "slug": "freelance",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "e689c22c-5bef-4744-b1a3-ab19047571e0",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "da262b89-d100-4b22-826c-0fc6b2fa3f6a",
+    "title": "🐚 Important GitHub Repos",
+    "slug": "githubrepos",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "d670caba-360d-4277-946a-17cc0f8aa68b",
+    "title": "Programming Languages for AI/ML",
+    "slug": "proglanguages",
+    "icon": "progming-lang",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "ce514a82-6dca-40b4-a6d1-0d26eb9ca4cf",
+    "title": "Online Coding Playgrounds",
+    "slug": "playgrounds",
+    "icon": "code-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "cdec560f-0c24-4311-b0b5-7528c96a7434",
+    "title": "Specific YouTube Playlists | Videos",
+    "slug": "ytubeplaylist",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "ca7516ce-64b5-4aac-a5d1-bf9b7f6a6507",
+    "title": "Podcasts",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "c9d6d5ff-6493-4600-a278-9c5c52758e02",
+    "title": "Symbolic Mathematics",
+    "slug": "symbolicmath",
+    "icon": "sympy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "c8062e1d-a41e-44c4-9831-cf9002d21b30",
+    "title": "Open Source Contribution ( Programs | Helper Websites )",
+    "slug": "opensource",
+    "icon": "opensource",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "c65bf6d9-bfe2-466d-886c-80cbbb11b827",
+    "title": "☁️ Cloud Platforms Tools",
+    "slug": "cloud",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "bd1b5c82-9f54-4915-9626-30d3f5244246",
+    "title": "📜 Research Papers Websites",
+    "slug": "researchpapers",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "bd1716f3-0373-4f2d-a943-e49f28500cf8",
+    "title": "Semi-Supervised & Self-Supervised Learning",
+    "slug": "selfsupervised",
+    "icon": "chart-5",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "b5e7ac5c-6f8c-4d99-bef9-2fb2ec131186",
+    "title": "Cloud-Based Notebook Environments",
+    "slug": "jupiternotebook",
+    "icon": "colab",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "ac9e5424-4762-44bf-8e55-19ea134f749f",
+    "title": "Facebook Groups",
+    "slug": "facebookgroups",
+    "icon": "facebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "a121902a-98d3-41a6-9118-f7acff00a60f",
+    "title": "Learning References | Docs",
+    "slug": "references",
+    "icon": "website",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "9dd98a1b-1159-4ec8-bb52-28ba413cb084",
+    "title": "Discord Servers",
+    "slug": "discordservers",
+    "icon": "discord",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "928c94e8-3c23-4b35-ae8b-825c89840212",
+    "title": "Internships | Entry Jobs Platforms",
+    "slug": "internships",
+    "icon": "internship",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "916cb97a-5437-42a4-873e-380198dd2421",
+    "title": "Scientific Computing Libraries",
+    "slug": "scientific",
+    "icon": "scipy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "8d3cd4f8-24e0-48eb-aa05-35c6129c1c13",
+    "title": "Linear Algebra Libraries",
+    "slug": "linearalgebra",
+    "icon": "calculator-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "8cce8943-eb68-4d8c-b646-c971eefcaeba",
+    "title": "X Accounts & Communities",
+    "slug": "xaccounts",
+    "icon": "x",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "8b6ac4b8-00f7-4792-b7fa-98a7070a887a",
+    "title": "Training Utilities & Callback Libraries",
+    "slug": "trainingutils",
+    "icon": "laptop-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "88926e6f-2099-478d-a853-ef654ea8004d",
+    "title": "📜 Languages | Libraries | Frameworks",
+    "slug": "languages",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "85c4bd9b-4d8b-40c7-b557-4c4a365bb5d5",
+    "title": "Automatic Differentiation",
+    "slug": "autodiff",
+    "icon": "square-2",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "8041599e-affd-4ad4-b4c6-3cfa5c08c66c",
+    "title": "Specializations | Sub-fields",
+    "slug": "niches",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "7ea9d5c6-9d12-4464-ab87-78952c700ba9",
+    "title": "Deep Learning Frameworks",
+    "slug": "dlframeworks",
+    "icon": "aimldl-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "7a64da6f-65ae-48cd-9d40-125e8e5464a1",
+    "title": "💽 Online Data Sources",
+    "slug": "data",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "7989e243-ba91-48ed-917e-613a77461749",
+    "title": "High-Level Neural Network APIs",
+    "slug": "nnapis",
+    "icon": "api",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "78065698-e073-4502-b9b2-ee786831b7d5",
+    "title": "Interview Prep",
+    "slug": "interviewprep",
+    "icon": "interview",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "753ace12-3baf-480f-9c7e-f353ebf8e0cc",
+    "title": "Hackathons | Competitions | Challenges",
+    "slug": "hackathons",
+    "icon": "trophy",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "6e98336f-7606-4438-9b98-1cd0839c6e9e",
+    "title": "Slack Communities | Groups",
+    "slug": "slackcommunities",
+    "icon": "slack",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "6af48cef-a965-4bbe-bd93-d6592da7d70e",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "68bc8161-f757-4b99-ba40-b8d79e9c7e46",
+    "title": "🏅 Chrome Extension",
+    "slug": "extension",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "67639485-d609-4b77-8282-74ad10bc1992",
+    "title": "🪝 Model Deployment Tools",
+    "slug": "modeldeployments",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "675a7b78-cdbc-4f4e-9fbe-a41e9e5e9ee7",
+    "title": "⚒️ Important Tools & Websites",
+    "slug": "tools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "5cdc793e-9130-4a5c-b67f-45c4504c607b",
+    "title": "Blogs | Magazine | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "59c2f2f9-95a0-4976-ac84-c5e8e098d257",
+    "title": "Interactive Notebooks",
+    "slug": "notebooks",
+    "icon": "jupyter-notebook",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "54367dee-7227-4434-b99a-432a7c46a693",
+    "title": "Platform to Discover Local Events | Networking",
+    "slug": "networking",
+    "icon": "calendar",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "5266dddc-1e64-4182-b454-c3cc236d5a2d",
+    "title": "LinkedIn Groups",
+    "slug": "linkedingroups",
+    "icon": "linkedin",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "4ee85564-ffbd-418b-8fdc-ed1a07c92d59",
+    "title": "Subreddits",
+    "slug": "subreddits",
+    "icon": "reddit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "4edf53d2-22ad-4bce-aaa9-d36c56c43a68",
+    "title": "Classical Supervised Learning",
+    "slug": "supervised",
+    "icon": "common-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "4d706d7a-9dd8-481c-b68f-6e6fdabc2398",
+    "title": "🎁 Cheatsheets & Quick Reference",
+    "slug": "cheatsheets",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "4c0b3581-7118-4ab0-8445-59593fa9df95",
+    "title": "Events | Meetups | Conferences | Expo",
+    "slug": "events",
+    "icon": "events",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "483806fd-22d9-43f7-a83e-60fbf12fa243",
+    "title": "IDEs & Code Editors",
+    "slug": "ides",
+    "icon": "vscode",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "383504c0-4f09-4096-a03f-88ef84754d9e",
+    "title": "Unsupervised Learning & Clustering",
+    "slug": "unsupervised",
+    "icon": "chart",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "34813952-d65c-4674-879b-c473dd8c9a96",
+    "title": "Online Forums | Discussions | Communities",
+    "slug": "forums",
+    "icon": "online-forums",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "33e0e8fd-e4fc-4707-87be-6c9b2c6b2615",
+    "title": "Job Roles & Positions",
+    "slug": "jobroles",
+    "icon": "job-role",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "2d3c01d5-daf3-4423-ad9b-7f0401c4526c",
+    "title": "Medium Publications & Accounts",
+    "slug": "medium",
+    "icon": "medium",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "2998fc39-4264-4056-aa2a-7a0775c31d29",
+    "title": "Neural Network Architecture Libraries",
+    "slug": "nnarchitectures",
+    "icon": "keras",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "1dfe5206-2141-4a1f-b630-586abf08c675",
+    "title": "General-Purpose Machine Learning Libraries",
+    "slug": "mllibraries",
+    "icon": "scikit-learn",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "0e2a3979-e516-433d-91ab-3db7de089d62",
+    "title": "Neural Network Visualization",
+    "slug": "nnvisualization",
+    "icon": "brain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "0dc3e470-b032-4e5c-be23-baf1a2407d66",
+    "title": "Online & Incremental Learning",
+    "slug": "incremental",
+    "icon": "folder-transfer-3",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  },
+  {
+    "id": "02c4fa54-8bc6-40c9-a7c8-901b5f1e5799",
+    "title": "Books & E-books",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "eac8ca0f-bd03-49c6-9cd2-030d7b24e2d0"
+  }
+]

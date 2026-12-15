@@ -1,0 +1,470 @@
+[
+  {
+    "id": "e999abf4-7e49-4ea4-bba9-228af0dd59f1",
+    "title": "Mobile Video Recording & Camera Apps",
+    "slug": "mobilerecording",
+    "icon": "mobile-apps",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "e8ee549c-5ed0-4eb9-832d-ad69ce2dffcc",
+    "title": "Specific YouTube Playlists | Videos",
+    "slug": "ytubeplaylists",
+    "icon": "specific-youtube-playlist",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "e748ec50-6fa5-4dc5-86ee-918839a02239",
+    "title": "Mobile Video Editing Apps",
+    "slug": "mobileediting",
+    "icon": "capcut",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "d5ab8534-cb17-4ef8-ba4e-702c57de92e7",
+    "title": "Photo Editing & Background Removal",
+    "slug": "photoediting",
+    "icon": "photo-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "d4eb9ac3-04f7-4d5f-b924-c5e533b6dbd7",
+    "title": "☎️ Consultation( Free / Paid 1:1 Sessions )",
+    "slug": "consultation",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "7cc6581f-0d8a-4dc2-88da-039a0040b237"
+  },
+  {
+    "id": "cb654534-d38a-42ac-a4b5-f463eadf2668",
+    "title": "AI Voiceovers & Text-to-Speech",
+    "slug": "aivoiceovers",
+    "icon": "mic",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "ca006d88-f741-4d9e-92e7-7dd763e1ae30",
+    "title": "🍁 From YouTube Channel",
+    "slug": "fromytube",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "c151d157-8aad-49a3-bf16-b0e06ca7a436",
+    "title": "Webcam & Camera Recording Software",
+    "slug": "webcamrecording",
+    "icon": "webcam",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "bb3845f1-5d37-46ec-9a65-79b2e0f05b99",
+    "title": "YouTube Channels",
+    "slug": "ytube",
+    "icon": "youtube-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "b83b9f0f-a3f2-4b68-b0d8-c2493dec4a25",
+    "title": "Live Streaming & Broadcast Software",
+    "slug": "livestreaming",
+    "icon": "webcam",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "b323d266-f6de-44d3-a31c-aa5d439a79bc",
+    "title": "Blogs | Magazines | Publications",
+    "slug": "blogs",
+    "icon": "blogs",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "b2219635-b8a5-4068-aa9d-cac99bcb9e07",
+    "title": "Outlining, Storyboarding & Narrative Planning",
+    "slug": "outlining",
+    "icon": "storyboard",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "af7481ca-50b5-46b1-9863-cc1a85cdd424",
+    "title": "Sound Effects & Audio Libraries",
+    "slug": "soundeffects",
+    "icon": "sound-1",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "ae08c584-5b95-460c-835f-0308fabf3b1b",
+    "title": "Courses",
+    "slug": "courses",
+    "icon": "courses",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "ac886f1a-5a72-4b4b-8a09-4ea30ba3006f",
+    "title": "Research, Fact-Checking & Source Management",
+    "slug": "factchecking",
+    "icon": "verfication",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "a7466958-2859-4c81-818a-025d9efe75eb",
+    "title": "Affiliate Marketing & Link Management",
+    "slug": "affiliatelinks",
+    "icon": "link",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "9d1f9d96-0810-4875-85e1-4e5ffa59a04a",
+    "title": "👩‍✈️ Experts to Follow",
+    "slug": "experts",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "9a95d0d5-8faa-4713-8da7-ef076e2c8c7b",
+    "title": "Audio Cleanup & Noise Reduction",
+    "slug": "audiocleanup",
+    "icon": "audio-clean",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "9a44130a-d903-4bd2-a587-518975f70be6",
+    "title": "YouTube Thumbnail Makers",
+    "slug": "thumbnaildesigntools",
+    "icon": "design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "9818c6b8-5a51-46d4-9f6c-a4e1cf5eb3e2",
+    "title": "AI Assistants for Content Creators",
+    "slug": "aiassistants",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "96f94e43-e836-46bb-975a-7f3852fcb304",
+    "title": "Short-Form Video & Clip Repurposing",
+    "slug": "shortform",
+    "icon": "repurpose",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "8289562f-f956-4f45-b866-30dfcd301da3",
+    "title": "Professional Video Editing Software",
+    "slug": "videosoftware",
+    "icon": "premiere",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "7e6f5269-f30d-4a6d-97b9-68ff88cd912a",
+    "title": "📌 YouTube Important Links",
+    "slug": "ytubelinks",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "7cc6581f-0d8a-4dc2-88da-039a0040b237",
+    "title": "🏀 Other Ways of Monetization",
+    "slug": "monetization",
+    "icon": "",
+    "contentType": "subcategory_list",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "77294042-0fa4-44a5-bae7-b7e344cadd44",
+    "title": "AI Image Generation & Editing",
+    "slug": "aiimagegen",
+    "icon": "midjourney",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "73649e90-391c-4b49-b313-6bb1bf9f7b9a",
+    "title": "📺 Stock Video & Footage",
+    "slug": "stockvideo",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "6fe9b47b-b70f-4857-8296-3e6f666dda8d",
+    "title": "🐳 Video Templates",
+    "slug": "videotemplates",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "6c491d32-930a-4ca8-8cf9-523c05d100b0",
+    "title": "Remote Recording & Guest Interviews",
+    "slug": "remoterecording",
+    "icon": "photo-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "6a088d27-ae98-43ac-a5c9-d4848e936266",
+    "title": "Royalty-Free Music & Music Licensing",
+    "slug": "royaltyfreemusic",
+    "icon": "music",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "6999956d-4012-47c8-893c-760997b65866",
+    "title": "AI Writing & Scriptwriting",
+    "slug": "scriptwriting",
+    "icon": "writing-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "63486ca1-cd85-46fc-902a-9a8d9588ab56",
+    "title": "🤖 AI Tools & Websites",
+    "slug": "aitools",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "58e34965-1994-488a-bdc0-2450854f525e",
+    "title": "Graphic Design & Image Editing",
+    "slug": "graphicdesign",
+    "icon": "design",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "57da0405-97dd-4a02-8d31-552adaa5fcfc",
+    "title": "🖥️ Discord Servers",
+    "slug": "discordservers",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "539b6ca8-53ee-4792-ad83-025b667b66a7",
+    "title": "Online & Browser-Based Video Editors",
+    "slug": "onlineeditors",
+    "icon": "browser",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "458c5afa-6397-4b94-b955-e00d40dbea47",
+    "title": "Media Kits & Creator Portfolio Builders",
+    "slug": "mediakits",
+    "icon": "things",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "44926bfa-d107-4cab-b78e-a380f2503e5b",
+    "title": "👩‍💻 Create & Sell Courses",
+    "slug": "sellcourses",
+    "icon": "",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "7cc6581f-0d8a-4dc2-88da-039a0040b237"
+  },
+  {
+    "id": "442f76a8-aec9-43e9-ac43-7a12e8aca75d",
+    "title": "🛣️ Roadmap",
+    "slug": "roadmap",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "3ea8768e-52bb-41d6-94dd-9a1e7f047426",
+    "title": "📱 Mobile Apps",
+    "slug": "mobileapps",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "3b0944bb-f865-499b-8931-bd1cf5ed3400",
+    "title": "Niches",
+    "slug": "niches",
+    "icon": "niches",
+    "contentType": "rich_text",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "3813d442-d1a3-43cb-9c36-f2dfb8880942",
+    "title": "Books & E-books ( On Content Creation )",
+    "slug": "books",
+    "icon": "books",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "371e5f94-d21f-492a-b1f5-c63bf363f9ee",
+    "title": "Podcasts",
+    "slug": "podcasts",
+    "icon": "podcasting-domain",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "32f07469-e127-459e-8ec6-df3853b9ec5b",
+    "title": "AI Video Editing & Automated Workflows",
+    "slug": "aivideoediting",
+    "icon": "video-editor",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "31bb3c5e-484d-44c0-a18d-d557bd24f29a",
+    "title": "Screen Recording & Screen Capture",
+    "slug": "screenrecording",
+    "icon": "screen-recording",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "2cf154bb-e83d-4db8-b65a-ffa1bd6dde95",
+    "title": "🗜️ Equipment & Gadgets",
+    "slug": "equipments",
+    "icon": "",
+    "contentType": "section_based",
+    "status": "UPCOMING",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "1c3f3777-68fc-4141-bafb-1b8f0328960b",
+    "title": "🏓 Subreddits",
+    "slug": "subreddits",
+    "icon": "",
+    "contentType": "table",
+    "status": "UPCOMING",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "19f403d4-68ac-4609-a911-f9063b2e74db",
+    "title": "🏅 Chrome Extensions",
+    "slug": "chromeextensions",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "19d88f7b-1a6f-462b-81a1-194bfe4b35bf",
+    "title": "Sponsorship & Brand Deal Management",
+    "slug": "sponsorships",
+    "icon": "deal",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "150711b6-aaad-4978-9c47-f2ac4b6b6c84",
+    "title": "Motion Graphics & Animated Titles",
+    "slug": "motiongraphics",
+    "icon": "logo-animation",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "0d86227a-7f95-4ca7-a7d2-2cd862200a74",
+    "title": "🎶 Stock Music & Audio",
+    "slug": "stockmusic",
+    "icon": "",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "0d4b4818-87dc-4b49-92cb-7079250236de",
+    "title": "Camera, Lighting & Production Planning Tools",
+    "slug": "cameralighting",
+    "icon": "light",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "0bc85dd9-4458-4856-a9e4-9e494313e89d",
+    "title": "Research Tool | Keyword | SEO | Analytics",
+    "slug": "researchtool",
+    "icon": "keyword-research",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  },
+  {
+    "id": "036a29d7-afc5-4879-8baa-00416aeb7e90",
+    "title": "Audio Recording & Editing",
+    "slug": "audioeditingtools",
+    "icon": "audio-edit",
+    "contentType": "table",
+    "status": "PUBLISHED",
+    "parentId": "8b516b4b-c9fb-472f-bd6d-82c00d909d5d"
+  }
+]

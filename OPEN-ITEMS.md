@@ -193,27 +193,87 @@ grep -n "outline-none" src/components/domain/ShareButton.tsx src/components/Them
 
 ---
 
-## 4. Bingbot JavaScript rendering — the biggest unknown
+## 4. Table content is client-rendered — crawlers get a skeleton
 
-**Priority: high. Cheap to check, and it gates whether Bing SEO is worth any effort.**
+**Priority: high. The numbers below are much larger than when this item was written.**
 
-**Over half the site's content is fetched client-side:**
+> ⚠️ **Re-measured 15 December 2026** against the live database. This item used to read
+> "~652 of ~1,198 pages". Both figures have roughly tripled since. The shape of the problem
+> is unchanged; its scale is not.
 
-- `TableLayout.tsx` is `'use client'` and loads rows in a `useEffect` → **table rows are
-  not in the server-rendered HTML**
-- That is **~652 of ~1,198 pages**, and the rows *are* the content
-- The sidebar and header are likewise client-fetched via `/api/page-context`
+**The measured position today:**
 
-`robots.ts:78` explicitly allows both endpoints — but read its own comment: *"**Googlebot**
-renders JavaScript…"*. The allow-list is correct; the assumption behind it is about
-Googlebot. **Bingbot's JS rendering is weaker and less predictable.**
+| Measure | Count |
+| --- | --- |
+| Total pages | 3,397 |
+| **`contentType = 'table'` pages** | **2,882 — 85% of the site** |
+| `Table` records | 2,796 |
+| **Total data rows across all tables** | **36,842** |
+| `rich_text` pages (server-rendered ✓) | 395 |
+| `roadmap` pages (server-rendered ✓) | 2 |
 
-**Action:** Bing Webmaster Tools → **URL Inspection** on a table page (e.g.
-`https://atno.io/domain/gdesign/ytubeplaylist`) → look at the **rendered HTML / Bingbot
-view**. Either the rows are there or they are not.
+Each row carries a name, an outbound link and a description — see
+`Table.data.rows[]`, shaped `{ id, col_1, col_2, col_3, targetCountries }`. That is ~37,000
+curated entries, and it is the actual product.
 
-If they are missing, that is not a Bing problem to patch — it is another argument for #8,
-which would put the content in the initial HTML for **every** crawler.
+**What ships in the initial HTML for a table page:** `<title>`, meta description, breadcrumb
+JSON-LD, the `<h1>`, the sidebar/header shell — and a **skeleton loader** where the table
+goes. `TableLayout.tsx` is `'use client'` and fetches rows in a `useEffect`
+(`TableLayout.tsx:101`) from `/api/domain/tables/by-page/[pageId]`.
+
+**Three ways this compounds:**
+
+1. **The meta description has no content to fall back on.** The chain in
+   `buildPageDescription` is `metaDescription` → `description` (≥40 chars) → **scraped
+   rich-text prose** → template. There is a branch that mines `richTextContent.htmlContent`
+   for real prose and **no equivalent for table data**. `Page.description` and
+   `Page.metaDescription` are null on essentially every row, so 2,882 pages land on the
+   template and emit the same sentence with two words swapped:
+   *"{title} in {domain} - a curated, comparable list of options on ATNO."*
+
+2. **The sitemap actively invites crawlers to all of them**, with an honest `lastmod` taken
+   from `Table.updatedAt` — so ~2,900 URLs are advertised as freshly-changed pages whose
+   body is a skeleton.
+
+3. **It is inconsistent with the codebase's own stated position.** `page.service.ts` calls
+   the roadmap *"the first content type on this site whose body is server-rendered and
+   therefore indexable"* and selects `htmlContent` for every node to achieve it. That applies
+   to **2 pages**. The 2,882 table pages do the opposite.
+
+**Why it is built this way — not an oversight.** `buildTableDataUrl` passes `country`
+explicitly in the URL so the response is **CDN-cacheable**. Table rows carry per-row
+`targetCountries`, so geo-filtering is real. The client fetch is what buys that cacheability,
+given the page route is already `force-dynamic`.
+
+**Googlebot does execute JS**, so these pages are probably indexed eventually. The costs are
+still real: rendering is a second pass on a deferred queue (days to weeks behind the crawl),
+crawl budget is spent twice per URL, and crawlers that do **not** run JS — Bingbot
+historically, and notably **LLM crawlers such as GPTBot and ClaudeBot** — see nothing. For a
+curated-links directory, being readable by AI assistants is plausibly worth as much as
+classic search.
+
+`robots.ts:78` allows both endpoints — but read its own comment: *"**Googlebot** renders
+JavaScript…"*. The allow-list is correct; the assumption behind it is about Googlebot alone.
+
+**Three options, smallest first:**
+
+- **(a) Feed table data into `buildPageDescription`.** Build the description from the first
+  few row names — *"Includes Hawaiian Airlines Cargo, FedEx Cargo, …"*. A couple of hours,
+  touches no rendering, and fixes 2,882 identical descriptions on its own. Independently
+  worth doing whatever happens to (b)/(c).
+- **(b) Server-render the first ~20–30 rows, hydrate the rest.** Crawlers get real `<table>`
+  content; sorting, filtering and pagination stay client-side and unchanged.
+- **(c) Server-render every row, client for interaction only.** Simpler, but measure the row
+  distribution first — 36,842 rows over 2,796 tables averages ~13, but the tail matters.
+
+The data is already reachable server-side (`TableService` exists; `sitemap.ts` already reads
+`page.table`), and the route already reads the country cookie — so server-side geo-filtering
+is available. What (b)/(c) would change is the **CDN caching of the table payload**, which is
+the thing to think hardest about.
+
+**First action, still cheap:** Bing Webmaster Tools → **URL Inspection** on a table page
+(e.g. `https://atno.io/domain/gdesign/ytubeplaylist`) → look at the rendered HTML / Bingbot
+view. Either the rows are there or they are not. Either way it is evidence for #8.
 
 ---
 
@@ -228,7 +288,9 @@ panel, not by deploying** — so there is no build event for a crawler to notice
 The natural hook is `src/lib/cache-invalidation.ts`, which already fires on every mutation
 and already knows what changed.
 
-⚠️ Pointless until #4 shows Bing renders the content. Ordering matters.
+⚠️ Pointless until #4 shows Bing renders the content. Ordering matters — and note that #4
+is now as much about *what is in the HTML at all* as about Bing specifically. Submitting a
+URL faster does not help if what arrives is a skeleton.
 
 ---
 
