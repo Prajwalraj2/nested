@@ -1,7 +1,7 @@
 // src/components/header/SiteHeader.tsx
 
 import { DomainService } from '@/services';
-import { getUserCountryFromCookies } from '@/lib/server-country';
+import { ALL_COUNTRIES } from '@/lib/countries';
 import { SiteNav, type NavDomainGroup } from './SiteNav';
 
 /**
@@ -26,12 +26,39 @@ import { SiteNav, type NavDomainGroup } from './SiteNav';
  */
 export async function SiteHeader() {
   /*
-    ⚠️ Country-filtered, like every other public read. A domain targeted away from this visitor
-    must not appear in the header, or the menu advertises a URL that 404s for them — the soft-404
-    chain of finding #15.4, on every page at once.
+    ⚠️⚠️ THIS LINE DECIDES WHETHER `/domain` CAN BE STATIC AT ALL. ⚠️⚠️
+    ============================================================================
+
+    It used to read:
+
+        const userCountry = await getUserCountryFromCookies();
+        const domains = await DomainService.getAll(userCountry);
+
+    `cookies()` is a Dynamic API. Because this component is rendered by BOTH
+    `src/app/domain/layout.tsx` AND `src/app/(site)/layout.tsx`, that one call opted every
+    page underneath them into dynamic rendering — no matter what the page itself declared.
+    Making the domain listing static required changing the page AND this line together;
+    either one alone would have achieved nothing. That is the trap worth remembering: the
+    cookie read that blocks static rendering was never on the page, it was in the header.
+
+    ⚠️ THE ORIGINAL REASON FOR FILTERING, PRESERVED SO IT IS NOT LOST. A domain targeted
+    away from a visitor must not appear in the header, or the menu advertises a URL that
+    404s for them — the soft-404 chain of finding #15.4, on every page of the site at once.
+    That reasoning is still correct. It is simply inert while every domain is `['ALL']`.
+
+    ⚠️ GEO-TARGETING IS THEREFORE OFF SITE-WIDE IN THE HEADER. A domain created with
+    `targetCountries: ['IN']` will appear in the menu for every visitor on earth, silently.
+    Verified 15 Dec 2026: 36 of 36 domains are `['ALL']`, so nothing is wrong today. The
+    full reasoning, the evidence, and the three-part reversal procedure live in the
+    `revalidate` note in `src/app/domain/page.tsx` — this is step 3 of that procedure.
+
+    ⚠️ THE QUERY IS STILL FREE. `DomainService.getAll` is wrapped in React `cache()` and
+    `unstable_cache`, and the listing page calls it with THE SAME ARGUMENT on the same
+    request — `ALL_COUNTRIES` in both places. Keep those two arguments identical. If they
+    ever diverge, this silently becomes a second distinct query and doubles the count: the
+    exact trap documented in `domain/[...slug]/page.tsx`'s metadata note.
   */
-  const userCountry = await getUserCountryFromCookies();
-  const domains = await DomainService.getAll(userCountry);
+  const domains = await DomainService.getAll(ALL_COUNTRIES);
 
   /*
     Group by category for the mega-menu's columns.

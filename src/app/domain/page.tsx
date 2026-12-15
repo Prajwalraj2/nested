@@ -6,7 +6,12 @@
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { getUserCountryFromCookies } from '@/lib/server-country';
+/*
+  ⚠️ `ALL_COUNTRIES`, NOT `getUserCountryFromCookies` — this page is static now.
+  The cookie-reading helper was removed from this file deliberately; see the long note on
+  `revalidate` below. If you are restoring geo-targeting, the import comes back too.
+*/
+import { ALL_COUNTRIES } from '@/lib/countries';
 import { DomainService, CategoryService, type DomainWithCategory, type CategoryFull } from '@/services';
 import { buildOpenGraph, buildTwitter, SITE_NAME } from '@/lib/seo';
 import { buildOrganizationJsonLd } from '@/lib/structured-data';
@@ -20,33 +25,77 @@ import { ItemIcon } from '@/components/domain/ItemIcon';
 // ============================================
 
 /**
- * Force dynamic rendering due to geo-targeting (cookie-based).
+ * ISR — this page is a STATIC file, rebuilt at most once every 5 minutes.
+ * ============================================================================
  *
- * ⚠️ THERE IS NO `revalidate` HERE, AND ITS ABSENCE IS DELIBERATE. This file used to export
- * `revalidate = 60` immediately above this line. The two directives contradict each other:
- * `force-dynamic` renders on EVERY request, so a revalidation window is meaningless and
- * Next.js ignored it. It read as "this page is cached for 60 seconds", which was never true
- * — and the file header said "Includes ISR for optimal performance", which was also untrue.
+ * This route was `force-dynamic` until 15 Dec 2026. It is now statically rendered, which
+ * is the single largest performance change available to the site: `/` and `/domain` are
+ * the most-visited URLs, and they no longer run a serverless function at all for the
+ * typical visitor. See PERFORMANCE-AND-COST-FINDINGS.md §3 and Option 3.
  *
- * WHERE THE 60 SECONDS ACTUALLY COMES FROM: `CACHE_DURATIONS.MEDIUM`, inside the services.
- * `DomainService.getAll` and `getUpcoming` wrap their queries in `unstable_cache` with that
- * duration (`CategoryService.getActive` uses LONG, 300s). That is Next's **Data Cache** —
- * it caches the query RESULTS across requests, not the rendered page. So the database is
- * usually not touched, but a serverless function still runs and re-renders every time.
+ * WHAT `revalidate = 300` MEANS, SINCE IT IS ROUTINELY MISREAD. It is NOT a timer and it
+ * does NOT poll the database every 5 minutes. It is a ceiling on staleness:
  *
- * ⚠️ DELETING THIS LINE ALONE WOULD NOT MAKE THE PAGE STATIC — a trap worth stating, because
- * it looks like the one-line fix. `getUserCountryFromCookies()` in the component below calls
- * `cookies()`, which is a Dynamic API: touching it opts the route into dynamic rendering
- * whether or not this export exists. A statically built HTML file cannot know who is asking
- * for it, so the two are mutually exclusive by definition. Both must go together.
+ *   t+0s    page built, HTML cached
+ *   t+240s  visitor → cached HTML, still fresh, NO database access
+ *   t+360s  visitor → cached HTML (stale) served INSTANTLY, and a rebuild is kicked off
+ *           in the background. That visitor never waits for it.
+ *   t+361s  next visitor → the newly built HTML
  *
- * ⚠️ `SiteHeader` READS COOKIES TOO (`src/components/header/SiteHeader.tsx:33`), and it is
- * rendered by this route's layout AND by `(site)/layout.tsx`. So making this page static
- * requires changing that component as well, or it drags the route back to dynamic.
+ * So the rebuild is triggered by a REQUEST, not by the clock. No traffic for six hours
+ * means no queries for six hours. Cost scales with traffic, not with time.
  *
- * Full reasoning, measurements and options: PERFORMANCE-AND-COST-FINDINGS.md §3 and §5.
+ * ⚠️⚠️ THE EFFECTIVE WINDOW IS 60s, NOT 300s — AND THAT IS FINE. The build's route table
+ * reports `/domain` as `1m`, not `5m`. Next.js takes the **SHORTEST** revalidate between
+ * this segment config and any `unstable_cache` touched during the render, and
+ * `DomainService.getAll`/`getUpcoming` use `CACHE_DURATIONS.MEDIUM` = 60s
+ * (`src/lib/cache.ts:19`). That 60 wins. This 300 is a ceiling that something else lowers.
+ *
+ * Left at 300 deliberately rather than "corrected" to 60: it states the intent for this
+ * page independently of the services, so raising `CACHE_DURATIONS.MEDIUM` later cannot
+ * silently stretch this page's staleness past 5 minutes. To genuinely lengthen the window,
+ * the service durations are what to change — not this line.
+ *
+ * ⚠️ 300s IS NOT HOW LONG AN EDIT TAKES TO GO LIVE. The 14 admin routes call
+ * `revalidateTag` (see `src/lib/cache-invalidation.ts:141`), which clears this cached HTML
+ * **immediately**. Add a domain and it is live at once — NO REDEPLOY NEEDED. This window
+ * only governs drift if a tag invalidation is ever missed, or the database is changed
+ * outside the admin UI.
+ *
+ * ────────────────────────────────────────────────────────────────────────────
+ * ⚠️⚠️ GEO-TARGETING IS DISABLED ON THIS PAGE. READ THIS BEFORE ADDING A DOMAIN. ⚠️⚠️
+ * ────────────────────────────────────────────────────────────────────────────
+ *
+ * Static rendering and per-visitor content are mutually exclusive BY DEFINITION — one HTML
+ * file is served to everyone, so it cannot know who is asking. Making this page static
+ * therefore required removing the `cookies()` read below, and the queries now run with
+ * `ALL_COUNTRIES` instead of the visitor's country.
+ *
+ * WHAT THIS MEANS IN PRACTICE: if a domain is ever created with `targetCountries` set to
+ * anything other than `['ALL']` — say `['IN']` — **it will be shown to EVERY visitor
+ * worldwide from this page and from the site header.** There will be no error, no warning
+ * and no visible symptom. It will simply be wrong.
+ *
+ * WHY THIS WAS JUDGED ACCEPTABLE (15 Dec 2026). Verified directly against the production
+ * database: **36 of 36 domains and 3,397 of 3,397 pages have `targetCountries: ['ALL']`.**
+ * Not one row uses geo-targeting, and none is planned. Every call to `buildCountryFilter`
+ * was already matching on its `has: 'ALL'` branch; the visitor's country branch never
+ * fired. So this change alters the query's shape but not, today, its result.
+ *
+ * ⚠️ HOW TO REVERSE IT, IF GEO-TARGETING IS EVER NEEDED. All three of these, together —
+ * any one alone does nothing:
+ *   1. This export → `export const dynamic = 'force-dynamic'`
+ *   2. `DomainIndexPage` below → restore `getUserCountryFromCookies()` and pass it to
+ *      both `DomainService` calls in place of `ALL_COUNTRIES`
+ *   3. `src/components/header/SiteHeader.tsx` → the same restoration there, or the header
+ *      keeps leaking the geo-targeted domain into the menu on every page of the site
+ * The page becomes dynamic again and the performance gain is given back. That is the
+ * trade; it was made knowingly.
+ *
+ * ⚠️ `/domain/[...slug]` IS STILL DYNAMIC and still reads cookies. This change covers the
+ * LISTING only. Do not assume the rest of the site follows the same rules.
  */
-export const dynamic = 'force-dynamic';
+export const revalidate = 300;
 
 // ============================================
 // Metadata
@@ -209,19 +258,30 @@ function organizeDomainsIntoRows(
 // ============================================
 
 export default async function DomainIndexPage() {
-  const userCountry = await getUserCountryFromCookies();
-
   /*
     Three queries in parallel rather than two.
 
-    ⚠️ `getUpcoming` takes the SAME `userCountry` as `getAll`. An upcoming domain restricted to
-    one country must stay hidden from everyone else — otherwise "upcoming" would become a way
-    to leak the existence of geo-restricted content that the published list is careful to hide.
+    ⚠️ `ALL_COUNTRIES` RATHER THAN THE VISITOR'S COUNTRY — this page is statically rendered,
+    so there IS no visitor at build time. There used to be a `getUserCountryFromCookies()`
+    call on the line above; reading cookies is what kept this route dynamic. The full
+    reasoning, the database evidence, and the exact steps to reverse it are in the note on
+    `revalidate` at the top of this file. Read that before changing these two arguments.
+
+    ⚠️ BOTH CALLS TAKE THE SAME VALUE, AND THEY MUST CONTINUE TO. `getUpcoming` previously
+    took the same `userCountry` as `getAll` for a specific reason: an upcoming domain
+    restricted to one country had to stay hidden from everyone else, or "upcoming" became a
+    way to leak the existence of geo-restricted content that the published list is careful
+    to hide. That invariant is unchanged — the two arguments still match. What changed is
+    the value they share.
+
+    ⚠️ DO NOT "OPTIMISE" THIS BY DROPPING THE ARGUMENT. Passing `ALL_COUNTRIES` explicitly
+    states the intent at the call site: build the page for the everyone-audience. A missing
+    argument would read as an oversight and would change the service signatures besides.
   */
   const [domains, categories, upcomingDomains] = await Promise.all([
-    DomainService.getAll(userCountry),
+    DomainService.getAll(ALL_COUNTRIES),
     CategoryService.getActive(),
-    DomainService.getUpcoming(userCountry),
+    DomainService.getUpcoming(ALL_COUNTRIES),
   ]);
 
   // Organize domains into rows (grouped by categoryOrder for alignment)
