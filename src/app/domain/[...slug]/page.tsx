@@ -3,7 +3,7 @@
 // Dynamic Page Routing - Handles nested domain pages
 // Supports: direct, hierarchical, section_based, table, rich_text layouts
 // Uses Services Layer for data fetching
-// Includes ISR for optimal performance
+// Rendered dynamically — see the note on `dynamic` below
 
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -32,13 +32,39 @@ import {
 } from '@/lib/seo';
 
 // ============================================
-// ISR Configuration
+// Rendering Configuration
 // ============================================
 
-/** Revalidate page every 60 seconds */
-export const revalidate = 60;
-
-/** Force dynamic rendering due to geo-targeting (cookie-based) */
+/**
+ * Force dynamic rendering due to geo-targeting (cookie-based).
+ *
+ * ⚠️ THERE IS NO `revalidate` HERE, AND ITS ABSENCE IS DELIBERATE. This file used to export
+ * `revalidate = 60` immediately above this line. The two directives contradict each other:
+ * `force-dynamic` renders on EVERY request, so a revalidation window is meaningless and
+ * Next.js ignored it. It read as "this page is cached for 60 seconds", which was never true
+ * — and the file header said "Includes ISR for optimal performance", which was also untrue.
+ *
+ * WHERE THE 60 SECONDS ACTUALLY COMES FROM: `CACHE_DURATIONS.MEDIUM`, inside the services,
+ * which wrap their queries in `unstable_cache`. That is Next's **Data Cache** — it caches
+ * query RESULTS across requests, not the rendered page. The database is usually not touched,
+ * but a serverless function still runs and re-renders on every request.
+ *
+ * ⚠️ THIS ROUTE CARRIES THE WHOLE SITE: 3,397 pages, of which 2,882 are tables. It is where
+ * the traffic and the crawl budget go, so it is also where dynamic rendering costs the most.
+ * Measured 15 Dec 2026: 43.7% of all traffic is bots, and every one of those requests runs a
+ * function here.
+ *
+ * ⚠️ DELETING THIS LINE ALONE WOULD NOT MAKE THE ROUTE STATIC — a trap worth stating, because
+ * it looks like the one-line fix. `getUserCountryFromCookies()` is called TWICE below (in the
+ * component and in `generateMetadata`), and `cookies()` is a Dynamic API: touching it opts the
+ * route in whether or not this export exists. `SiteHeader` reads cookies as well
+ * (`src/components/header/SiteHeader.tsx:33`). All of them must go together.
+ *
+ * ⚠️ IF THIS ROUTE EVER DOES BECOME STATIC, `searchParams` below must be revisited — see the
+ * note on the `Props` type. Reading it is free only because the route is already dynamic.
+ *
+ * Full reasoning, measurements and options: PERFORMANCE-AND-COST-FINDINGS.md §3, §5 and §9.
+ */
 export const dynamic = 'force-dynamic';
 
 type Props = {

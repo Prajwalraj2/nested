@@ -272,6 +272,48 @@ function formatSlugToTitle(slug: string): string {
 }
 
 // ============================================
+// Paths that render no consumer of this context
+// ============================================
+
+/**
+ * Paths where `/api/page-context` is NOT fetched, because nothing on them reads the result.
+ * ============================================================================
+ *
+ * ⚠️ BOTH ENTRIES ARE THE SAME PAGE. `next.config.ts` REWRITES `/` TO `/domain` (a rewrite,
+ * not a redirect), so the domain listing is served at both URLs and either can be the
+ * visitor's `pathname`. Listing one without the other would leave half the traffic still
+ * fetching.
+ *
+ * WHY THESE PATHS NEED NO CONTEXT. The listing lost its sidebar and breadcrumb in commit
+ * `c769e8e` — see `LISTING_PATHS` in `src/components/domain/DomainChrome.tsx`, which this
+ * set deliberately mirrors. Every consumer of this context was traced before adding it:
+ *
+ *   bread.tsx        breadcrumb        NOT RENDERED on the listing
+ *   PageSidebar      sidebar           NOT RENDERED
+ *   SidebarDomain    sidebar           NOT RENDERED
+ *   SidebarPage      sidebar           NOT RENDERED
+ *   TableLayout      table rows        the listing has no tables
+ *   ShareButton      share menu        RENDERED — but does NOT use this context
+ *
+ * ⚠️ `ShareButton` IS ON THE LISTING AND IS THE EXCEPTION WORTH READING. `PageHeading`
+ * renders it by default (`share = true`), so it appears here. It reads `usePathname()` and
+ * `document.title` instead of this context, and its own comment explains why:
+ * `currentPage?.title` is only populated in 'page' mode, which the listing never enters. So
+ * it is unaffected by this skip. Do not "fix" it by wiring it to the context.
+ *
+ * WHAT THIS SAVES. The response carries header + sidebar + pageSidebar + breadcrumb data.
+ * Fetching it here meant one Vercel function invocation, and the Postgres queries behind it,
+ * on the site's most-visited URL — to render none of it. The header's links come from
+ * `SiteHeader`, which is server-rendered and already has them in the HTML.
+ *
+ * ⚠️ REMOVE A PATH FROM THIS SET IF THE SIDEBAR OR BREADCRUMB EVER RETURNS TO THE LISTING.
+ * The failure would be silent: the chrome would render empty rather than throw.
+ *
+ * See PERFORMANCE-AND-COST-FINDINGS.md §4.
+ */
+const CONTEXT_FREE_PATHS = new Set(['/', '/domain']);
+
+// ============================================
 // Helper: Extract domain and parent page from path
 // Accounts for pageType (direct vs hierarchical)
 // ============================================
@@ -420,11 +462,54 @@ export function usePageContext() {
   // FETCH STATIC DATA (header + sidebar) - ONCE
   // ============================================
   useEffect(() => {
-    // Only fetch once
+    /*
+      ⚠️ THIS EFFECT IS PATHNAME-AWARE, AND THAT IS LOAD-BEARING. DO NOT GO BACK TO `[]`.
+      ============================================================================
+
+      This effect used to have an empty dependency array (`[]`), meaning it ran exactly
+      once, at mount, and never again. That was fine while it fetched unconditionally —
+      the data is the same for every path, so one fetch covered the whole session.
+
+      It stopped being fine the moment the skip below was added. With `[]`, the URL the
+      visitor HAPPENED TO ENTER ON decided the answer for their entire session:
+
+        enter on /, then click into /domain/gdesign  →  skipped at mount, never re-runs,
+                                                        sidebar + breadcrumb stay EMPTY
+        hard-refresh on /domain/gdesign              →  fetches, everything works
+
+      That is exactly the bug that shipped and was caught in dev: the sidebar read
+      "No domains available" and the breadcrumb fell back to `formatSlugToTitle()`
+      (showing "Gdesign" / "Ytube" instead of the real titles). Since most visitors
+      enter on atno.io, that would have been most visitors.
+
+      WHY RE-RUNNING IS STILL ONLY ONE FETCH. `staticDataFetchedRef` (set below, BEFORE
+      the await — see the note there) makes this at-most-once per session. Re-running
+      just makes the fetch LAZY instead of eager: it now happens on the first navigation
+      that actually needs the data, rather than at mount regardless.
+    */
+
+    // Only fetch once per session, no matter how many times this effect re-runs.
     if (staticDataFetchedRef.current) return;
-    
-    // Skip for non-domain paths
+
+    /*
+      ⚠️ TWO SEPARATE REASONS TO SKIP THE FETCH, AND THEY ARE NOT THE SAME TEST.
+
+      1. NOT A DOMAIN PATH AT ALL (`/about`, `/login`, …). Nothing there has ever consumed
+         this context. This was the original condition.
+
+      2. THE DOMAIN LISTING (`CONTEXT_FREE_PATHS`). This is the new one, and it is a path
+         that DOES start with `/domain` — so it has to be excluded explicitly rather than
+         falling out of the first test.
+
+      Both are now SKIPS FOR THIS PATHNAME ONLY, not for the session. Navigating away
+      re-runs the effect and re-evaluates them.
+    */
     if (!pathname.startsWith('/domain') && pathname !== '/') {
+      setStaticLoading(false);
+      return;
+    }
+
+    if (CONTEXT_FREE_PATHS.has(pathname)) {
       setStaticLoading(false);
       return;
     }
@@ -432,6 +517,32 @@ export function usePageContext() {
     async function fetchStaticData() {
       setStaticLoading(true);
       setStaticError(null);
+
+      /*
+        ⚠️ THE REF IS CLAIMED HERE, BEFORE THE AWAIT — NOT AFTER THE RESPONSE ARRIVES.
+        ============================================================================
+
+        It used to be set after `setStaticData(...)`, at the end of the try block. That
+        was safe only because the effect ran once (`[]`). Now that the effect re-runs on
+        navigation, setting it late would leave a window where the ref is still `false`
+        while a fetch is ALREADY IN FLIGHT:
+
+          t=0ms    on /, click into /domain/gdesign  → effect runs, ref false, fetch starts
+          t=120ms  click a page before it returns    → effect re-runs, ref STILL false,
+                                                       A SECOND IDENTICAL FETCH STARTS
+          t=400ms  both return                       → two invocations billed for one result
+
+        Claiming the ref up front closes that window: the second run sees `true` and
+        returns immediately.
+
+        WHAT THIS COSTS ON FAILURE. If the fetch throws, the ref stays `true`, so no
+        retry is attempted for the rest of the session — the catch block's fallback
+        (empty header/sidebar) stands. That is the pre-existing behaviour, not a new
+        regression: the old code also never retried, because a thrown error skipped the
+        line that set the ref AND the effect never re-ran anyway. `refetch()` below
+        deliberately resets the ref to `false`, and remains the way to recover.
+      */
+      staticDataFetchedRef.current = true;
 
       try {
         // Fetch with a simple path to get static data.
@@ -448,8 +559,8 @@ export function usePageContext() {
           header: result.header || { columnData: { 1: [], 2: [], 3: [] }, totalDomains: 0, totalCategories: 0 },
           sidebar: result.sidebar || { domains: [], categories: [] },
         });
-        
-        staticDataFetchedRef.current = true;
+
+        // NOTE: the ref was already claimed before the await above — deliberately.
       } catch (err) {
         console.error('Error fetching static context:', err);
         setStaticError(err instanceof Error ? err.message : 'Unknown error');
@@ -465,7 +576,10 @@ export function usePageContext() {
     }
 
     fetchStaticData();
-  }, []); // Empty dependency - fetch ONCE on mount
+    // `pathname` is the ONLY dependency, and it is required — see the long note at the
+    // top of this effect. `staticDataFetchedRef` (not state) is what keeps this to one
+    // fetch per session; re-running on navigation only makes that one fetch lazy.
+  }, [pathname]);
 
   // ============================================
   // FETCH PAGE SIDEBAR - Only when needed
