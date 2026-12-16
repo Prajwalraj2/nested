@@ -369,8 +369,32 @@ export function SiteNav({ groups, totalDomains }: Props) {
           */}
           <ThemeToggle />
 
+          {/*
+            ⚠️ `prefetch={false}` — DO NOT REMOVE. Measured 16 Dec 2026.
+            ==================================================================
+            Without it this was one of the busiest routes on the site, and almost nobody
+            was clicking it. Two facts combine badly:
+
+              1. This button is in the header, so it renders on EVERY page.
+              2. `submitHref` above varies by page (`/submit?from=<pathname>` inside a
+                 domain), so every page yields a DISTINCT prefetch URL that can share no
+                 cache entry with any other.
+
+            `/submit` is `force-dynamic` for a good reason (`issueFormToken()` stamps
+            `Date.now()`, so a prerendered token would be expired for everyone), which
+            means each prefetch ran a serverless function. Net effect: a function
+            invocation per page view, to warm a page the visitor probably never opens.
+
+            Seen in the Vercel logs as 7 invocations in 24 seconds immediately after a
+            crawler walked ~20 pages of one domain — one per page, none of them clicks.
+
+            ⚠️ THE TRADE: clicking Submit now fetches on click instead of in advance, so
+            it is marginally slower. That is the right way round. `/submit` is a
+            destination people navigate to deliberately, not one they land on mid-browse,
+            so paying on click beats paying on every page view.
+          */}
           <Button asChild size="sm" className="hidden sm:inline-flex">
-            <Link href={submitHref}>
+            <Link href={submitHref} prefetch={false}>
               Submit
               <Plus className="size-4" aria-hidden="true" />
             </Link>
@@ -432,7 +456,8 @@ export function SiteNav({ groups, totalDomains }: Props) {
                 </MobileSection>
 
                 <Button asChild className="w-full">
-                  <Link href={submitHref} onClick={() => setMobileOpen(false)}>
+                  {/* `prefetch={false}` for the same reason as the desktop button above. */}
+                  <Link href={submitHref} prefetch={false} onClick={() => setMobileOpen(false)}>
                     Submit a tool
                     <Plus className="size-4" aria-hidden="true" />
                   </Link>
