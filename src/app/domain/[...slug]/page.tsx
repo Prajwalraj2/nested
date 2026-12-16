@@ -54,24 +54,26 @@ import {
  * the most — measured 15 Dec 2026, **43.7% of all traffic is bots**, and every one of
  * those requests ran a function here.
  *
- * ⚠️⚠️ `generateStaticParams` BELOW RETURNS ONE TOKEN PATH, AND IT IS NOT OPTIONAL.
+ * ⚠️⚠️ `generateStaticParams` BELOW IS NOT OPTIONAL, EVEN THOUGH IT RETURNS `[]`.
  * Deleting it does NOT give you "on-demand ISR for everything" — it silently turns ISR
  * OFF and the route goes back to rendering per request. This was established by
  * experiment, having first got it wrong:
  *
- *     minimal page, revalidate + dynamicParams, NO generateStaticParams  →  ƒ  (Dynamic)
- *     the same page + generateStaticParams returning ONE path            →  ●  (SSG)
+ *     revalidate + dynamicParams, NO generateStaticParams          →  ƒ  (Dynamic)
+ *     the same + generateStaticParams returning ONE path           →  ●  (ISR)
+ *     the same + generateStaticParams returning `[]`               →  ●  (ISR)
  *
- * `dynamicParams = true` only governs what happens to paths OUTSIDE the prerendered set.
- * With no set at all there is nothing to extend, so nothing is cached. The build table
- * tells you which you have: `ƒ` is uncached, `●` is ISR.
+ * The distinction is the EXPORT, not its contents: `dynamicParams = true` extends ISR to
+ * paths outside the prerendered set, but only once the route is an ISR route at all, and
+ * it is this export that makes it one. An empty set still counts. The build table tells
+ * you which you have: `ƒ` is uncached, `●` is ISR.
  *
  * ⚠️ IT DOES NOT NEED TO LIST ALL 3,397 PATHS, and deliberately does not. Enumerating
  * them would stretch the build from ~1m to many minutes to save only the FIRST visitor to
- * each page. Verified: with a one-path list, a path that was never listed still returned
- * `x-nextjs-cache: HIT` on its second request. So one token path switches ISR on, and
- * every real page caches itself on first request. With 43.7% of traffic being bots, the
- * cache warms itself for free.
+ * each page. Verified: with `generateStaticParams` returning an EMPTY array, every path
+ * still returned `x-nextjs-cache: HIT` in ~5ms once warm. So the export switches ISR on
+ * and every real page caches itself on first request. With 43.7% of traffic being bots,
+ * the cache warms itself for free.
  *
  * ⚠️ `revalidate = 300` IS A STALENESS CEILING, NOT A TIMER. Nothing polls. A request
  * arriving after the window serves the CACHED copy instantly and triggers a background
@@ -121,30 +123,36 @@ export const revalidate = 300;
 export const dynamicParams = true;
 
 /**
- * Prerenders ONE real page at build time — the switch that turns ISR on for all 3,397.
+ * Exists ONLY to switch ISR on. Returns nothing, prerenders nothing.
  * ============================================================================
  *
- * ⚠️ THIS FUNCTION'S RETURN VALUE IS ALMOST IRRELEVANT; ITS EXISTENCE IS THE POINT. See
- * the `revalidate` note above for the experiment: without this export the route is `ƒ`
- * (rendered per request, nothing cached); with it the route is `●` and every path —
- * listed here or not — is cached after its first request.
+ * ⚠️ THE EMPTY ARRAY IS CORRECT AND DELIBERATE — DO NOT "FIX" IT BY ADDING A SLUG.
  *
- * ⚠️ WHY NOT RETURN ALL 3,397 PATHS. It would add many minutes to a ~1m build, and buy
- * only the first visitor to each page a faster response. Those pages cache themselves on
- * first request anyway, and with 43.7% of traffic being bots they are warmed constantly.
+ * This function's EXISTENCE is the entire point; its return value is not. Without the
+ * export the route is `ƒ` (re-rendered per request, nothing cached). With it — even
+ * returning `[]` — the route is `●` and every one of the 3,397 paths is cached after its
+ * own first request. `dynamicParams = true` is what extends ISR to paths outside the
+ * prerendered set, and an empty set is a perfectly good set to extend.
  *
- * ⚠️ WHY A REAL SLUG RATHER THAN A PLACEHOLDER. Whatever is listed here gets BUILT and
- * SERVED, so an invented slug would ship a real URL rendering a real 404 — build time
- * spent producing a page that exists only to satisfy this function. A genuine domain root
- * is free: it is a page that has to exist anyway, and prerendering it means the single
- * most likely entry point into this route is warm from the first second after a deploy.
+ * Verified against a production build, third request to each path, all `x-nextjs-cache:
+ * HIT` in ~5ms: /domain/gdesign, /domain/gdesign/ytube, /domain/gdesign/roadmap,
+ * /domain/webdev, /domain/appdev, and a nonexistent slug (whose 404 caches too).
  *
- * ⚠️ IF `gdesign` IS EVER RENAMED OR UNPUBLISHED, this does not break the build — the
- * component's own `notFound()` handles it and every other page still works. It would just
- * waste the one prerender. Point it at another live domain if that happens.
+ * ⚠️ WHY NOT PRERENDER A REAL SLUG. The first version of this returned
+ * `[{ slug: ['gdesign'] }]` to avoid building a 404. That worked, but it hardcoded a
+ * DATABASE VALUE IN SOURCE: rename or unpublish that domain and the line silently wastes
+ * its one prerender, with nothing to flag it. The empty array has no such coupling and
+ * measures identically.
+ *
+ * ⚠️ WHY NOT RETURN ALL 3,397 PATHS. It would add many minutes to a ~1m build and buy
+ * only the first visitor to each page a faster response. They cache themselves on first
+ * request anyway, and with 43.7% of traffic being bots they are warmed constantly.
+ *
+ * ⚠️ IF A WARM-FROM-DEPLOY SET IS EVER WANTED, query the database here for the top N
+ * domains rather than typing slugs — self-maintaining, and it cannot go stale.
  */
 export async function generateStaticParams() {
-  return [{ slug: ['gdesign'] }];
+  return [];
 }
 
 type Props = {
