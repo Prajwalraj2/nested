@@ -3,7 +3,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import {
   Sheet,
   SheetContent,
@@ -45,7 +45,13 @@ type Props = {
   /** Sibling roadmap pages. ⚠️ Fewer than two and the dropdown is not rendered at all. */
   roles: RoleLink[];
   currentRoleHref: string;
-  /** From `?topic=` on the server, so a deep link arrives with the Sheet already open. */
+  /**
+   * ⚠️ ALWAYS `null` IN PRACTICE SINCE 16 DEC 2026 — the page is an ISR route and cannot
+   * read `searchParams` on the server. `?topic=` is read on the client instead, in the
+   * mount effect below. Kept as a prop so a future non-query mechanism can still force a
+   * topic open from the server, and so the "unknown topic closes gracefully" guard has a
+   * single place to live.
+   */
   initialTopic: string | null;
 };
 
@@ -59,6 +65,11 @@ export function RoadmapView({
   initialTopic,
 }: Props) {
   const router = useRouter();
+  /*
+    ⚠️ Reads `?topic=` on the client, because the ISR page cannot read it on the server.
+    Used by the mount effect below; see the long note there.
+  */
+  const searchParams = useSearchParams();
   const [openTopic, setOpenTopic] = useState<string | null>(initialTopic);
 
   /** Flat index, so opening a topic by slug is a lookup rather than a walk. */
@@ -108,12 +119,47 @@ export function RoadmapView({
   }, [syncUrl]);
 
   /*
-    ⚠️ An unknown `?topic=` value must NOT 404 or throw — the topic may simply have been renamed
-    since the link was shared. The page renders normally with the Sheet shut, which is the
-    graceful version of a broken link.
+    ⚠️ `?topic=` IS READ HERE, ON THE CLIENT — THE SERVER NO LONGER SUPPLIES IT.
+    ==========================================================================
+
+    This effect used to do one job: close the Sheet if the server had passed an
+    `initialTopic` that no longer exists. It now does two, because the READ moved here.
+
+    WHY IT MOVED. `/domain/[...slug]` became an ISR route on 16 Dec 2026 (3,397 pages
+    rendered once and cached instead of per request). An ISR route CANNOT read
+    `searchParams` — not even inside a branch only roadmaps reach. Verified by experiment:
+    a probe route with `revalidate` whose branch called `connection()` then read
+    `searchParams` BUILT CLEANLY and returned **500 DYNAMIC_SERVER_USAGE** at request time.
+    So the page passes `openTopic={null}` and the query string is read where the state
+    already lived — here.
+
+    ⚠️ `useSearchParams()` RATHER THAN `window.location.search`. It is the Next-aware
+    reader: it stays correct across client-side navigations, where `window.location` would
+    be read once and go stale.
+
+    WHAT CHANGES FOR A VISITOR: a deep link's Sheet opens a moment AFTER paint rather than
+    being open in the server HTML. The link still works and still lands on the right topic.
+
+    ⚠️ AN UNKNOWN `?topic=` MUST NOT 404 OR THROW — unchanged, and still the point of the
+    guard below. The topic may simply have been renamed since the link was shared. The page
+    renders normally with the Sheet shut, which is the graceful version of a broken link.
+
+    ⚠️ MOUNT-ONLY (`[]`), DELIBERATELY. This reads the ENTRY URL once. It must not re-run
+    when `openTopic` changes, because `syncUrl` writes the query string as the user opens
+    and closes topics — re-running on every change would make this effect fight the very
+    URL it just wrote. (A lesson learned the hard way elsewhere in this codebase: an empty
+    dependency array is correct when you mean "the URL the visitor arrived on", and wrong
+    when you mean "the current URL". Here the former is exactly what is wanted.)
   */
   useEffect(() => {
-    if (initialTopic && !bySlug.has(initialTopic)) {
+    // Server-supplied value first (currently always null), else the query string.
+    const requested = initialTopic ?? searchParams.get('topic');
+
+    if (!requested) return;
+
+    if (bySlug.has(requested)) {
+      setOpenTopic(requested);
+    } else {
       setOpenTopic(null);
       syncUrl(null);
     }

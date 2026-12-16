@@ -759,39 +759,121 @@ Eliminates one function invocation per home-page visit.
 **✅ Consumers traced (see §4).** Only `ShareButton` still reads the context on the listing, and
 the field it wants (`currentPage?.title`) is always `undefined` there anyway.
 
-**Two changes needed, not one:**
-1. Narrow the guard at `src/hooks/usePageContext.ts:427` to skip `/` and `/domain`
-2. Give `ShareButton` a `usePathname()` fallback for when no context data exists
+✅ **DONE — shipped 15 Dec 2026 (`43f9264`).** One change, not the two listed here: the
+`ShareButton` fallback was never needed — it reads `usePathname()` and `document.title`, not
+this context. See Open Question 1 for the bug this shipped with and how it was caught.
 
-**Risk:** low. **Effort:** small.
+### ~~Option 2 — Clean up the dead `revalidate` / `force-dynamic` contradiction~~ ✅ **DONE (`43f9264`)**
 
-### Option 2 — Clean up the dead `revalidate` / `force-dynamic` contradiction
+`revalidate = 60` was dead code in both public routes, and `domain/page.tsx:5` claimed ISR
+that was not happening. Documentation only, zero behaviour change. (`/domain` has since
+become genuinely static — see Option 3.)
 
-`revalidate = 60` is dead code in both public routes, and `domain/page.tsx:5` claims ISR that is
-not happening. **Pure documentation fix, zero behaviour change.**
-**Risk:** none. **Effort:** minutes.
+### ~~Option 3 — Make the domain listing static~~ ✅ **DONE — shipped 16 Dec 2026 (PR #109, `b844547`)**
 
-### Option 3 — Make the domain listing static *(the headline change for `/`)*
+Done together with Option 5, which turned out to be a prerequisite rather than a separate
+item. Measured on production, `atno.io`:
 
-Remove `cookies()` from `domain/page.tsx:189` **and** the `force-dynamic` directive. Add a real
-`revalidate`. Requires Finding C to be handled, since `SiteHeader` also reads cookies.
-**Gain:** `/` served from the CDN — the thing originally asked for.
-**Risk:** medium — touches the geo-targeting contract. **Effort:** medium.
+| Page | Before | After |
+|---|---|---|
+| `/domain` | `X-Vercel-Cache: MISS`, `no-store` | **`HIT`**, 0.13s |
+| `/` | `MISS`, `no-store` | **`HIT`**, 0.12s |
+| `/changelog` | **HTTP 500** | **200, `HIT`** |
+| `/about`, `/terms`, `/contact`, `/privacy` | dynamic | **`HIT`** |
+| `/domain/[...slug]` | `MISS`, 1.25s | unchanged — that is Option 4 |
 
-### Option 4 — Make `/domain/[...slug]` static *(the biggest win overall)*
+```
+X-Nextjs-Prerender: 1
+X-Nextjs-Stale-Time: 300
+```
 
-Same change across 3,397 pages, where the traffic and crawl budget actually are. Two cookie
-reads to remove (lines 94, 387). Consider `generateStaticParams` vs. on-demand ISR — 3,397 pages
-built eagerly would lengthen builds considerably.
-**Gain:** largest reduction in invocations and Neon transfer.
-**Risk:** medium-high. **Effort:** large.
+**Three things forced dynamic rendering and all had to go together.** The directive, the
+`cookies()` read in the page, and — the one easily missed — the `cookies()` read in
+`SiteHeader`, which sits in the layout and dragged the route back regardless of what the
+page declared.
 
-### Option 5 — Make `SiteHeader` country-independent
+#### Three things this taught that were not in the plan
 
-Removes the dynamic opt-in from the entire public site, including `(site)` pages that have no
-other reason to be dynamic. **Keep it server-rendered** — the crawler-visibility reasoning in its
-comment is sound.
-**Risk:** medium. **Effort:** small-medium.
+**1. The blast radius was larger than described.** Removing the header's cookie read made
+*every* page under `(site)/layout.tsx` eligible for prerendering — those pages were dynamic
+only by inheriting the header's dynamic opt-in. Five flipped to static unplanned. A net win,
+but it should have been predicted rather than discovered in a failing build.
+
+**2. It exposed a live 500 that had been called "latent."** `/changelog` crashed the build
+with `TypeError: a.updatedAt.toISOString is not a function`. `unstable_cache` serialises
+through JSON, so `updatedAt` is a `Date` on a cache miss and an **ISO string** on a hit.
+This was initially written off as a dormant bug that "nothing was exercising" — **wrong:
+`atno.io/changelog` was returning HTTP 500 in production at that moment**, and had been.
+The dynamic page hit the same warm-cache path per request that the build hit cold.
+TypeScript cannot see this: `unstable_cache` preserves the wrapped function's declared
+return type while the runtime value differs. **Audit done — `/changelog` was the only
+instance;** the blogs and admin pages query Prisma directly, so their `Date`s are real.
+
+**3. The local route table's `Revalidate` column is not the page's serving window.** It
+showed `1m` while production serves `X-Nextjs-Stale-Time: 300`. The column surfaces the
+*shortest* duration in the render — here the inner `unstable_cache` at
+`CACHE_DURATIONS.MEDIUM` — which governs when the data is refetched, not how long the HTML
+is served. Two layers; easy to conflate, and conflated once already.
+
+**Accepted trade:** geo-targeting is off on the listing and in the header. 36/36 domains and
+3,397/3,397 pages are `['ALL']`, so this changes the query's shape but not its result. A
+future geo-targeted domain would be shown to everyone, silently. The three-part reversal
+procedure is documented in `src/app/domain/page.tsx`.
+
+### ~~Option 4 — Make `/domain/[...slug]` static~~ ✅ **DONE — 16 Dec 2026**
+
+All 3,397 pages now cache. Measured locally against a production build:
+
+| URL | Before | After |
+|---|---|---|
+| `/domain/gdesign` | `no-store`, 4.3s | **`HIT`, 0.07s** |
+| `/domain/gdesign/ytube` | `no-store`, 3.5s | **`HIT`, 0.02s** |
+| `/domain/gdesign/roadmap` | dynamic | **`HIT`, 0.02s** |
+| `/domain/nonexistent` | dynamic 404 | **`HIT`, 0.02s** — 404s cache too |
+
+Route table went `ƒ` → `●`. Build time unchanged (~1m).
+
+#### Three traps found, each only by running the server
+
+**1. `generateStaticParams` is NOT optional, even for an on-demand strategy.** The plan was
+"no param list, everything renders on first request and caches." That is wrong, and the
+route silently stayed uncached:
+
+```
+revalidate + dynamicParams, NO generateStaticParams  →  ƒ   (per-request, nothing cached)
+          + generateStaticParams returning ONE path  →  ●   (ISR)
+```
+
+`dynamicParams = true` only governs paths OUTSIDE the prerendered set; with no set there is
+nothing to extend. The fix is cheap — one real slug (`gdesign`) is enough to switch ISR on,
+and a path never listed still returns `x-nextjs-cache: HIT` on its second request. **Read
+the build table: `ƒ` means uncached, `●` means ISR.**
+
+**2. An ISR route cannot read `searchParams` anywhere — not even in a branch.** Proven with
+a throwaway route whose branch called `connection()` then read `searchParams`: it **built
+cleanly** and returned **500 `DYNAMIC_SERVER_USAGE`** at request time. `?topic=` therefore
+moved to the client (`RoadmapView` + `useSearchParams()`).
+
+**3. `useSearchParams()` in a prerendered route needs a `<Suspense>` boundary.** Without
+one the bailout propagates to the whole page: both roadmap pages returned **HTTP 500**
+(`BAILOUT_TO_CLIENT_SIDE_RENDERING`) — again after a clean build. Fixed in `RoadmapLayout`.
+
+> **The pattern across all three: the build passed every time.** Type-checks and builds
+> cannot see these failures. Only `next start` plus real requests can. Budget for that step.
+
+**Deferred:** `?topic=` URLs no longer get `index: false`, because `generateMetadata` can no
+longer see the parameter. The `canonical` still points at the bare URL — the signal Google
+actually consolidates on — and Google does not execute `useSearchParams()`, so it gains no
+new reason to discover these URLs. Affects **2 pages of 3,397**. If roadmaps multiply or
+`?topic=` URLs appear in Search Console coverage, give roadmaps their own dynamic route
+segment.
+
+### ~~Option 5 — Make `SiteHeader` country-independent~~ ✅ **DONE — shipped with Option 3**
+
+Not a separate change in the end: Option 3 was impossible without it, because the header's
+`cookies()` call opted every page under both layouts into dynamic rendering regardless of
+what the page itself declared. It remains **server-rendered** — the crawler-visibility
+reasoning in its comment is sound and was deliberately preserved. See Option 3 above.
 
 ### Option 6 — Server-render table rows *(`OPEN-ITEMS.md` item 4)*
 
