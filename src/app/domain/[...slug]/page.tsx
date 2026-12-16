@@ -15,7 +15,15 @@ import { NarrativeLayout } from '@/components/domain/NarrativeLayout';
 import { TableLayout } from '@/components/domain/TableLayout';
 import { RichTextLayout } from '@/components/domain/RichTextLayout';
 import { RoadmapLayout } from '@/components/domain/RoadmapLayout';
-import { getUserCountryFromCookies, isContentVisibleToUser } from '@/lib/server-country';
+/*
+  ⚠️ `getUserCountryFromCookies` IS GONE FROM THIS FILE, DELIBERATELY. It was called twice
+  (in `generateMetadata` and in `DomainPage`), and `cookies()` is a Dynamic API — those two
+  calls were what kept 3,397 pages rendering per-request. Both now use `ALL_COUNTRIES`.
+  `isContentVisibleToUser` stays: the visibility RULE is unchanged, only the value fed to it.
+  See the note on `revalidate` below before restoring the import.
+*/
+import { isContentVisibleToUser } from '@/lib/server-country';
+import { ALL_COUNTRIES } from '@/lib/countries';
 import { DomainService, PageService, NavigationService } from '@/services';
 // JSON-LD structured data — see src/lib/structured-data.ts for what it buys us and its
 // honest limits (it is a click-through improvement, not a ranking factor).
@@ -36,49 +44,139 @@ import {
 // ============================================
 
 /**
- * Force dynamic rendering due to geo-targeting (cookie-based).
+ * ON-DEMAND ISR — 3,397 pages, each rendered once on first request, then cached.
+ * ============================================================================
  *
- * ⚠️ THERE IS NO `revalidate` HERE, AND ITS ABSENCE IS DELIBERATE. This file used to export
- * `revalidate = 60` immediately above this line. The two directives contradict each other:
- * `force-dynamic` renders on EVERY request, so a revalidation window is meaningless and
- * Next.js ignored it. It read as "this page is cached for 60 seconds", which was never true
- * — and the file header said "Includes ISR for optimal performance", which was also untrue.
+ * This route was `force-dynamic` until 16 Dec 2026, meaning a serverless function ran and
+ * re-rendered on EVERY request to any of the 3,397 pages. It carries the whole site:
+ * 2,882 tables, 395 rich_text, 73 subcategory_list, 45 section_based, 2 roadmaps. It is
+ * where the traffic and the crawl budget go, so it was also where dynamic rendering cost
+ * the most — measured 15 Dec 2026, **43.7% of all traffic is bots**, and every one of
+ * those requests ran a function here.
  *
- * WHERE THE 60 SECONDS ACTUALLY COMES FROM: `CACHE_DURATIONS.MEDIUM`, inside the services,
- * which wrap their queries in `unstable_cache`. That is Next's **Data Cache** — it caches
- * query RESULTS across requests, not the rendered page. The database is usually not touched,
- * but a serverless function still runs and re-renders on every request.
+ * ⚠️⚠️ `generateStaticParams` BELOW RETURNS ONE TOKEN PATH, AND IT IS NOT OPTIONAL.
+ * Deleting it does NOT give you "on-demand ISR for everything" — it silently turns ISR
+ * OFF and the route goes back to rendering per request. This was established by
+ * experiment, having first got it wrong:
  *
- * ⚠️ THIS ROUTE CARRIES THE WHOLE SITE: 3,397 pages, of which 2,882 are tables. It is where
- * the traffic and the crawl budget go, so it is also where dynamic rendering costs the most.
- * Measured 15 Dec 2026: 43.7% of all traffic is bots, and every one of those requests runs a
- * function here.
+ *     minimal page, revalidate + dynamicParams, NO generateStaticParams  →  ƒ  (Dynamic)
+ *     the same page + generateStaticParams returning ONE path            →  ●  (SSG)
  *
- * ⚠️ DELETING THIS LINE ALONE WOULD NOT MAKE THE ROUTE STATIC — a trap worth stating, because
- * it looks like the one-line fix. `getUserCountryFromCookies()` is called TWICE below (in the
- * component and in `generateMetadata`), and `cookies()` is a Dynamic API: touching it opts the
- * route in whether or not this export exists. `SiteHeader` reads cookies as well
- * (`src/components/header/SiteHeader.tsx:33`). All of them must go together.
+ * `dynamicParams = true` only governs what happens to paths OUTSIDE the prerendered set.
+ * With no set at all there is nothing to extend, so nothing is cached. The build table
+ * tells you which you have: `ƒ` is uncached, `●` is ISR.
  *
- * ⚠️ IF THIS ROUTE EVER DOES BECOME STATIC, `searchParams` below must be revisited — see the
- * note on the `Props` type. Reading it is free only because the route is already dynamic.
+ * ⚠️ IT DOES NOT NEED TO LIST ALL 3,397 PATHS, and deliberately does not. Enumerating
+ * them would stretch the build from ~1m to many minutes to save only the FIRST visitor to
+ * each page. Verified: with a one-path list, a path that was never listed still returned
+ * `x-nextjs-cache: HIT` on its second request. So one token path switches ISR on, and
+ * every real page caches itself on first request. With 43.7% of traffic being bots, the
+ * cache warms itself for free.
  *
- * Full reasoning, measurements and options: PERFORMANCE-AND-COST-FINDINGS.md §3, §5 and §9.
+ * ⚠️ `revalidate = 300` IS A STALENESS CEILING, NOT A TIMER. Nothing polls. A request
+ * arriving after the window serves the CACHED copy instantly and triggers a background
+ * rebuild; the next request gets the new HTML. No traffic means no rebuilds and no
+ * queries. And 300s is not how long an edit takes to appear — the admin routes call
+ * `revalidateTag` (`src/lib/cache-invalidation.ts`), which clears this immediately.
+ * NO REDEPLOY IS NEEDED to publish content.
+ *
+ * ────────────────────────────────────────────────────────────────────────────
+ * ⚠️⚠️ GEO-TARGETING IS DISABLED ACROSS ALL 3,397 PAGES. ⚠️⚠️
+ * ────────────────────────────────────────────────────────────────────────────
+ *
+ * One cached HTML file is served to everyone, so it cannot vary by visitor. The two
+ * `getUserCountryFromCookies()` calls (in `generateMetadata` and in `DomainPage`) are now
+ * `ALL_COUNTRIES`. A page created with `targetCountries: ['IN']` would be served to every
+ * visitor worldwide, silently — no error, no warning.
+ *
+ * Verified against production 15 Dec 2026: **3,397 of 3,397 pages and 36 of 36 domains are
+ * `['ALL']`.** Every `buildCountryFilter` call was already matching its `has: 'ALL'`
+ * branch. This changes the queries' shape, not their result.
+ *
+ * ⚠️ TO REVERSE, ALL FOUR TOGETHER — any one alone does nothing:
+ *   1. This export → `export const dynamic = 'force-dynamic'`
+ *   2. `generateMetadata` → restore `getUserCountryFromCookies()`
+ *   3. `DomainPage` → restore it there too, with the IDENTICAL value
+ *   4. `src/components/header/SiteHeader.tsx` → restore it there, or the header still
+ *      leaks geo-targeted domains into the menu on every page
+ *
+ * ⚠️ `searchParams` CANNOT BE READ ANYWHERE IN THIS FILE while this export exists — not
+ * even in a branch. See the note on the `Props` type for the experiment proving it fails
+ * at REQUEST time with a clean build.
+ *
+ * Full reasoning and measurements: PERFORMANCE-AND-COST-FINDINGS.md §3, §5, §9, Option 4.
  */
-export const dynamic = 'force-dynamic';
+export const revalidate = 300;
+
+/**
+ * Serve paths that were never prerendered, rather than 404ing them.
+ *
+ * ⚠️ WITHOUT THIS, EVERY PAGE WOULD 404. There is no `generateStaticParams` above, so the
+ * prerendered set is EMPTY — `dynamicParams = false` would mean "404 anything not in that
+ * empty set", i.e. the entire site. This export is what makes the on-demand strategy work.
+ *
+ * Genuinely missing pages still 404 correctly: the `notFound()` calls in the component
+ * below handle a slug with no matching database row.
+ */
+export const dynamicParams = true;
+
+/**
+ * Prerenders ONE real page at build time — the switch that turns ISR on for all 3,397.
+ * ============================================================================
+ *
+ * ⚠️ THIS FUNCTION'S RETURN VALUE IS ALMOST IRRELEVANT; ITS EXISTENCE IS THE POINT. See
+ * the `revalidate` note above for the experiment: without this export the route is `ƒ`
+ * (rendered per request, nothing cached); with it the route is `●` and every path —
+ * listed here or not — is cached after its first request.
+ *
+ * ⚠️ WHY NOT RETURN ALL 3,397 PATHS. It would add many minutes to a ~1m build, and buy
+ * only the first visitor to each page a faster response. Those pages cache themselves on
+ * first request anyway, and with 43.7% of traffic being bots they are warmed constantly.
+ *
+ * ⚠️ WHY A REAL SLUG RATHER THAN A PLACEHOLDER. Whatever is listed here gets BUILT and
+ * SERVED, so an invented slug would ship a real URL rendering a real 404 — build time
+ * spent producing a page that exists only to satisfy this function. A genuine domain root
+ * is free: it is a page that has to exist anyway, and prerendering it means the single
+ * most likely entry point into this route is warm from the first second after a deploy.
+ *
+ * ⚠️ IF `gdesign` IS EVER RENAMED OR UNPUBLISHED, this does not break the build — the
+ * component's own `notFound()` handles it and every other page still works. It would just
+ * waste the one prerender. Point it at another live domain if that happens.
+ */
+export async function generateStaticParams() {
+  return [{ slug: ['gdesign'] }];
+}
 
 type Props = {
   params: Promise<{ slug: string[] }>;
-  /**
-   * ⚠️ ADDED FOR PHASE L — `?topic=` deep-links a roadmap topic's Sheet.
-   *
-   * Reading `searchParams` in a page normally forces dynamic rendering, which would be a real
-   * cost. It is free here: this route is ALREADY `dynamic = 'force-dynamic'` because geo-targeting
-   * reads cookies (see #8-DR). So the roadmap gets shareable topic URLs at no additional
-   * rendering cost — but ⚠️ if #8 ever makes this route static, this parameter is one of the
-   * things that must be revisited.
-   */
-  searchParams: Promise<{ topic?: string }>;
+  /*
+    ⚠️ THERE IS NO `searchParams` HERE ANY MORE, AND IT CANNOT COME BACK.
+    ==========================================================================
+
+    It used to carry `?topic=`, which deep-links a roadmap topic's Sheet. The note that
+    stood here predicted this exact moment: reading `searchParams` was "free" only because
+    the route was already `force-dynamic`, and it warned that making the route static would
+    require revisiting it. That is what happened on 16 Dec 2026.
+
+    ⚠️ THIS IS NOT A STYLE PREFERENCE — IT IS A HARD CONSTRAINT, VERIFIED BY EXPERIMENT. A
+    route with `revalidate` CANNOT read `searchParams`, not even inside a branch that only
+    some URLs reach. A throwaway route was built to test exactly that: a `[...slug]` page
+    with `revalidate = 300` whose roadmap-equivalent branch called `connection()` and then
+    read `searchParams`. Results:
+
+        /zzprobe/static-one   (prerendered)      200, x-nextjs-cache: HIT
+        /zzprobe/ondemand     (on-demand ISR)    200
+        /zzprobe/dyn?topic=x  (connection + sp)  500  DYNAMIC_SERVER_USAGE
+
+    ⚠️ AND THE BUILD PASSED. The failure is at REQUEST time, not build time — so adding a
+    `searchParams` read back here would ship green and 500 in production on the roadmap
+    pages only. Do not trust a clean build on this point.
+
+    WHERE `?topic=` LIVES NOW: `RoadmapView` reads it client-side with `useSearchParams()`.
+    It already held `openTopic` in `useState`, so this moved the READ to where the state
+    already was. Deep links still work; the Sheet opens a moment after paint instead of
+    being open in the server HTML.
+  */
 };
 
 // ============================================
@@ -114,17 +212,21 @@ type Props = {
  * double the query count for every page view. The calls below are deliberately
  * identical to the ones in `DomainPage`.
  */
-export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const awaitedParams = await params;
   const [domainSlug, ...restSlug] = awaitedParams.slug;
-  const userCountry = await getUserCountryFromCookies();
   /*
-    ⚠️ Awaiting `searchParams` here does NOT make this route dynamic — it already is, because
-    `getUserCountryFromCookies()` above reads cookies for geo-targeting (see #8-DR). If #8 ever
-    removes that, this becomes the reason the route stays dynamic, and that trade needs deciding
-    rather than inheriting.
+    ⚠️ `ALL_COUNTRIES`, NOT THE VISITOR'S COUNTRY — this route is statically rendered now,
+    so there is no visitor at render time. This line read
+    `await getUserCountryFromCookies()`, and that cookie read was one of the three things
+    keeping the route dynamic. See the note on `revalidate` above.
+
+    ⚠️ IT MUST MATCH THE COMPONENT'S ARGUMENT EXACTLY. `isContentVisibleToUser` below and
+    the identical call in `DomainPage` both take this value, and the service layer's
+    `cache()` keys on the argument list. If these two ever diverge, every page view
+    silently runs the queries twice — the trap the long note below already warns about.
   */
-  const topic = (await searchParams)?.topic;
+  const userCountry = ALL_COUNTRIES;
 
   const domain = await DomainService.getWithPages(domainSlug);
 
@@ -250,8 +352,39 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
 
     ⚠️ `follow: true`, not `noindex, nofollow`. The panel's content is real content, and its
     links are worth discovering. This says "do not list this URL", not "ignore what is on it".
+
+    ──────────────────────────────────────────────────────────────────────────
+    ⚠️⚠️ HALF OF THIS IS CURRENTLY UNENFORCED — A KNOWN, DEFERRED GAP (16 Dec 2026).
+    ──────────────────────────────────────────────────────────────────────────
+
+    `generateMetadata` can no longer see `?topic=`: reading `searchParams` is incompatible
+    with the ISR rendering this route now uses (see the note on the `Props` type for the
+    experiment that proved it). So of the two parts above:
+
+      ✅ `canonical: path`  STILL CORRECT AND STILL ENFORCED. `path` is built from the route
+                            segments and never contained the query string, so dropping the
+                            parameter was always "by construction" rather than by stripping.
+                            This is the part that does the heavy lifting against
+                            cannibalisation — it tells Google which URL is the real one.
+
+      ⚠️ `index: false`     NO LONGER APPLIED to `?topic=` URLs. The server cannot
+                            distinguish them, so every variant now gets the bare page's
+                            robots value.
+
+    WHY THIS WAS JUDGED ACCEPTABLE RATHER THAN BLOCKING. There are exactly **2 roadmap
+    pages** out of 3,397 (verified by a `contentType` groupBy against production:
+    table 2882, rich_text 395, subcategory_list 73, section_based 45, roadmap 2). The
+    canonical still points every variant at the bare URL, which is the signal Google
+    actually consolidates on. Google does not execute client-side `useSearchParams()`, so
+    it has no new reason to discover `?topic=` URLs in the first place — they enter the
+    index only if someone links one.
+
+    ⚠️ THIS IS DEFERRED WORK, NOT A DECISION THAT IT DOES NOT MATTER. If roadmap pages
+    multiply, or if `?topic=` URLs start appearing in Search Console's coverage report,
+    the fix is to give roadmaps their own route segment that stays dynamic. Tracked in
+    PERFORMANCE-AND-COST-FINDINGS.md.
   */
-  const isTopicVariant = Boolean(topic);
+  const isTopicVariant = false;
 
   return {
     title,
@@ -398,19 +531,28 @@ function buildPageDescription(
 // Main Page Component
 // ============================================
 
-export default async function DomainPage({ params, searchParams }: Props) {
+export default async function DomainPage({ params }: Props) {
   const awaitedParams = await params;
   const [domainSlug, ...restSlug] = awaitedParams.slug;
 
   /*
-    Only the roadmap branch reads this, but it is awaited once here rather than inside the
-    switch — awaiting inside a `case` would put a promise boundary in the middle of the render
-    for every page type, including the ones that never look at it.
-  */
-  const topicParam = (await searchParams)?.topic ?? null;
+    ⚠️ `ALL_COUNTRIES` RATHER THAN THE VISITOR'S COUNTRY. This was
+    `await getUserCountryFromCookies()`, and removing it is what allows these 3,397 pages
+    to be rendered once and cached instead of rendered per request.
 
-  // Get user's country from cookies
-  const userCountry = await getUserCountryFromCookies();
+    ⚠️ MUST MATCH `generateMetadata`'s VALUE EXACTLY. Next runs both for the same request
+    and the service layer memoises on the argument list, so identical arguments mean ONE
+    query. Change one and not the other and every page view silently doubles its queries —
+    the trap spelled out in the metadata note above.
+
+    ⚠️ GEO-TARGETING IS THEREFORE OFF ACROSS ALL 3,397 PAGES. `isContentVisibleToUser` and
+    the `targetCountries` checks below still run, but they now evaluate against "ALL" rather
+    than the visitor, so a page targeted at one country would be served to everyone.
+    Verified 15 Dec 2026: 3,397 of 3,397 pages are `['ALL']`, so this changes the query's
+    shape and not its result. Full reasoning and the reversal procedure are in the
+    `revalidate` note above.
+  */
+  const userCountry = ALL_COUNTRIES;
 
   // Find domain with its top-level pages
   const domain = await DomainService.getWithPages(domainSlug);
@@ -659,7 +801,15 @@ export default async function DomainPage({ params, searchParams }: Props) {
             domain={domain}
             siblingRoles={siblingRoles}
             currentPath={`/domain/${domain.slug}/${restSlug.join('/')}`}
-            openTopic={topicParam}
+            /*
+              ⚠️ ALWAYS `null` FROM THE SERVER NOW. This was `openTopic={topicParam}`, read
+              from `searchParams`, which an ISR route cannot do (see the `Props` note).
+              `RoadmapView` reads `?topic=` itself with `useSearchParams()`, so deep links
+              still open the right Sheet — a moment after paint rather than in the server
+              HTML. The prop is kept so the server can still force a topic open if a future
+              non-query mechanism needs to.
+            */
+            openTopic={null}
           />
         );
         break;

@@ -45,16 +45,20 @@ import { ItemIcon } from '@/components/domain/ItemIcon';
  * So the rebuild is triggered by a REQUEST, not by the clock. No traffic for six hours
  * means no queries for six hours. Cost scales with traffic, not with time.
  *
- * ⚠️⚠️ THE EFFECTIVE WINDOW IS 60s, NOT 300s — AND THAT IS FINE. The build's route table
- * reports `/domain` as `1m`, not `5m`. Next.js takes the **SHORTEST** revalidate between
- * this segment config and any `unstable_cache` touched during the render, and
- * `DomainService.getAll`/`getUpcoming` use `CACHE_DURATIONS.MEDIUM` = 60s
- * (`src/lib/cache.ts:19`). That 60 wins. This 300 is a ceiling that something else lowers.
+ * ⚠️ THE LOCAL BUILD TABLE SAYS `1m`, PRODUCTION SAYS 300s, AND BOTH ARE CORRECT —
+ * THEY DESCRIBE DIFFERENT LAYERS. Verified against production on 16 Dec 2026:
  *
- * Left at 300 deliberately rather than "corrected" to 60: it states the intent for this
- * page independently of the services, so raising `CACHE_DURATIONS.MEDIUM` later cannot
- * silently stretch this page's staleness past 5 minutes. To genuinely lengthen the window,
- * the service durations are what to change — not this line.
+ *     X-Nextjs-Prerender: 1        ← the HTML is prerendered, not rendered per request
+ *     X-Nextjs-Stale-Time: 300     ← THIS value, governing how long the HTML is served
+ *     X-Vercel-Cache: HIT
+ *
+ *   300s (this line)         how long the CACHED HTML is served before a background rebuild
+ *   60s  (the `1m` column)   `CACHE_DURATIONS.MEDIUM` inside `DomainService.getAll` and
+ *                            `getUpcoming` — how long the QUERY RESULTS are reused
+ *
+ * The route table surfaces the shortest duration involved in the render, which is the
+ * inner data cache. It is not the page's serving window. Do not "correct" this 300 to 60
+ * on the strength of that column.
  *
  * ⚠️ 300s IS NOT HOW LONG AN EDIT TAKES TO GO LIVE. The 14 admin routes call
  * `revalidateTag` (see `src/lib/cache-invalidation.ts:141`), which clears this cached HTML

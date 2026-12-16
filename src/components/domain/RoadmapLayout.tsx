@@ -1,5 +1,6 @@
 // src/components/domain/RoadmapLayout.tsx
 
+import { Suspense } from 'react';
 import { PageHeading } from './PageHeading';
 import { RoadmapView, type RoleLink } from './roadmap/RoadmapView';
 import type { SpineNode } from './roadmap/RoadmapSpine';
@@ -136,16 +137,36 @@ export function RoadmapLayout({ page, domain, siblingRoles, currentPath, openTop
           drifted four ways.
         */}
 
-        <RoadmapView
-          tree={tree}
-          allBadges={allBadges}
-          expandFirst={settings.expandFirst}
-          // Keyed by roadmap id, so two roadmaps in the same domain never share collapse state.
-          storageKey={`atno:roadmap:${roadmap.id}:collapsed`}
-          roles={roles}
-          currentRoleHref={currentPath}
-          initialTopic={openTopic}
-        />
+        {/*
+          ⚠️ THE <Suspense> BOUNDARY IS REQUIRED, NOT DECORATIVE. DO NOT REMOVE IT.
+          ======================================================================
+          `RoadmapView` calls `useSearchParams()` to read `?topic=`. In a PRERENDERED route
+          — which `/domain/[...slug]` became on 16 Dec 2026 — that hook forces the nearest
+          Suspense boundary to bail out to client rendering. With no boundary, the bailout
+          propagates to the whole page and Next throws:
+
+              useSearchParams() should be wrapped in a suspense boundary
+              digest: 'BAILOUT_TO_CLIENT_SIDE_RENDERING'
+
+          ⚠️ AND THE BUILD PASSES. This was observed as a clean build followed by a hard
+          **HTTP 500 on both roadmap pages** at request time. The boundary confines the
+          bailout to this subtree, so the rest of the page still prerenders.
+
+          `fallback={null}` rather than a skeleton: the spine appears in the same paint for
+          all practical purposes, and a flashing placeholder would be worse than nothing.
+        */}
+        <Suspense fallback={null}>
+          <RoadmapView
+            tree={tree}
+            allBadges={allBadges}
+            expandFirst={settings.expandFirst}
+            // Keyed by roadmap id, so two roadmaps in the same domain never share collapse state.
+            storageKey={`atno:roadmap:${roadmap.id}:collapsed`}
+            roles={roles}
+            currentRoleHref={currentPath}
+            initialTopic={openTopic}
+          />
+        </Suspense>
       </div>
     </div>
   );
