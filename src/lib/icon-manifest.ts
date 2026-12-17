@@ -60,6 +60,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2299
   },
   {
+    "id": "ads-1",
+    "url": "/icons/ads-1.svg",
+    "label": "Ads 1",
+    "bytes": 4292
+  },
+  {
     "id": "ads",
     "url": "/icons/ads.svg",
     "label": "Ads",
@@ -2904,6 +2910,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1506
   },
   {
+    "id": "return",
+    "url": "/icons/return.svg",
+    "label": "Return",
+    "bytes": 1801
+  },
+  {
     "id": "reverse-copy",
     "url": "/icons/reverse-copy.svg",
     "label": "Reverse Copy",
@@ -3400,6 +3412,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/tools.svg",
     "label": "Tools",
     "bytes": 2530
+  },
+  {
+    "id": "track",
+    "url": "/icons/track.svg",
+    "label": "Track",
+    "bytes": 3963
   },
   {
     "id": "trading-domain",
