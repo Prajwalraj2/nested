@@ -875,11 +875,89 @@ Not a separate change in the end: Option 3 was impossible without it, because th
 what the page itself declared. It remains **server-rendered** — the crawler-visibility
 reasoning in its comment is sound and was deliberately preserved. See Option 3 above.
 
-### Option 6 — Server-render table rows *(`OPEN-ITEMS.md` item 4)*
+### Option 6 — Server-render table rows *(PARKED 17 Dec 2026 — investigated, plan blocked)*
 
-Removes the per-page-view `/api/domain/tables/by-page/*` invocation and puts 36,842 rows in
-front of crawlers. Largest Neon transfer reduction, largest SEO gain, **largest change.**
-**Risk:** high. **Effort:** large.
+> **Status: parked by choice, not abandoned.** Investigation is done and the two feasibility
+> checks passed. A third check — run before writing any code — found a blocker that
+> invalidates the obvious implementation. Resume from "What to do instead" below.
+
+**The goal.** Table rows are fetched client-side, so every view of a table page costs a
+second round trip, and **Googlebot sees a skeleton instead of 36,842 rows of curated
+content.** Server-rendering them removes the invocation *and* puts the content in front of
+crawlers — the SEO gain is the bigger prize.
+
+#### ✅ Check 1 — render sites: PASSED
+
+Exactly **one** call site, `src/app/domain/[...slug]/page.tsx:783`, which is already a
+server component. No client-component parent to fight. Every other `TableLayout` match in
+the codebase is prose inside comments.
+
+#### ✅ Check 2 — serialisation: PASSED
+
+`DataTable` receives four props: `schema`, `data`, `settings`, `images`. All are plain JSON
+(`Json` columns in Prisma; `images` is `Record<string, string>`). The only `Date` in
+`getPublicTable`'s return is `updatedAt`, which is **not** passed to `DataTable`. So the
+`/changelog` class of bug (a `Date` that `unstable_cache` turns into a string) cannot occur
+here.
+
+#### ✅ Payload sizes: SAFE
+
+Measured against production:
+
+| | |
+|---|---|
+| Tables | 2,796 |
+| Rows | 36,842 |
+| Median payload | **3.7 KB** |
+| p95 | 8.7 KB |
+| Largest | 26.2 KB |
+| Total | 11.7 MB |
+
+Inlining a median 3.7 KB into already-cached HTML is a good trade. Page weight was the main
+worry and it is not close to a problem.
+
+#### ⛔ Check 3 — geo-targeting: **FAILED. THIS IS THE BLOCKER.**
+
+The plan was to call `getPublicTable(page.id, ALL_COUNTRIES)`, matching what Options 3 and 4
+already do for domains and pages. That assumption does **not** carry over:
+
+```
+rows: 36,842  |  geo-targeted rows: 3,765  (10.2%)
+```
+
+**Row-level geo-targeting is real, in use, and spread across many tables** — Air Cargo
+Tracking (10), YouTube Channels (242), Customs House Agents (25), Domestic B2B Marketplaces
+(19), Container Booking (19), and more. It is visibly India-specific logistics content.
+
+Unlike domains (36/36 `ALL`) and pages (3,397/3,397 `ALL`), this is a **live feature serving
+different content by country today.** Passing `ALL_COUNTRIES` would show Indian-only rows to
+every visitor worldwide. That is not a documentable trade like the others — it is a
+regression.
+
+#### What to do instead — three options, not yet decided
+
+| Option | What it does | Trade |
+|---|---|---|
+| **A. Server-render only non-geo tables** *(recommended)* | Tables with zero geo rows render server-side; the rest keep fetching | Keeps both code paths. Most of the SEO + invocation win, far less risk |
+| **B. Inline all rows, filter client-side** | `DataTable` hides geo rows by cookie | **Leaks** which rows target which country, and Google indexes rows some visitors cannot see |
+| **C. Make table pages dynamic again** | Correct, but gives back the Option 4 gain | Not worth it |
+
+**The number that decides whether A is worth doing has not been measured yet:** how many of
+the 2,796 tables contain **zero** geo-targeted rows. If it is ~95%, A captures nearly the
+full benefit at a fraction of the risk. If geo rows are spread thinly across most tables, A
+helps much less and B or C deserve another look. **Measure that first when resuming.**
+
+#### Other notes for whoever picks this up
+
+- **Leave `/api/domain/tables/by-page/[pageId]` in place** even after it has no caller.
+  Deleting it is a separate, reversible decision, and keeping it is an instant rollback path.
+- **`PageHeading` has margin logic keyed to loading vs loaded** (`mb-6` vs `mb-15`, see its
+  comment). Removing the loading state may leave a layout quirk — check it.
+- **`DataTable` stays `'use client'`.** Sorting, filtering, column visibility, resizing and
+  density are all `useState`. Only the *fetching* moves to the server; the split is the
+  existing design and is correct.
+- This would touch the content type on **2,882 of 3,397 pages**. If it breaks, it breaks most
+  of the site. Verify locally harder than usual.
 
 ### Option 7 — Investigate `/submit`
 
