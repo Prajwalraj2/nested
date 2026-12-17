@@ -540,6 +540,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3357
   },
   {
+    "id": "building-4",
+    "url": "/icons/building-4.svg",
+    "label": "Building 4",
+    "bytes": 3580
+  },
+  {
     "id": "building",
     "url": "/icons/building.svg",
     "label": "Building",
