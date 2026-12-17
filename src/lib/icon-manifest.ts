@@ -540,6 +540,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3357
   },
   {
+    "id": "building-4",
+    "url": "/icons/building-4.svg",
+    "label": "Building 4",
+    "bytes": 3580
+  },
+  {
     "id": "building",
     "url": "/icons/building.svg",
     "label": "Building",
@@ -550,6 +556,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/bulb-1.svg",
     "label": "Bulb 1",
     "bytes": 2465
+  },
+  {
+    "id": "bulb",
+    "url": "/icons/bulb.svg",
+    "label": "Bulb",
+    "bytes": 2776
   },
   {
     "id": "business-strategy",
@@ -1246,6 +1258,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/earth-1.svg",
     "label": "Earth 1",
     "bytes": 5207
+  },
+  {
+    "id": "earth-2",
+    "url": "/icons/earth-2.svg",
+    "label": "Earth 2",
+    "bytes": 4208
   },
   {
     "id": "earth-3",
@@ -2650,6 +2668,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/playcanvas.svg",
     "label": "Playcanvas",
     "bytes": 267
+  },
+  {
+    "id": "playstore",
+    "url": "/icons/playstore.svg",
+    "label": "Playstore",
+    "bytes": 1373
   },
   {
     "id": "playwright",
