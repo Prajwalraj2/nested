@@ -48,6 +48,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 220
   },
   {
+    "id": "ab-testing",
+    "url": "/icons/ab-testing.svg",
+    "label": "Ab Testing",
+    "bytes": 2684
+  },
+  {
     "id": "adobe-aftereffect",
     "url": "/icons/adobe-aftereffect.svg",
     "label": "Adobe Aftereffect",
@@ -204,6 +210,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1366
   },
   {
+    "id": "android-c",
+    "url": "/icons/android-c.svg",
+    "label": "Android C",
+    "bytes": 320
+  },
+  {
     "id": "animation-domain",
     "url": "/icons/animation-domain.svg",
     "label": "Animation Domain",
@@ -280,6 +292,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/approval.svg",
     "label": "Approval",
     "bytes": 2566
+  },
+  {
+    "id": "appwrite",
+    "url": "/icons/appwrite.svg",
+    "label": "Appwrite",
+    "bytes": 509
   },
   {
     "id": "ar-glass",
@@ -570,6 +588,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 5515
   },
   {
+    "id": "build",
+    "url": "/icons/build.svg",
+    "label": "Build",
+    "bytes": 1612
+  },
+  {
     "id": "building-1",
     "url": "/icons/building-1.svg",
     "label": "Building 1",
@@ -792,6 +816,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1205
   },
   {
+    "id": "chat-2",
+    "url": "/icons/chat-2.svg",
+    "label": "Chat 2",
+    "bytes": 1352
+  },
+  {
     "id": "chat",
     "url": "/icons/chat.svg",
     "label": "Chat",
@@ -952,6 +982,24 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/common-4.svg",
     "label": "Common 4",
     "bytes": 471
+  },
+  {
+    "id": "common-5",
+    "url": "/icons/common-5.svg",
+    "label": "Common 5",
+    "bytes": 1270
+  },
+  {
+    "id": "common-6",
+    "url": "/icons/common-6.svg",
+    "label": "Common 6",
+    "bytes": 834
+  },
+  {
+    "id": "common-7",
+    "url": "/icons/common-7.svg",
+    "label": "Common 7",
+    "bytes": 832
   },
   {
     "id": "community-1",
@@ -1152,6 +1200,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3713
   },
   {
+    "id": "data-analysis-5",
+    "url": "/icons/data-analysis-5.svg",
+    "label": "Data Analysis 5",
+    "bytes": 3212
+  },
+  {
     "id": "data-analysis-6",
     "url": "/icons/data-analysis-6.svg",
     "label": "Data Analysis 6",
@@ -1294,6 +1348,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/docs-1.svg",
     "label": "Docs 1",
     "bytes": 2567
+  },
+  {
+    "id": "docs-2",
+    "url": "/icons/docs-2.svg",
+    "label": "Docs 2",
+    "bytes": 616
   },
   {
     "id": "docs",
@@ -1458,6 +1518,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2463
   },
   {
+    "id": "error",
+    "url": "/icons/error.svg",
+    "label": "Error",
+    "bytes": 1938
+  },
+  {
     "id": "eslint",
     "url": "/icons/eslint.svg",
     "label": "Eslint",
@@ -1542,6 +1608,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 782
   },
   {
+    "id": "firebase",
+    "url": "/icons/firebase.svg",
+    "label": "Firebase",
+    "bytes": 1207
+  },
+  {
     "id": "flag-1",
     "url": "/icons/flag-1.svg",
     "label": "Flag 1",
@@ -1624,6 +1696,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/folder-transfer-1.svg",
     "label": "Folder Transfer 1",
     "bytes": 993
+  },
+  {
+    "id": "folder-transfer-2",
+    "url": "/icons/folder-transfer-2.svg",
+    "label": "Folder Transfer 2",
+    "bytes": 863
   },
   {
     "id": "folder-transfer-3",
@@ -1758,10 +1836,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 753
   },
   {
+    "id": "google-play-console",
+    "url": "/icons/google-play-console.svg",
+    "label": "Google Play Console",
+    "bytes": 1072
+  },
+  {
     "id": "gradient",
     "url": "/icons/gradient.svg",
     "label": "Gradient",
     "bytes": 1137
+  },
+  {
+    "id": "gradle",
+    "url": "/icons/gradle.svg",
+    "label": "Gradle",
+    "bytes": 1104
   },
   {
     "id": "grammarly",
@@ -1956,6 +2046,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3820
   },
   {
+    "id": "java",
+    "url": "/icons/java.svg",
+    "label": "Java",
+    "bytes": 852
+  },
+  {
     "id": "javascript",
     "url": "/icons/javascript.svg",
     "label": "Javascript",
@@ -1966,6 +2062,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/jenkins.svg",
     "label": "Jenkins",
     "bytes": 6504
+  },
+  {
+    "id": "jetpack-compose",
+    "url": "/icons/jetpack-compose.svg",
+    "label": "Jetpack Compose",
+    "bytes": 1568
   },
   {
     "id": "job-role",
@@ -1984,6 +2086,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/json.svg",
     "label": "Json",
     "bytes": 1878
+  },
+  {
+    "id": "junit",
+    "url": "/icons/junit.svg",
+    "label": "Junit",
+    "bytes": 1099
   },
   {
     "id": "jupyter-notebook",
@@ -2026,6 +2134,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/keyword-research.svg",
     "label": "Keyword Research",
     "bytes": 4673
+  },
+  {
+    "id": "kotlin",
+    "url": "/icons/kotlin.svg",
+    "label": "Kotlin",
+    "bytes": 145
   },
   {
     "id": "kubernetes-manage",
@@ -2274,6 +2388,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4994
   },
   {
+    "id": "lote-animate",
+    "url": "/icons/lote-animate.svg",
+    "label": "Lote Animate",
+    "bytes": 618
+  },
+  {
     "id": "lovable",
     "url": "/icons/lovable.svg",
     "label": "Lovable",
@@ -2316,6 +2436,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3818
   },
   {
+    "id": "map-1",
+    "url": "/icons/map-1.svg",
+    "label": "Map 1",
+    "bytes": 1491
+  },
+  {
+    "id": "map-2",
+    "url": "/icons/map-2.svg",
+    "label": "Map 2",
+    "bytes": 1413
+  },
+  {
     "id": "map-3",
     "url": "/icons/map-3.svg",
     "label": "Map 3",
@@ -2338,6 +2470,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/map.svg",
     "label": "Map",
     "bytes": 2149
+  },
+  {
+    "id": "material-deisgn",
+    "url": "/icons/material-deisgn.svg",
+    "label": "Material Deisgn",
+    "bytes": 1426
   },
   {
     "id": "matplotlib",
@@ -2368,6 +2506,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/medium.svg",
     "label": "Medium",
     "bytes": 507
+  },
+  {
+    "id": "memory",
+    "url": "/icons/memory.svg",
+    "label": "Memory",
+    "bytes": 2975
   },
   {
     "id": "merge-1",
@@ -2466,10 +2610,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 540
   },
   {
+    "id": "mobile-1",
+    "url": "/icons/mobile-1.svg",
+    "label": "Mobile 1",
+    "bytes": 3403
+  },
+  {
     "id": "mobile-apps",
     "url": "/icons/mobile-apps.svg",
     "label": "Mobile Apps",
     "bytes": 3333
+  },
+  {
+    "id": "mobile-testing",
+    "url": "/icons/mobile-testing.svg",
+    "label": "Mobile Testing",
+    "bytes": 1421
   },
   {
     "id": "mobile-ui-design",
@@ -2482,6 +2638,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/mobiles-apps.svg",
     "label": "Mobiles Apps",
     "bytes": 3726
+  },
+  {
+    "id": "mock-data",
+    "url": "/icons/mock-data.svg",
+    "label": "Mock Data",
+    "bytes": 818
   },
   {
     "id": "mock",
@@ -2662,6 +2824,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/notion.svg",
     "label": "Notion",
     "bytes": 1214
+  },
+  {
+    "id": "npm",
+    "url": "/icons/npm.svg",
+    "label": "Npm",
+    "bytes": 332
   },
   {
     "id": "nuke",
@@ -2944,6 +3112,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/playwright.svg",
     "label": "Playwright",
     "bytes": 5040
+  },
+  {
+    "id": "plugin-folder",
+    "url": "/icons/plugin-folder.svg",
+    "label": "Plugin Folder",
+    "bytes": 609
   },
   {
     "id": "podcast-1",
@@ -3534,6 +3708,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 5747
   },
   {
+    "id": "sqllite",
+    "url": "/icons/sqllite.svg",
+    "label": "Sqllite",
+    "bytes": 1637
+  },
+  {
     "id": "square-2",
     "url": "/icons/square-2.svg",
     "label": "Square 2",
@@ -3544,6 +3724,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/square.svg",
     "label": "Square",
     "bytes": 2591
+  },
+  {
+    "id": "srping-boot",
+    "url": "/icons/srping-boot.svg",
+    "label": "Srping Boot",
+    "bytes": 1001
   },
   {
     "id": "stall",
@@ -3622,6 +3808,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/supabase.svg",
     "label": "Supabase",
     "bytes": 318
+  },
+  {
+    "id": "swift",
+    "url": "/icons/swift.svg",
+    "label": "Swift",
+    "bytes": 1705
+  },
+  {
+    "id": "switch",
+    "url": "/icons/switch.svg",
+    "label": "Switch",
+    "bytes": 574
   },
   {
     "id": "sympy",
@@ -3708,6 +3906,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 268
   },
   {
+    "id": "testing-3",
+    "url": "/icons/testing-3.svg",
+    "label": "Testing 3",
+    "bytes": 5484
+  },
+  {
     "id": "testing",
     "url": "/icons/testing.svg",
     "label": "Testing",
@@ -3724,6 +3928,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/things-1.svg",
     "label": "Things 1",
     "bytes": 4655
+  },
+  {
+    "id": "things-2",
+    "url": "/icons/things-2.svg",
+    "label": "Things 2",
+    "bytes": 1672
   },
   {
     "id": "things",
@@ -3766,6 +3976,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/timestamp.svg",
     "label": "Timestamp",
     "bytes": 2703
+  },
+  {
+    "id": "tools-2",
+    "url": "/icons/tools-2.svg",
+    "label": "Tools 2",
+    "bytes": 1246
   },
   {
     "id": "tools",
@@ -4300,6 +4516,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/x.svg",
     "label": "X",
     "bytes": 2760
+  },
+  {
+    "id": "xcode",
+    "url": "/icons/xcode.svg",
+    "label": "Xcode",
+    "bytes": 2633
+  },
+  {
+    "id": "xml",
+    "url": "/icons/xml.svg",
+    "label": "Xml",
+    "bytes": 2933
   },
   {
     "id": "xr-sdk",
